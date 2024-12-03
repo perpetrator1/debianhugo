@@ -7,7 +7,7 @@ module.exports = {
       path: [themeDir],
     }),
     require("tailwindcss")(
-      path.join(themeDir, "assets/sass/tailwind.config.js"),
+      path.join(themeDir, "assets/scss/tailwind.config.js"),
     ),
     require("autoprefixer"),
   ],

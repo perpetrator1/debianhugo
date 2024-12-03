@@ -1,5 +1,5 @@
-{{ with resources.Get "sass/debian.scss" }}
-  {{ $opts := dict "config" "./assets/sass/postcss.config.js" }}
+{{ with resources.Get "scss/debian.scss" }}
+  {{ $opts := dict "config" "./assets/scss/postcss.config.js" }}
   {{ with . | toCSS | postCSS $opts }}
     {{- if eq hugo.Environment "development" }}
       <link rel="stylesheet" href="{{ .RelPermalink }}" />
