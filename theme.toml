@@ -1,0 +1,19 @@
+name = 'DebianTest'
+license = 'MIT'
+licenselink = 'https://github.com/owner/repo/LICENSE'
+description = 'DebianTest is a starter for the debian webwml hugo variant'
+
+# The home page of the theme, where the source can be found
+homepage = 'https://github.com/owner/repo'
+
+# If you have a running demo of the theme
+demosite = 'https://owner.github.io/repo'
+
+# Taxonomy terms
+tags = ['news', 'tailwind', 'taillwindcss', 'dark', 'light', 'responsive', 'debian']
+features = ['docs', 'news', 'download']
+
+# If the theme has a single author
+[author]
+  name = 'Divine Attah-Ohiemi'
+  homepage = 'https://0xfaker.com'

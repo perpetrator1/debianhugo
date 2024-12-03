@@ -1,0 +1,183 @@
+baseURL: "https://example.org/"
+title: "DebianTest"
+languageCode: "en-US"
+defaultContentLanguage: en
+enableEmoji: false
+enableGitInfo: true
+enableRobotsTXT: true
+canonifyURLs: true
+pagination:
+ pagerSize: 6
+enableInlineShortcodes: true
+
+markup:
+ goldmark:
+  extensions:
+   definitionList: true
+   footnote: true
+   linkify: true
+   linkifyProtocol: https
+   strikethrough: true
+   table: true
+   taskList: true
+   typographer: true
+  parser:
+   autoHeadingID: true
+   autoHeadingIDType: github
+   wrapStandAloneImageWithinParagraph: true
+   attribute:
+    block: false
+    title: true
+  renderer:
+   hardWraps: false
+   unsafe: false
+   xhtml: false
+
+params:
+ author: Divine Attah-Ohiemi
+ og_image:
+ moto: "The Universal operating system"
+ description: "A Hugo theme built as a test for Debian webwml variant."
+ disable_theme_toggle: false
+ disable_stay_uptodate: false
+
+ p1:
+  heading: "Our mission"
+  image: "images/pages/our-mission.png"
+  content:
+   - text:
+      "To provide a universal operating system that is free and open source."
+   - text:
+      "To provide a universal operating system that is free and open source."
+   - text:
+      "To provide a universal operating system that is free and open source."
+ p2:
+  heading: "Our vision"
+  image: "images/pages/our-vision.png"
+  content:
+   - text:
+      "To provide a universal operating system that is free and open source."
+   - text:
+      "To provide a universal operating system that is free and open source."
+   - text:
+      "To provide a universal operating system that is free and open source."
+
+ social_media:
+  x:
+   enabled: true
+   url: "https://x.com/"
+   icon: "fab fa-x"
+  gitlab:
+   enabled: true
+   url: "https://gitlab.com/"
+   icon: "fab fa-gitlab"
+  maillist:
+   enabled: true
+   url: "https://lists.debian.org/"
+   icon: "fas fa-envelope"
+
+menu:
+ main:
+  - name: "Home"
+    pageRef: "/"
+    weight: 10
+  - name: "Posts"
+    pageRef: "/posts"
+    weight: 20
+  - name: "Tags"
+    pageRef: "/tags"
+    weight: 30
+  - name: "About"
+    pageRef: "/about"
+    weight: 40
+ footer:
+  - name: "Home"
+    pageRef: "/"
+    weight: 10
+  - name: "Posts"
+    pageRef: "/posts"
+    weight: 20
+  - name: "Tags"
+    pageRef: "/tags"
+    weight: 30
+  - name: "About"
+    pageRef: "/about"
+    weight: 40
+  - name: "Contact"
+    pageRef: "/contact"
+    weight: 50
+  - name: "Privacy Policy"
+    pageRef: "/privacy-policy"
+    weight: 60
+  - name: "Terms of Service"
+    pageRef: "/terms-of-service"
+    weight: 70
+  - name: "Sitemap"
+    pageRef: "/sitemap.xml"
+    weight: 80
+  - name: "RSS"
+    pageRef: "/index.xml"
+    weight: 90
+  - name: "Source Code"
+    pageRef: "https://gitlab.com/"
+    weight: 100
+  - name: "Mailing List"
+    pageRef: "https://lists.debian.org/"
+    weight: 110
+  - name: "Debian"
+    pageRef: "https://debian.org/"
+    weight: 120
+  - name: "Debian Wiki"
+    pageRef: "https://wiki.debian.org/"
+    weight: 130
+  - name: "Debian Planet"
+    pageRef: "https://planet.debian.org/"
+    weight: 140
+  - name: "Debian Security"
+    pageRef: "https://security.debian.org/"
+    weight: 150
+  - name: "Debian Bugs"
+    pageRef: "https://bugs.debian.org/"
+    weight: 160
+  - name: "Debian Mailing Lists"
+    pageRef: "https://lists.debian.org/"
+    weight: 170
+  - name: "Debian Forums"
+    pageRef: "https://forums.debian.net/"
+    weight: 180
+  - name: "Debian Documentation"
+    pageRef: "https://www.debian.org/doc/"
+    weight: 190
+  - name: "Debian Planet"
+    pageRef: "https://planet.debian.org/"
+    weight: 200
+  - name: "Debian Social"
+    pageRef: "https://wiki.debian.org/Teams/DebianSocial"
+
+privacy:
+ disqus:
+  disable: false
+ googleAnalytics:
+  anonymizeIP: true
+  disable: false
+  respectDoNotTrack: false
+  useSessionStorage: false
+ instagram:
+  disable: false
+  simple: false
+ twitter:
+  disable: false
+  enableDNT: false
+  simple: false
+ vimeo:
+  disable: false
+  enableDNT: false
+  simple: false
+ youtube:
+  disable: false
+  privacyEnhanced: true
+
+module:
+ hugoVersion:
+  extended: true
+  min: "0.116.0"
