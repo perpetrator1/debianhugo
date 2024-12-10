@@ -1,183 +1,216 @@
-baseURL: "https://example.org/"
-title: "DebianTest"
-languageCode: "en-US"
+title: "Debian"
+baseURL: "http://outreachy.debian.net/"
+
 defaultContentLanguage: en
-enableEmoji: false
-enableGitInfo: true
-enableRobotsTXT: true
+defaultContentLanguageInSubdir: true
+
+rssLimit: 300
+
+archetypeDir: "archetypes"
+contentDir: "content"
+dataDir: "data"
+layoutDir: "layouts"
+publishDir: "public"
+
+buildDrafts: false
+buildFuture: false
+buildExpired: false
 canonifyURLs: true
+
+enableRobotsTXT: true
+enableGitInfo: true
+enableEmoji: true
+enableMissingTranslationPlaceholders: true
+disableRSS: false
+disableSitemap: false
+disable404: false
+disableHugoGeneratorInject: true
+
+pluralizeListTitles: false
+
 pagination:
- pagerSize: 6
+  pagerSize: 6
 enableInlineShortcodes: true
 
 markup:
- goldmark:
-  extensions:
-   definitionList: true
-   footnote: true
-   linkify: true
-   linkifyProtocol: https
-   strikethrough: true
-   table: true
-   taskList: true
-   typographer: true
-  parser:
-   autoHeadingID: true
-   autoHeadingIDType: github
-   wrapStandAloneImageWithinParagraph: true
-   attribute:
-    block: false
-    title: true
-  renderer:
-   hardWraps: false
-   unsafe: false
-   xhtml: false
+  goldmark:
+    extensions:
+      definitionList: true
+      footnote: true
+      linkify: true
+      linkifyProtocol: https
+      strikethrough: true
+      table: true
+      taskList: true
+      typographer: true
+    parser:
+      autoHeadingID: true
+      autoHeadingIDType: github
+      wrapStandAloneImageWithinParagraph: true
+      attribute:
+        block: false
+        title: true
+    renderer:
+      hardWraps: false
+      unsafe: false
+      xhtml: false
 
 params:
- author: Divine Attah-Ohiemi
- og_image:
- moto: "The Universal operating system"
- description: "A Hugo theme built as a test for Debian webwml variant."
- disable_theme_toggle: false
- disable_stay_uptodate: false
+  author: Divine Attah-Ohiemi
+  og_image:
+  moto: "The Universal operating system"
+  description: "A Hugo theme built as a test for Debian webwml variant."
+  keywords: "debian, GNU, linux, unix, open source, free, DFSG"
 
- p1:
-  heading: "Our mission"
-  image: "images/pages/our-mission.png"
-  content:
-   - text:
-      "To provide a universal operating system that is free and open source."
-   - text:
-      "To provide a universal operating system that is free and open source."
-   - text:
-      "To provide a universal operating system that is free and open source."
- p2:
-  heading: "Our vision"
-  image: "images/pages/our-vision.png"
-  content:
-   - text:
-      "To provide a universal operating system that is free and open source."
-   - text:
-      "To provide a universal operating system that is free and open source."
-   - text:
-      "To provide a universal operating system that is free and open source."
+  # Prefix of link to the git commit detail page. GitInfo must be enabled.
+  gitUrlPrefix: "https://gitlab.com/"
 
- social_media:
-  x:
-   enabled: true
-   url: "https://x.com/"
-   icon: "fab fa-x"
-  gitlab:
-   enabled: true
-   url: "https://gitlab.com/"
-   icon: "fab fa-gitlab"
-  maillist:
-   enabled: true
-   url: "https://lists.debian.org/"
-   icon: "fas fa-envelope"
+  gitLabRepo: "debian-test"
+  gitLabBranch: "master"
+
+  social:
+    x:
+      enabled: true
+      url: "https://x.com/"
+      icon: "fab fa-x"
+    linkedin:
+      enabled: true
+      url: "https://linkedin.com/"
+      icon: "fab fa-linkedin"
+    gitlab:
+      enabled: true
+      url: "https://gitlab.com/"
+      icon: "fab fa-gitlab"
+
+  languages:
+    en:
+      languageName: "English"
+      weight: 1
+      params:
+        languageName: "English"
+        direction: "ltr"
+
+    fr:
+      languageName: "French"
+      weight: 2
+      params:
+        languageName: "French"
+        direction: "ltr"
+
+    es:
+      languageName: "Spanish"
+      weight: 3
+      params:
+        languageName: "Spanish"
+        direction: "ltr"
+
+    ar:
+      languageName: "Arabic (coming soon)"
+      weight: 4
+      params:
+        languageName: "Arabic (coming soon)"
+        direction: "rtl"
+
+    pt-br:
+      languageName: "Brazilian Portuguese"
+      weight: 5
+      params:
+        languageName: "Brazilian Portuguese"
+        direction: "ltr"
 
 menu:
- main:
-  - name: "Home"
-    pageRef: "/"
-    weight: 10
-  - name: "Posts"
-    pageRef: "/posts"
-    weight: 20
-  - name: "Tags"
-    pageRef: "/tags"
-    weight: 30
-  - name: "About"
-    pageRef: "/about"
-    weight: 40
- footer:
-  - name: "Home"
-    pageRef: "/"
-    weight: 10
-  - name: "Posts"
-    pageRef: "/posts"
-    weight: 20
-  - name: "Tags"
-    pageRef: "/tags"
-    weight: 30
-  - name: "About"
-    pageRef: "/about"
-    weight: 40
-  - name: "Contact"
-    pageRef: "/contact"
-    weight: 50
-  - name: "Privacy Policy"
-    pageRef: "/privacy-policy"
-    weight: 60
-  - name: "Terms of Service"
-    pageRef: "/terms-of-service"
-    weight: 70
-  - name: "Sitemap"
-    pageRef: "/sitemap.xml"
-    weight: 80
-  - name: "RSS"
-    pageRef: "/index.xml"
-    weight: 90
-  - name: "Source Code"
-    pageRef: "https://gitlab.com/"
-    weight: 100
-  - name: "Mailing List"
-    pageRef: "https://lists.debian.org/"
-    weight: 110
-  - name: "Debian"
-    pageRef: "https://debian.org/"
-    weight: 120
-  - name: "Debian Wiki"
-    pageRef: "https://wiki.debian.org/"
-    weight: 130
-  - name: "Debian Planet"
-    pageRef: "https://planet.debian.org/"
-    weight: 140
-  - name: "Debian Security"
-    pageRef: "https://security.debian.org/"
-    weight: 150
-  - name: "Debian Bugs"
-    pageRef: "https://bugs.debian.org/"
-    weight: 160
-  - name: "Debian Mailing Lists"
-    pageRef: "https://lists.debian.org/"
-    weight: 170
-  - name: "Debian Forums"
-    pageRef: "https://forums.debian.net/"
-    weight: 180
-  - name: "Debian Documentation"
-    pageRef: "https://www.debian.org/doc/"
-    weight: 190
-  - name: "Debian Planet"
-    pageRef: "https://planet.debian.org/"
-    weight: 200
-  - name: "Debian Social"
-    pageRef: "https://wiki.debian.org/Teams/DebianSocial"
+  main:
+    - name: "Home"
+      pageRef: "/"
+      weight: 10
+    - name: "Posts"
+      pageRef: "/posts"
+      weight: 20
+    - name: "Tags"
+      pageRef: "/tags"
+      weight: 30
+    - name: "About"
+      pageRef: "/about"
+      weight: 40
+  footer:
+    - name: "Home"
+      pageRef: "/"
+      weight: 10
+    - name: "Posts"
+      pageRef: "/posts"
+      weight: 20
+    - name: "Tags"
+      pageRef: "/tags"
+      weight: 30
+    - name: "About"
+      pageRef: "/about"
+      weight: 40
+    - name: "Contact"
+      pageRef: "/contact"
+      weight: 50
+    - name: "Privacy Policy"
+      pageRef: "/privacy-policy"
+      weight: 60
+    - name: "Terms of Service"
+      pageRef: "/terms-of-service"
+      weight: 70
+    - name: "Sitemap"
+      pageRef: "/sitemap.xml"
+      weight: 80
+    - name: "RSS"
+      pageRef: "/index.xml"
+      weight: 90
+    - name: "Source Code"
+      pageRef: "https://gitlab.com/"
+      weight: 100
+    - name: "Mailing List"
+      pageRef: "https://lists.debian.org/"
+      weight: 110
+    - name: "Debian"
+      pageRef: "https://debian.org/"
+      weight: 120
+    - name: "Debian Wiki"
+      pageRef: "https://wiki.debian.org/"
+      weight: 130
+    - name: "Debian Planet"
+      pageRef: "https://planet.debian.org/"
+      weight: 140
+    - name: "Debian Security"
+      pageRef: "https://security.debian.org/"
+      weight: 150
+    - name: "Debian Bugs"
+      pageRef: "https://bugs.debian.org/"
+      weight: 160
+    - name: "Debian Mailing Lists"
+      pageRef: "https://lists.debian.org/"
+      weight: 170
+    - name: "Debian Forums"
+      pageRef: "https://forums.debian.net/"
+      weight: 180
+    - name: "Debian Documentation"
+      pageRef: "https://www.debian.org/doc/"
+      weight: 190
+    - name: "Debian Planet"
+      pageRef: "https://planet.debian.org/"
+      weight: 200
+    - name: "Debian Social"
+      pageRef: "https://wiki.debian.org/Teams/DebianSocial"
 
 privacy:
- disqus:
-  disable: false
- googleAnalytics:
-  anonymizeIP: true
-  disable: false
-  respectDoNotTrack: false
-  useSessionStorage: false
- instagram:
-  disable: false
-  simple: false
- twitter:
-  disable: false
-  enableDNT: false
-  simple: false
- vimeo:
-  disable: false
-  enableDNT: false
-  simple: false
- youtube:
-  disable: false
-  privacyEnhanced: true
+  disqus:
+    disable: true
+  googleAnalytics:
+    disable: true
+  instagram:
+    disable: true
+  twitter:
+    disable: true
+  vimeo:
+    disable: true
+  youtube:
+    disable: true
 
 module:
- hugoVersion:
-  extended: true
-  min: "0.116.0"
+  hugoVersion:
+    extended: true
+    min: "0.116.0"
