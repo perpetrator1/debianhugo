@@ -8,6 +8,7 @@ module.exports = {
       path.join(themeDir, "layouts/**/*.html"),
       path.join(themeDir, "content/**/*.md"),
       path.join(themeDir, "content/**/*.html"),
+      path.join(themeDir, "assets/scss/**/*.scss"),
     ],
   },
   darkMode: "media",
@@ -46,6 +47,13 @@ module.exports = {
       boxShadow: {
         "3xl": "8px 8px 0px 0px rgba(208, 213, 221, 1)",
       },
+    },
+    screens: {
+      sm: "640px",
+      md: "768px",
+      lg: "1100px",
+      xl: "1280px",
+      "2xl": "1536px",
     },
   },
   variants: {

@@ -1,2 +1,19 @@
-<h1>{{ site.Title }}</h1>
-{{ partial "menu.html" (dict "menuID" "main" "page" .) }}
+<header class="deb-header">
+  <nav class="deb-container">
+    <a href="{{ .Site.LanguagePrefix }}" class="logo"></a>
+    <ul></ul>
+    <button class="hamburger" title="show menu">
+      <div></div>
+      <div></div>
+      <div></div>
+    </button>
+  </nav>
+  <div class="deb-container deb-banner prose">
+    <h1>Debian Intro</h1>
+    <p>Introduction to Debian</p>
+    <div class="deb-search">
+      <input placeholder="Type your keywords here!" />
+      <i class="ti-search"></i>
+    </div>
+  </div>
+</header>

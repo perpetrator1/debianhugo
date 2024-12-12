@@ -10,6 +10,7 @@
     font-feature-settings:
       "liga" 1,
       "calt" 1; /* fix for Chrome */
+    --nav-height: 70px;
   }
 
   @supports (font-variation-settings: normal) {
@@ -58,6 +59,137 @@
   ::file-selector-button {
     @apply hidden;
   }
+}
+
+@layer components {
+  .deb-header {
+    @apply flex flex-col relative bg-white bg-cover bg-no-repeat shadow-md;
+    background-position: center;
+    background-image: url("/media/images/debian-cover-half.png");
+
+    &::before {
+      @apply bg-gray-300 absolute inset-0 opacity-80;
+      content: "";
+    }
+
+    nav {
+      @apply h-[var(--nav-height)] relative flex justify-between z-10;
+
+      a.logo {
+        background-image: url("/media/images/debian-text-logo.png");
+        @apply bg-no-repeat bg-contain h-[100%] w-[100%] z-[2];
+      }
+
+      ul {
+        @apply flex items-center list-none text-sm;
+        li {
+          @apply p-0 relative;
+          transition: transform 0.1s linear;
+
+          a {
+            @apply px-[10px] py-[13px] inline-block h-[43px] text-gray-800 uppercase cursor-pointer lg:text-gray-600 lg:drop-shadow-sm;
+            border: 1px solid transparent;
+            text-decoration: none;
+          }
+        }
+      }
+
+      button.hamburger {
+        @apply self-center size-[27px] border-none text-gray-600 p-0 mr-[20px] hidden relative z-[2] flex-col justify-around items-stretch drop-shadow-sm;
+        background: 0 0;
+
+        div:first-child {
+          transform-origin: top left;
+        }
+
+        div {
+          @apply h-[2px];
+          background: currentColor;
+          border-radius: 999px;
+          transition: transform 0.6s;
+        }
+
+        div:last-child {
+          transform-origin: bottom left;
+        }
+      }
+
+      &.show-menu button.hamburger {
+        div:first-child {
+          transform: rotate(45deg);
+        }
+        div:nth-child(2) {
+          transform: translateX(-200%) scaleX(0);
+        }
+        div:last-child {
+          transform: rotate(-45deg);
+        }
+      }
+    }
+
+    @media (max-width: 600px) {
+      nav {
+        @apply w-[calc(100%-30px)];
+      }
+    }
+
+    @media (max-width: 1100px) {
+      nav {
+        ul {
+          @apply fixed top-0 bottom-0 w-[100vw] left-[100%] bg-white flex-col leading-[3em] overflow-auto;
+          transition: left 0.2s ease;
+          li {
+            @apply text-center w-[100%];
+          }
+        }
+        & button.hamburger {
+          display: flex;
+        }
+        &.show-menu ul {
+          @apply left-0;
+        }
+      }
+    }
+  }
+
+  .deb-container {
+    @apply max-w-screen-xl w-11/12 mx-auto;
+  }
+
+  .deb-banner {
+    @apply text-gray-900 text-center px-0 py-[80px] relative;
+
+    h1 {
+      @apply text-inherit text-[45px];
+      text-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+    }
+
+    p {
+      @apply text-inherit text-[20px] opacity-[0.8];
+    }
+  }
+
+  .deb-search {
+    --input-height: 50px;
+    @apply relative w-[90%] max-w-[500px] m-auto;
+    input {
+      @apply w-[100%] h-[var(--input-height)] py-0 pr-[50px] pl-[20px] text-gray-500 text-[16px];
+      border-radius: calc(var(--input-height) / 2);
+      border: 0;
+      line-height: 1.5;
+      outline: 0;
+      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+    }
+    i {
+      @apply absolute top-[50%] right-[20px] text-[14px] text-gray-950;
+      transform: translateY(-50%);
+    }
+  }
+}
+
+p {
+  @apply text-gray-500;
+  font-size: 15px;
 }
 
 .prose h1,
@@ -158,34 +290,4 @@ details summary::marker {
 
 .highlight {
   @apply w-full max-w-full;
-}
-
-#congratulationsModal[x-cloak] {
-  display: none !important;
-}
-
-@media print {
-  body * {
-    @apply invisible;
-  }
-
-  #content,
-  #content * {
-    @apply visible;
-  }
-
-  #printButton,
-  #githubEdit,
-  #breadcrumb,
-  #mark-complete,
-  #learning-resources,
-  nav,
-  #other-resources-and-links,
-  .transition-200 {
-    @apply hidden !important;
-  }
-
-  #content {
-    @apply absolute left-0 top-0 w-full bg-white;
-  }
 }
