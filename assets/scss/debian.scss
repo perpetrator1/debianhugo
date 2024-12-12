@@ -152,6 +152,40 @@
     }
   }
 
+  .deb-footer {
+    @apply text-white bg-black mt-[160px] text-[14px] py-[20px] px-0;
+
+    & .deb-container {
+      @apply flex justify-between flex-wrap py-[20px] px-0;
+      line-height: 2.2em;
+      div {
+        flex: 1;
+        @apply max-w-[400px] ml-[10px];
+      }
+    }
+
+    @media (max-width: 1400px) {
+      & .deb-container {
+        @apply max-w-[900px];
+
+        div {
+          flex: unset;
+          @apply w-[200px] my-0 mx-auto pl-[50px] box-content;
+
+          &:last-child {
+            @apply w-[100%] my-[60px] mx-auto;
+          }
+        }
+      }
+    }
+
+    & a,
+    & p,
+    & h4 {
+      @apply text-white;
+    }
+  }
+
   .deb-container {
     @apply max-w-screen-xl w-11/12 mx-auto;
   }

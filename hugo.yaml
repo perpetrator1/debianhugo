@@ -63,10 +63,10 @@ params:
   keywords: "debian, GNU, linux, unix, open source, free, DFSG"
 
   # Prefix of link to the git commit detail page. GitInfo must be enabled.
-  gitUrlPrefix: "https://gitlab.com/"
+  gitUrlPrefix: "https://gitlab.com/Deaththekidd/debianhugo/-/commit/"
 
-  gitLabRepo: "debian-test"
-  gitLabBranch: "master"
+  gitLabRepo: "debianhugo"
+  gitLabBranch: "main"
 
   social:
     x:
@@ -133,7 +133,7 @@ menu:
       pageRef: "/about"
       weight: 40
   footer:
-    - name: "Home"
+    - name: "col-1"
       pageRef: "/"
       weight: 10
     - name: "Posts"

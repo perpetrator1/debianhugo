@@ -7,14 +7,10 @@
     {{ partial "head.html" . }}
   </head>
   <body class="bg-gray-50">
-    <header>
-      {{ partial "header.html" . }}
-    </header>
+    {{ partial "header.html" . }}
     <main id="content" class="content">
       {{ block "main" . }}{{ end }}
     </main>
-    <footer>
-      {{ partial "footer.html" . }}
-    </footer>
+    {{ partial "footer.html" . }}
   </body>
 </html>
