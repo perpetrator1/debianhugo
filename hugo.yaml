@@ -63,7 +63,7 @@ params:
   keywords: "debian, GNU, linux, unix, open source, free, DFSG"
 
   # Prefix of link to the git commit detail page. GitInfo must be enabled.
-  gitUrlPrefix: "https://gitlab.com/Deaththekidd/debianhugo/-/commit/"
+  gitUrlPrefix: "https://salsa.debian.org/Deaththekidd/debianhugo/-/commit/"
 
   gitLabRepo: "debianhugo"
   gitLabBranch: "main"
@@ -79,7 +79,7 @@ params:
       icon: "fab fa-linkedin"
     gitlab:
       enabled: true
-      url: "https://gitlab.com/"
+      url: "https://salsa.debian.org/"
       icon: "fab fa-gitlab"
 
   languages:
