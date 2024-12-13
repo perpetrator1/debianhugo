@@ -63,9 +63,11 @@
 
 @layer components {
   .deb-header {
-    @apply flex flex-col relative bg-white bg-cover bg-no-repeat shadow-md;
-    background-position: center;
-    background-image: url("/media/images/debian-cover-half.png");
+    @apply flex flex-col relative bg-white shadow-md;
+    &.bg-image {
+      @apply bg-center bg-cover bg-no-repeat;
+      background-image: url("/media/images/debian-cover-half.png");
+    }
 
     &::before {
       @apply bg-gray-300 absolute inset-0 opacity-80;
@@ -76,7 +78,7 @@
       @apply h-[var(--nav-height)] relative flex justify-between z-10;
 
       a.logo {
-        @apply h-[100%] z-[2] relative block;
+        @apply h-[100%] z-[2] relative flex;
         transition: none;
       }
 
