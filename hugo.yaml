@@ -85,41 +85,34 @@ params:
       url: "https://salsa.debian.org/webmaster-team/webwml"
       icon: "fab fa-gitlab"
 
-  languages:
-    en:
+languages:
+  en:
+    languageName: "English"
+    weight: 1
+    params:
       languageName: "English"
-      weight: 1
-      params:
-        languageName: "English"
-        direction: "ltr"
+      direction: "ltr"
 
-    fr:
+  fr:
+    languageName: "French"
+    weight: 2
+    params:
       languageName: "French"
-      weight: 2
-      params:
-        languageName: "French"
-        direction: "ltr"
+      direction: "ltr"
 
-    es:
+  es:
+    languageName: "Spanish"
+    weight: 3
+    params:
       languageName: "Spanish"
-      weight: 3
-      params:
-        languageName: "Spanish"
-        direction: "ltr"
+      direction: "ltr"
 
-    ar:
+  ar:
+    languageName: "Arabic (coming soon)"
+    weight: 4
+    params:
       languageName: "Arabic (coming soon)"
-      weight: 4
-      params:
-        languageName: "Arabic (coming soon)"
-        direction: "rtl"
-
-    pt-br:
-      languageName: "Brazilian Portuguese"
-      weight: 5
-      params:
-        languageName: "Brazilian Portuguese"
-        direction: "ltr"
+      direction: "rtl"
 
 menu:
   main:
@@ -132,9 +125,6 @@ menu:
     - name: "Planet"
       url: "https://planet.debian.org"
       weight: 30
-    - name: "Get Debian"
-      pageRef: "/distrib"
-      weight: 40
 
   community:
     - name: "News"

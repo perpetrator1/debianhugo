@@ -1,0 +1,6 @@
+filename: Translations in English
+key:
+  - id: open-language
+    translation:
+      one: null
+      other: Open language menu
