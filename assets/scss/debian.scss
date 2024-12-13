@@ -69,6 +69,18 @@
       background-image: url("/media/images/debian-cover-half.png");
     }
 
+    &.hero {
+      @apply min-h-[100vh];
+      .deb-banner {
+        @apply relative flex justify-center m-auto;
+        @media (max-width: 1000px) {
+          & {
+            @apply flex-col w-[100%];
+          }
+        }
+      }
+    }
+
     &::before {
       @apply bg-gray-300 absolute inset-0 opacity-80;
       content: "";
@@ -117,6 +129,10 @@
         @apply self-center size-[27px] border-none text-gray-600 p-0 mr-[20px] hidden relative z-[2] flex-col justify-around items-stretch drop-shadow-sm;
         background: 0 0;
 
+        &:focus {
+          outline: 0;
+        }
+
         div:first-child {
           transform-origin: top left;
         }
@@ -157,6 +173,11 @@
         ul {
           @apply fixed top-0 bottom-0 w-[100vw] left-[100%] bg-white flex-col leading-[3em] overflow-auto;
           transition: left 0.2s ease;
+          &::before,
+          &::after {
+            @apply block m-auto;
+            content: "";
+          }
           li {
             @apply text-center w-[100%];
           }
@@ -270,6 +291,11 @@
       transform: translateY(-50%);
     }
   }
+}
+
+html,
+body {
+  overflow-x: hidden;
 }
 
 p {

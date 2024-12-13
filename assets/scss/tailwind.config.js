@@ -9,6 +9,7 @@ module.exports = {
       path.join(themeDir, "content/**/*.md"),
       path.join(themeDir, "content/**/*.html"),
       path.join(themeDir, "assets/scss/**/*.scss"),
+      path.join(themeDir, "assets/js/**/*.js"),
     ],
   },
   darkMode: "media",

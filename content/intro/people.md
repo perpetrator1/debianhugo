@@ -1,4 +1,4 @@
 +++
 title = 'People'
-description = 'Introduction to Debian'
+description = 'People: Who we are and what we do'
 +++

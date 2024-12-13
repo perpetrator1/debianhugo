@@ -44,11 +44,11 @@
 {{ block "title" . }}
   <title>
     {{ if .IsHome }}
-      {{ $.Site.Title }}
+      {{ $.Site.Title }} -- The Universal Operating System
       {{ with $.Site.Params.Subtitle }}— {{ . }}{{ end }}
     {{ else }}
-      {{ .Title }} ::
-      {{ $.Site.Title }}
+      {{ $.Site.Title }} --
+      {{ .Description }}
       {{ with $.Site.Params.Subtitle }}— {{ . }}{{ end }}
     {{ end }}
   </title>
