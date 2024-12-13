@@ -155,6 +155,22 @@
   .deb-footer {
     @apply text-white bg-black mt-[160px] text-[14px] py-[20px] px-0;
 
+    & a {
+      @apply flex items-center;
+      i {
+        @apply mr-[10px] text-white;
+        vertical-align: sub;
+      }
+    }
+
+    & h4 {
+      margin: 1.2em 0;
+    }
+
+    .deb-footer-logo {
+      @apply w-[80%] block;
+    }
+
     & .deb-container {
       @apply flex justify-between flex-wrap py-[20px] px-0;
       line-height: 2.2em;
@@ -187,7 +203,7 @@
   }
 
   .deb-container {
-    @apply max-w-screen-xl w-11/12 mx-auto;
+    @apply max-w-[1600px] w-11/12 mx-auto;
   }
 
   .deb-banner {
@@ -224,6 +240,22 @@
 p {
   @apply text-gray-500;
   font-size: 15px;
+}
+
+h4 {
+  @apply text-[20px];
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  @apply text-gray-900;
+  font-weight: 700;
+  line-height: 1.2;
+  margin-top: 0;
 }
 
 .prose h1,

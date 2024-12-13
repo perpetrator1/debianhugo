@@ -70,16 +70,19 @@ params:
 
   social:
     x:
+      name: "Twitter"
       enabled: true
-      url: "https://x.com/"
+      url: "https://x.com/debian"
       icon: "fab fa-x"
     linkedin:
+      name: "Linkedin"
       enabled: true
-      url: "https://linkedin.com/"
+      url: "https://www.linkedin.com/company/debian/"
       icon: "fab fa-linkedin"
     gitlab:
+      name: "Gitlab"
       enabled: true
-      url: "https://salsa.debian.org/"
+      url: "https://salsa.debian.org/webmaster-team/webwml"
       icon: "fab fa-gitlab"
 
   languages:
@@ -133,7 +136,47 @@ menu:
       pageRef: "/distrib"
       weight: 40
 
-  footer:
+  community:
+    - name: "News"
+      pageRef: "/News"
+      weight: 10
+    - name: "Project News"
+      pageRef: "/News/weekly"
+      weight: 20
+    - name: "Events"
+      pageRef: "/events"
+      weight: 30
+    - name: "Debian Wiki"
+      url: "https://wiki.debian.org/"
+      weight: 40
+    - name: "The Debian Blog"
+      url: "https://bits.debian.org/"
+      weight: 50
+    - name: "Debian Micronews"
+      url: "https://micronews.debian.org/"
+      weight: 60
+    - name: "Debian Planet"
+      url: "https://planet.debian.org/"
+      weight: 70
+
+  development:
+    - name: "Developers' Corner"
+      pageRef: "/devel"
+      weight: 10
+    - name: "Debian Packages"
+      pageRef: "/distrib/packages"
+      weight: 20
+    - name: "Pure Blends"
+      pageRef: "/blends"
+      weight: 30
+    - name: "Bug reports"
+      pageRef: "/Bugs"
+      weight: 40
+    - name: "Mailing Lists"
+      pageRef: "/MailingLists"
+      weight: 50
+
+  policies:
     - name: "About"
       pageRef: "/intro/about"
       weight: 10
@@ -149,79 +192,43 @@ menu:
     - name: "Legal Info"
       pageRef: "/legal"
       weight: 50
+
+  support:
+    - name: "Support"
+      pageRef: "/support"
+      weight: 10
+    - name: "Debian International"
+      pageRef: "/international"
+      weight: 20
+    - name: "Security Information"
+      pageRef: "/security"
+      weight: 30
+    - name: "Documentation"
+      pageRef: "/doc"
+      weight: 40
+    - name: "Release Info"
+      pageRef: "/releases"
+      weight: 50
+
+  download:
+    - name: "Getting Debian"
+      pageRef: "/distrib"
+      weight: 10
+    - name: "Network Install"
+      pageRef: "/distrib/netlist"
+      weight: 20
+    - name: "CD/USB ISO images"
+      pageRef: "/CD"
+      weight: 30
+    - name: "Site Map"
+      pageRef: "/sitemap"
+      weight: 40
+    - name: "Search"
+      url: "https://search.debian.org"
+      weight: 50
     - name: "Help Debian"
       pageRef: "/intro/help"
       weight: 60
-
-    - name: "Getting Debian"
-      pageRef: "/distrib"
-      weight: 70
-    - name: "Network Install"
-      pageRef: "/distrib/netlist"
-      weight: 80
-    - name: "CD/USB ISO images"
-      pageRef: "/CD"
-      weight: 90
-    - name: "Pure Blends"
-      pageRef: "/blends"
-      weight: 100
-    - name: "Debian Packages"
-      pageRef: "/distrib/packages"
-      weight: 110
-    - name: "Developers' Corner"
-      pageRef: "/devel"
-      weight: 120
-
-    - name: "News"
-      pageRef: "/News"
-      weight: 130
-    - name: "Project News"
-      pageRef: "/News/weekly"
-      weight: 140
-    - name: "Events"
-      pageRef: "/events"
-      weight: 150
-    - name: "Documentation"
-      pageRef: "/doc"
-      weight: 160
-    - name: "Release Info"
-      pageRef: "/releases"
-      weight: 170
-    - name: "Debian Wiki"
-      url: "https://wiki.debian.org/"
-      weight: 180
-
-    - name: "Support"
-      pageRef: "/support"
-      weight: 190
-    - name: "Debian International"
-      pageRef: "/international"
-      weight: 200
-    - name: "Security Information"
-      pageRef: "/security"
-      weight: 210
-    - name: "Bug reports"
-      pageRef: "/Bugs"
-      weight: 220
-    - name: "Mailing Lists"
-      pageRef: "/MailingLists"
-      weight: 230
-
-    - name: "Site Map"
-      pageRef: "/sitemap"
-      weight: 240
-    - name: "Search"
-      url: "https://search.debian.org"
-      weight: 250
-    - name: "The Debian Blog"
-      url: "https://bits.debian.org/"
-      weight: 260
-    - name: "Debian Micronews"
-      url: "https://micronews.debian.org/"
-      weight: 270
-    - name: "Debian Planet"
-      url: "https://planet.debian.org/"
-      weight: 280
 
 privacy:
   disqus:

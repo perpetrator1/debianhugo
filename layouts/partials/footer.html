@@ -1,3 +1,104 @@
 <footer class="deb-footer">
-  <div class="deb-container"></div>
+  <div class="deb-container">
+    <div>
+      <h4>Community</h4>
+      {{- range site.Menus.community }}
+        {{ if .URL }}
+          <a href="{{ .URL }}">{{ .Name }}</a>
+        {{ else if .PageRef }}
+          <a href="{{ printf "%s%s" site.LanguagePrefix .PageRef | absURL }}"
+            >{{ .Name }}</a
+          >
+        {{ end }}
+      {{- end }}
+    </div>
+    <div>
+      <h4>Development</h4>
+      {{- range site.Menus.development }}
+        {{ if .URL }}
+          <a href="{{ .URL }}">{{ .Name }}</a>
+        {{ else if .PageRef }}
+          <a href="{{ printf "%s%s" site.LanguagePrefix .PageRef | absURL }}"
+            >{{ .Name }}</a
+          >
+        {{ end }}
+      {{- end }}
+
+      {{ with .Site.Params.social.gitlab }}
+        {{ if .enabled }}
+          <a
+            href="{{ .url }}"
+            target="_blank"
+            rel="noopener noreferrer"
+            title="gitlab"
+          >
+            <i class="{{ .icon }}"></i>
+            GitLab
+          </a>
+        {{ end }}
+      {{ end }}
+    </div>
+    <div>
+      <h4>Download</h4>
+      {{- range site.Menus.download }}
+        {{ if .URL }}
+          <a href="{{ .URL }}">{{ .Name }}</a>
+        {{ else if .PageRef }}
+          <a href="{{ printf "%s%s" site.LanguagePrefix .PageRef | absURL }}"
+            >{{ .Name }}</a
+          >
+        {{ end }}
+      {{- end }}
+    </div>
+    <div>
+      <h4>Policies</h4>
+      {{- range site.Menus.policies }}
+        {{ if .URL }}
+          <a href="{{ .URL }}">{{ .Name }}</a>
+        {{ else if .PageRef }}
+          <a href="{{ printf "%s%s" site.LanguagePrefix .PageRef | absURL }}"
+            >{{ .Name }}</a
+          >
+        {{ end }}
+      {{- end }}
+    </div>
+    <div>
+      <h4>Support</h4>
+      {{- range site.Menus.support }}
+        {{ if .URL }}
+          <a href="{{ .URL }}">{{ .Name }}</a>
+        {{ else if .PageRef }}
+          <a href="{{ printf "%s%s" site.LanguagePrefix .PageRef | absURL }}"
+            >{{ .Name }}</a
+          >
+        {{ end }}
+      {{- end }}
+    </div>
+    <div>
+      <h4>Follow Us</h4>
+      {{ range $key, $value := .Site.Params.social }}
+        {{ if and (eq $key "gitlab") (not $value.enabled) }}
+          {{/* Skip the GitLab entry if it is enabled */}}
+        {{ else if (and (ne $key "gitlab") $value.enabled) }}
+          <a
+            href="{{ $value.url }}"
+            target="_blank"
+            rel="noopener noreferrer"
+            title="{{ $key }}"
+          >
+            <i class="{{ $value.icon }}"></i>
+            {{ $value.name }}
+          </a>
+        {{ end }}
+      {{ end }}
+    </div>
+    <div>
+      <img
+        class="deb-footer-logo"
+        src="/media/images/debian-white.png"
+        alt="footer logo"
+        srcset=""
+      />
+    </div>
+  </div>
 </footer>
