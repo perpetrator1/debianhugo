@@ -11,6 +11,20 @@
       "liga" 1,
       "calt" 1; /* fix for Chrome */
     --nav-height: 70px;
+    --border-radius: 6px;
+    --primary-color: #d31156;
+    --body-color: #f9f9f9;
+    --text-color: #636363;
+    --text-color-dark: #242738;
+    --white-color: #ffffff;
+    --font-family: Inter;
+    --dark-body-color: #010409;
+    --dark-text-color: #eeeeec;
+    --dark-text-color-dark: white;
+    --dark-white-color: #16171d;
+    --dark-light-color: ;
+    --color-deb-red: #d31156;
+    --color-deb-brown: #54313d;
   }
 
   @supports (font-variation-settings: normal) {
@@ -47,6 +61,12 @@
       url("/fonts/outfit/OutfitVariable.woff2") format("woff2-variations");
   }
 
+  html,
+  body {
+    overflow-x: hidden;
+    min-width: 320px;
+  }
+
   h1,
   h2,
   h3,
@@ -54,6 +74,19 @@
   h5,
   h6 {
     font-family: Outfit;
+    @apply text-gray-900;
+    font-weight: 700;
+    line-height: 1.2;
+    margin-top: 0;
+  }
+
+  p {
+    @apply text-gray-500;
+    font-size: 15px;
+  }
+
+  h4 {
+    @apply text-[20px];
   }
 
   ::file-selector-button {
@@ -71,18 +104,128 @@
 
     &.hero {
       @apply min-h-[100vh];
+      background-image: url("/media/images/debian-cover.png");
       .deb-banner {
         @apply relative flex justify-center m-auto;
+        .hero-logo {
+          background: url("/media/images/debian-red.png") no-repeat;
+          background-position: 100% 30px;
+          background-size: auto 410px;
+          filter: drop-shadow(20px 20px 20px #d31155);
+          width: 500px;
+        }
+
+        .hero-text {
+          padding: 80px 0;
+          margin: 0 60px;
+          text-shadow: 0 0 20px #000;
+          width: 600px;
+          h1 {
+            @apply text-gray-900;
+            font-size: 35px;
+            font-weight: 400;
+            line-height: 1.4;
+            text-shadow: 0 2px 20px rgba(0, 0, 0, 0.2);
+            margin-bottom: 23px;
+          }
+          p {
+            color: inherit;
+            line-height: 1.8;
+            font-size: 19px;
+            opacity: 1;
+          }
+          & > div:first-child {
+            display: none;
+            h1 {
+              font-size: 56px;
+              font-weight: 700;
+            }
+          }
+          & > div:last-child {
+            margin: 40px 0;
+          }
+        }
+
+        @media (max-width: 1400px) {
+          .hero-logo {
+            @apply ml-[-7vw];
+            background-size: auto 380px;
+          }
+
+          .hero-text {
+            margin: 0;
+            margin-left: 10px;
+            width: 540px;
+            h1 {
+              font-size: 30px;
+              margin-bottom: 0;
+            }
+            p {
+              font-size: 17.4px;
+            }
+            & > div:last-child {
+              margin: 30px 0;
+            }
+          }
+        }
+        @media (max-width: 1150px) {
+          .hero-text {
+            width: 455px;
+          }
+        }
         @media (max-width: 1000px) {
           & {
             @apply flex-col w-[100%];
+          }
+          .hero-logo {
+            @apply m-auto w-[75.5vw] h-[50vw] max-h-[350px] max-w-[528px] mt-[-60px];
+            background-size: auto 100%;
+            background-position: center;
+          }
+
+          .hero-text {
+            padding-top: 0;
+            padding-bottom: 40px;
+            margin: auto;
+            text-align: center;
+            & > div:first-child {
+              display: block;
+            }
+            & > div:nth-child(2) {
+              display: none;
+            }
+            & > div:last-child {
+              margin: 60px 0;
+            }
+          }
+        }
+        @media (max-width: 540px) {
+          .hero-text {
+            width: 90%;
+            & h1 {
+              font-size: 26px;
+            }
+            & > div:first-child h1 {
+              font-size: 44px;
+            }
+            & > div:first-child p {
+              font-size: 18px;
+            }
+            & > div:last-child {
+              margin: 30px 0;
+            }
+          }
+        }
+        @media (max-width: 380px) {
+          .hero-text > div:first-child p {
+            font-size: 18px;
           }
         }
       }
     }
 
     &::before {
-      @apply bg-gray-300 absolute inset-0 opacity-80;
+      @apply bg-red-100 absolute inset-0 opacity-80;
       content: "";
     }
 
@@ -113,7 +256,7 @@
               bottom: 0;
               width: 100%;
               height: 2px;
-              background-color: #333;
+              @apply bg-red-600;
               transform: scaleX(0);
               transition: transform 0.3s ease;
             }
@@ -291,32 +434,6 @@
       transform: translateY(-50%);
     }
   }
-}
-
-html,
-body {
-  overflow-x: hidden;
-}
-
-p {
-  @apply text-gray-500;
-  font-size: 15px;
-}
-
-h4 {
-  @apply text-[20px];
-}
-
-h1,
-h2,
-h3,
-h4,
-h5,
-h6 {
-  @apply text-gray-900;
-  font-weight: 700;
-  line-height: 1.2;
-  margin-top: 0;
 }
 
 .prose h1,
