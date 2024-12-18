@@ -250,6 +250,10 @@
             & > div:last-child {
               margin: 30px 0;
             }
+            .deb-btn {
+              @apply w-[36vw];
+              font-size: 2.7vw;
+            }
           }
         }
         @media (max-width: 380px) {
@@ -261,7 +265,7 @@
     }
 
     &::before {
-      @apply bg-red-100 absolute inset-0 opacity-80;
+      @apply bg-gray-200 absolute inset-0 opacity-80;
       content: "";
     }
 
