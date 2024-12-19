@@ -8,7 +8,36 @@
   </head>
   <body class="bg-gray-50">
     {{ partial "header-banner.html" . }}
-    <main id="content" class="content">fff</main>
+    <section class="py-[80px] px-0 w-[90%] m-auto">
+      <h2 class="text-center mb-[20px]">Debian is an Operating System</h2>
+      <div class="deb-container flex flex-wrap justify-center mt-[30px]">
+        {{ range .Params.urls.os }}
+          <a
+            href="{{ absLangURL "" }}{{ .url }}"
+            class="block w-[300px] min-h-[250px] m-[10px] py-[40px] px-[30px] text-center deb-card"
+          >
+            <i class="{{ .icon }} text-[40px]"></i>
+            <h3 class="my-[20px] mx-0">{{ .name }}</h3>
+            <p>{{ .description }}</p></a
+          >
+        {{ end }}
+      </div>
+    </section>
+    <section class="py-[80px] px-0 w-[90%] m-auto border-t border-gray-400">
+      <h2 class="text-center mb-[20px]">Debian is a Community</h2>
+      <div class="deb-container flex flex-wrap justify-center mt-[30px]">
+        {{ range .Params.urls.community }}
+          <a
+            href="{{ absLangURL "" }}{{ .url }}"
+            class="block w-[300px] min-h-[250px] m-[10px] py-[40px] px-[30px] text-center deb-card"
+          >
+            <i class="{{ .icon }} text-[40px]"></i>
+            <h3 class="my-[20px] mx-0">{{ .name }}</h3>
+            <p>{{ .description }}</p></a
+          >
+        {{ end }}
+      </div>
+    </section>
     {{ partial "footer.html" . }}
   </body>
 </html>
