@@ -13,14 +13,19 @@
       <div class="deb-container flex flex-wrap justify-center mt-[30px]">
         {{ range .Params.urls.os }}
           <a
-            href="{{ absLangURL "" }}{{ .url }}"
+            href="{{ if .external }}
+              {{ .url }}
+            {{ else }}
+              {{ absLangURL "" }}{{ .url }}
+            {{ end }}"
             class="block w-[300px] min-h-[250px] m-[10px] py-[40px] px-[30px] text-center deb-card"
           >
             <i class="{{ .icon }} text-[40px]"></i>
             <h3 class="my-[20px] mx-0">{{ .name }}</h3>
-            <p>{{ .description }}</p></a
-          >
+            <p>{{ .description }}</p>
+          </a>
         {{ end }}
+
       </div>
     </section>
     <section class="py-[80px] px-0 w-[90%] m-auto border-t border-gray-400">
