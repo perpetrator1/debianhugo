@@ -63,8 +63,8 @@
 
   html,
   body {
-    overflow-x: hidden;
     min-width: 320px;
+    color: var(--text-color);
   }
 
   h1,
@@ -106,6 +106,39 @@
   a:focus {
     text-decoration: none;
     color: var(--primary-color);
+  }
+
+  main {
+    --margins: 30px;
+    --sidebar-width: 250px;
+    @apply flex items-start;
+    min-height: calc(100vh - 674px);
+  }
+
+  details {
+    position: relative;
+    padding: 1.2em;
+    margin: 40px 0;
+    cursor: pointer;
+    font-size: 0.9em;
+    summary {
+      display: block;
+      font-size: 1.2em;
+      text-shadow: 0 0 1px;
+      &::after {
+        display: block;
+        content: "\e64b";
+        font-family: themify;
+        position: absolute;
+        top: 0.7em;
+        right: 1em;
+        font-size: 1.2em;
+        text-shadow: 0 0 1px;
+      }
+    }
+    &.card {
+      border: 1px solid rgba(127, 127, 127, 0.15);
+    }
   }
 
   ::file-selector-button {
