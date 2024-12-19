@@ -1,19 +1,21 @@
 {{ define "main" }}
   {{ partial "header.html" . }}
-  <main class="max-w-[1800px] flex-wrap justify-center m-auto mt-[30px]">
-    <article class="m-0 w-[90%] max-w-[800px] p-0 prose">
-      <h1 class="font-semibold text-3xl mb-0">{{ .Params.description }}</h1>
+  <main class="max-w-[1800px] flex-wrap justify-center m-auto mt-[30px] prose">
+    <article class="m-0 w-[90%] max-w-[800px] p-0">
+      <h1 class="font-semibold text-3xl">{{ .Params.description }}</h1>
       <details class="deb-card hidden max-xl:block text-[var(--text-color)]">
         <summary>Table of Contents</summary>
+        {{ .TableOfContents }}
       </details>
       <div class="break-words">
         {{ .Content }}
       </div>
     </article>
     <details
-      class="deb-card w-[300px] m-0 ml-[var(--margins)] sticky top-[var(--margins)] max-xl:hidden"
+      class="deb-card w-[300px] m-0 ml-[var(--margins)] sticky top-[var(--margins)] max-xl:hidden text-[var(--text-color)]"
     >
       <summary>Table of Contents</summary>
+      {{ .TableOfContents }}
     </details>
   </main>
 {{ end }}
