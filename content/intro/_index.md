@@ -1,5 +1,5 @@
-+++
-title = 'Debian Intro'
-description = 'Introduction to Debian'
-layout = "unique"
-+++
+---
+title: "Debian Intro"
+description: "Introduction to Debian"
+layout: "unique"
+---
