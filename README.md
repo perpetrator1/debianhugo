@@ -1,4 +1,4 @@
-# Debian website
+# Debian Website
 
 This is the git repository for the Debian Hugo Theme.
 
@@ -10,20 +10,20 @@ This is the git repository for the Debian Hugo Theme.
 
 ## Installation
 
-    ```bash
-    git clone https://salsa.debian.org/Deaththekidd/debianhugo.git
-    cd debianhugo
-    yarn install
-    ```
+```bash
+git clone https://salsa.debian.org/Deaththekidd/debianhugo.git
+cd debianhugo
+yarn install
+```
 
-## Development
+## Develop
 
-    ```bash
-    hugo serve
-    ```
+```bash
+hugo serve
+```
 
 ## Build
 
-    ```bash
-    hugo --destination=/path/to/output/directory
-    ```
+```bash
+hugo --destination=/path/to/output/directory
+```
