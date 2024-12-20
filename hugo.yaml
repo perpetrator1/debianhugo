@@ -87,6 +87,7 @@ params:
 
 languages:
   en:
+    contentDir: "content/en"
     languageName: "English"
     weight: 1
     params:
@@ -94,6 +95,7 @@ languages:
       direction: "ltr"
 
   fr:
+    contentDir: "content/fr"
     languageName: "French"
     weight: 2
     params:
@@ -101,6 +103,7 @@ languages:
       direction: "ltr"
 
   es:
+    contentDir: "content/es"
     languageName: "Spanish"
     weight: 3
     params:
@@ -108,10 +111,11 @@ languages:
       direction: "ltr"
 
   ar:
-    languageName: "Arabic (coming soon)"
+    contentDir: "content/ar"
+    languageName: "Arabic"
     weight: 4
     params:
-      languageName: "Arabic (coming soon)"
+      languageName: "Arabic"
       direction: "rtl"
 
 menu:

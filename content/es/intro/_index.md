@@ -1,5 +1,5 @@
 ---
-title: "Debian Intro"
+title: "Debian Intro - Spanish"
 description: "Introduction to Debian"
 urls:
   os:
@@ -83,12 +83,12 @@ urls:
       description: "Debian's Diversity Statement"
       icon: "ti-face-smile"
     - url: "code_of_conduct"
-      name: "For Partcipants"
+      name: "For Participants"
       description: "Debian's Code of Conduct"
       icon: "ti-user"
     - url: "partners"
       name: "Partners"
-      description: "Companies and organizations assiting the Debian project"
+      description: "Companies and organizations assisting the Debian project"
       icon: "ti-briefcase"
     - url: "donations"
       name: "Donations"

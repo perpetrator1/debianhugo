@@ -1,6 +1,6 @@
 ---
 title: "People"
-description: "People: Who we are and what we do (Spanish)"
+description: "People: Who we are and what we do"
 ---
 
 ## How it all started
