@@ -1,7 +1,6 @@
 ---
 title: "Debian Intro"
 description: "Introduction to Debian"
-layout: "unique"
 urls:
   os:
     - url: "distrib"

@@ -11,7 +11,7 @@ It started as a small, tightly-knit group of Free Software hackers and gradually
 
 ## Developers and Contributors
 
-Debian is an all-volunteer organization. More than thousand active developers spread [around the world](https://www.debian.org/devel/developers.loc) work on Debian in their spare time. Few of us have actually met in person. Instead, we communicate primarily through email (mailing lists at [lists.debian.org](https://list.debian.org)) and IRC (channel #debian at irc.debian.org).
+Debian is an all-volunteer organization. More than thousand active developers spread [around the world]({{<baseurl>}}devel/developers.loc) work on Debian in their spare time. Few of us have actually met in person. Instead, we communicate primarily through email (mailing lists at [lists.debian.org](https://list.debian.org)) and IRC (channel #debian at irc.debian.org).
 
 The complete list of official Debian members can be found on [nm.debian.org](https://nm.debian.org/members), and [contributors.debian.org](https://contributors.debian.org/) shows a list of all contributors and teams who work on the Debian distribution.
 
