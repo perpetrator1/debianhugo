@@ -29,36 +29,33 @@
 
   @supports (font-variation-settings: normal) {
     :root {
-      font-family: "InterVariable", sans-serif;
+      font-family: "IBM Plex Sans", sans-serif;
       font-optical-sizing: auto;
     }
   }
 
   @font-face {
-    font-family: InterVariable;
+    font-family: "IBM Plex Sans";
     font-style: normal;
     font-weight: 100 900;
     font-display: swap;
-    src: url("/fonts/inter/InterVariable.woff2") format("woff2");
+    src: url("/fonts/IBM_Plex_Sans/IBMPlexSans.woff2") format("woff2");
   }
 
   @font-face {
-    font-family: InterVariable;
+    font-family: "IBM Plex Sans";
     font-style: italic;
     font-weight: 100 900;
     font-display: swap;
-    src: url("/fonts/inter/InterVariable-Italic.woff2") format("woff2");
+    src: url("/fonts/IBM_Plex_Sans/IBMPlexSans-Italic.woff2") format("woff2");
   }
 
   @font-face {
-    font-family: "Outfit";
+    font-family: "IBM Plex Sans Bold";
     font-style: normal;
     font-weight: 100 900;
     font-display: swap;
-    src:
-      url("/fonts/outfit/OutfitVariable.woff2")
-        format("woff2 supports variations"),
-      url("/fonts/outfit/OutfitVariable.woff2") format("woff2-variations");
+    src: url("/fonts/IBM_Plex_Sans/IBMPlexSans-Bold.woff2") format("woff2");
   }
 
   html,
@@ -73,7 +70,7 @@
   h4,
   h5,
   h6 {
-    font-family: Outfit;
+    font-family: "IBM Plex Sans Bold", sans-serif;
     @apply text-gray-900;
     font-weight: 700;
     line-height: 1.2;
@@ -610,32 +607,6 @@
   @apply visible;
 }
 
-nav#TableOfContents ul {
-  @apply list-none;
-}
-
-nav#TableOfContents li {
-  @apply my-0 ps-0;
-}
-
-nav#TableOfContents li a {
-  @apply block border-b-2 border-l-8 border-r-2 border-t-2 border-transparent px-3 py-1 no-underline;
-}
-
-nav#TableOfContents li a.active-element {
-  @apply rounded-lg border-green-700 bg-green-50 text-green-700;
-}
-
-nav#TableOfContents ul:first-child {
-  @apply ps-0;
-}
-
-.prose
-  nav#TableOfContents
-  :where(ul):not(:where([class~="not-prose"], [class~="not-prose"] *)) {
-  @apply ps-4;
-}
-
 .prose :where(pre):not(:where([class~="not-prose"], [class~="not-prose"] *)) {
   @apply max-w-full overflow-x-auto;
 }
@@ -663,21 +634,4 @@ details summary::marker {
 
 .prose code {
   @apply break-all;
-}
-
-.toc-container {
-  max-height: calc(100vh - 5rem);
-}
-
-.toc-scrollbar::-webkit-scrollbar {
-  @apply hidden;
-}
-
-.toc-scrollbar {
-  -ms-overflow-style: none;
-  scrollbar-width: none;
-}
-
-.highlight {
-  @apply w-full max-w-full;
 }
