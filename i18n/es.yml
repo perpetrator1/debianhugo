@@ -1,0 +1,34 @@
+filename: Translations in Spanish
+key:
+  - id: open-language
+    translation:
+      one: null
+      other: Abrir menú de idioma
+  - id: toc
+    translation:
+      one: null
+      other: Tabla de Contenidos
+  - id: community
+    translation:
+      one: null
+      other: Comunidad
+  - id: development
+    translation:
+      one: null
+      other: Desarrollo
+  - id: download
+    translation:
+      one: null
+      other: Descargar
+  - id: policies
+    translation:
+      one: null
+      other: Políticas
+  - id: support
+    translation:
+      one: null
+      other: Soporte
+  - id: follow-us
+    translation:
+      one: null
+      other: Síguenos

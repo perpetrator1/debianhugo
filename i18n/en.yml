@@ -4,3 +4,31 @@ key:
     translation:
       one: null
       other: Open language menu
+  - id: toc
+    translation:
+      one: null
+      other: Table of Contents
+  - id: community
+    translation:
+      one: null
+      other: Community
+  - id: development
+    translation:
+      one: null
+      other: Development
+  - id: download
+    translation:
+      one: null
+      other: Download
+  - id: policies
+    translation:
+      one: null
+      other: Policies
+  - id: support
+    translation:
+      one: null
+      other: Support
+  - id: follow-us
+    translation:
+      one: null
+      other: Follow Us

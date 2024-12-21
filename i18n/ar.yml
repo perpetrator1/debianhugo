@@ -1,0 +1,34 @@
+filename: Translations in Arabic
+key:
+  - id: open-language
+    translation:
+      one: null
+      other: فتح قائمة اللغة
+  - id: toc
+    translation:
+      one: null
+      other: جدول المحتويات
+  - id: community
+    translation:
+      one: null
+      other: المجتمع
+  - id: development
+    translation:
+      one: null
+      other: التطوير
+  - id: download
+    translation:
+      one: null
+      other: تحميل
+  - id: policies
+    translation:
+      one: null
+      other: السياسات
+  - id: support
+    translation:
+      one: null
+      other: الدعم
+  - id: follow-us
+    translation:
+      one: null
+      other: تابعنا

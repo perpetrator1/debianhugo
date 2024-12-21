@@ -1,0 +1,34 @@
+filename: Translations in French
+key:
+  - id: open-language
+    translation:
+      one: null
+      other: Ouvrir le menu de la langue
+  - id: toc
+    translation:
+      one: null
+      other: Table des matières
+  - id: community
+    translation:
+      one: null
+      other: Communauté
+  - id: development
+    translation:
+      one: null
+      other: Développement
+  - id: download
+    translation:
+      one: null
+      other: Télécharger
+  - id: policies
+    translation:
+      one: null
+      other: Politiques
+  - id: support
+    translation:
+      one: null
+      other: Soutien
+  - id: follow-us
+    translation:
+      one: null
+      other: Suivez-nous
