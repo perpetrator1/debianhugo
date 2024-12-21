@@ -1,0 +1,104 @@
+main:
+  - name: "Blog"
+    url: "https://bits.debian.org"
+    weight: 10
+  - name: "Micronews"
+    url: "https://micronews.debian.org"
+    weight: 20
+  - name: "Planet"
+    url: "https://planet.debian.org"
+    weight: 30
+
+community:
+  - name: "Nouvelles"
+    pageRef: "/News"
+    weight: 10
+  - name: "Nouvelles du Projet"
+    pageRef: "/News/weekly"
+    weight: 20
+  - name: "Événements"
+    pageRef: "/events"
+    weight: 30
+  - name: "Wiki Debian"
+    url: "https://wiki.debian.org/"
+    weight: 40
+  - name: "Le Blog Debian"
+    url: "https://bits.debian.org/"
+    weight: 50
+  - name: "Micronews Debian"
+    url: "https://micronews.debian.org/"
+    weight: 60
+  - name: "Planète Debian"
+    url: "https://planet.debian.org/"
+    weight: 70
+
+development:
+  - name: "Coin des Développeurs"
+    pageRef: "/devel"
+    weight: 10
+  - name: "Paquets Debian"
+    pageRef: "/distrib/packages"
+    weight: 20
+  - name: "Blends Purs"
+    pageRef: "/blends"
+    weight: 30
+  - name: "Rapports de Bugs"
+    pageRef: "/Bugs"
+    weight: 40
+  - name: "Listes de Diffusion"
+    pageRef: "/MailingLists"
+    weight: 50
+
+policies:
+  - name: "À propos"
+    pageRef: "/intro/about"
+    weight: 10
+  - name: "Contrat Social"
+    pageRef: "/social_contract"
+    weight: 20
+  - name: "Code de Conduite"
+    pageRef: "/code_of_conduct"
+    weight: 30
+  - name: "Logiciel Libre"
+    pageRef: "/intro/free"
+    weight: 40
+  - name: "Infos Légales"
+    pageRef: "/legal"
+    weight: 50
+
+support:
+  - name: "Support"
+    pageRef: "/support"
+    weight: 10
+  - name: "Debian International"
+    pageRef: "/international"
+    weight: 20
+  - name: "Informations de Sécurité"
+    pageRef: "/security"
+    weight: 30
+  - name: "Documentation"
+    pageRef: "/doc"
+    weight: 40
+  - name: "Infos de Version"
+    pageRef: "/releases"
+    weight: 50
+
+download:
+  - name: "Obtenir Debian"
+    pageRef: "/distrib"
+    weight: 10
+  - name: "Installation Réseau"
+    pageRef: "/distrib/netlist"
+    weight: 20
+  - name: "Images ISO CD/USB"
+    pageRef: "/CD"
+    weight: 30
+  - name: "Plan du Site"
+    pageRef: "/sitemap"
+    weight: 40
+  - name: "Recherche"
+    url: "https://search.debian.org"
+    weight: 50
+  - name: "Aider Debian"
+    pageRef: "/intro/help"
+    weight: 60

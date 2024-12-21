@@ -1,0 +1,104 @@
+main:
+  - name: "مدونة"
+    url: "https://bits.debian.org"
+    weight: 10
+  - name: "أخبار صغيرة"
+    url: "https://micronews.debian.org"
+    weight: 20
+  - name: "كوكب"
+    url: "https://planet.debian.org"
+    weight: 30
+
+community:
+  - name: "أخبار"
+    pageRef: "/News"
+    weight: 10
+  - name: "أخبار المشروع"
+    pageRef: "/News/weekly"
+    weight: 20
+  - name: "فعاليات"
+    pageRef: "/events"
+    weight: 30
+  - name: "ويكي ديبيان"
+    url: "https://wiki.debian.org/"
+    weight: 40
+  - name: "مدونة ديبيان"
+    url: "https://bits.debian.org/"
+    weight: 50
+  - name: "أخبار ديبيان الصغيرة"
+    url: "https://micronews.debian.org/"
+    weight: 60
+  - name: "كوكب ديبيان"
+    url: "https://planet.debian.org/"
+    weight: 70
+
+development:
+  - name: "ركن المطورين"
+    pageRef: "/devel"
+    weight: 10
+  - name: "حزم ديبيان"
+    pageRef: "/distrib/packages"
+    weight: 20
+  - name: "الخلطات النقية"
+    pageRef: "/blends"
+    weight: 30
+  - name: "تقارير الأخطاء"
+    pageRef: "/Bugs"
+    weight: 40
+  - name: "قوائم البريد"
+    pageRef: "/MailingLists"
+    weight: 50
+
+policies:
+  - name: "حول"
+    pageRef: "/intro/about"
+    weight: 10
+  - name: "العقد الاجتماعي"
+    pageRef: "/social_contract"
+    weight: 20
+  - name: "مدونة السلوك"
+    pageRef: "/code_of_conduct"
+    weight: 30
+  - name: "البرمجيات الحرة"
+    pageRef: "/intro/free"
+    weight: 40
+  - name: "المعلومات القانونية"
+    pageRef: "/legal"
+    weight: 50
+
+support:
+  - name: "الدعم"
+    pageRef: "/support"
+    weight: 10
+  - name: "ديبيان الدولية"
+    pageRef: "/international"
+    weight: 20
+  - name: "معلومات الأمان"
+    pageRef: "/security"
+    weight: 30
+  - name: "التوثيق"
+    pageRef: "/doc"
+    weight: 40
+  - name: "معلومات الإصدار"
+    pageRef: "/releases"
+    weight: 50
+
+download:
+  - name: "الحصول على ديبيان"
+    pageRef: "/distrib"
+    weight: 10
+  - name: "التثبيت الشبكي"
+    pageRef: "/distrib/netlist"
+    weight: 20
+  - name: "صور ISO على CD/USB"
+    pageRef: "/CD"
+    weight: 30
+  - name: "خريطة الموقع"
+    pageRef: "/sitemap"
+    weight: 40
+  - name: "بحث"
+    url: "https://search.debian.org"
+    weight: 50
+  - name: "مساعدة ديبيان"
+    pageRef: "/intro/help"
+    weight: 60

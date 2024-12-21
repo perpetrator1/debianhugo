@@ -1,7 +1,7 @@
 <footer class="deb-footer">
   <div class="deb-container">
     <div>
-      <h4>Community</h4>
+      <h4>{{ i18n "key.community" }}</h4>
       {{- range site.Menus.community }}
         {{ if .URL }}
           <a href="{{ .URL }}">{{ .Name }}</a>
@@ -13,7 +13,7 @@
       {{- end }}
     </div>
     <div>
-      <h4>Development</h4>
+      <h4>{{ i18n "key.development" }}</h4>
       {{- range site.Menus.development }}
         {{ if .URL }}
           <a href="{{ .URL }}">{{ .Name }}</a>
@@ -39,7 +39,7 @@
       {{ end }}
     </div>
     <div>
-      <h4>Download</h4>
+      <h4>{{ i18n "key.download" }}</h4>
       {{- range site.Menus.download }}
         {{ if .URL }}
           <a href="{{ .URL }}">{{ .Name }}</a>
@@ -51,7 +51,7 @@
       {{- end }}
     </div>
     <div>
-      <h4>Policies</h4>
+      <h4>{{ i18n "key.policies" }}</h4>
       {{- range site.Menus.policies }}
         {{ if .URL }}
           <a href="{{ .URL }}">{{ .Name }}</a>
@@ -63,7 +63,7 @@
       {{- end }}
     </div>
     <div>
-      <h4>Support</h4>
+      <h4>{{ i18n "key.support" }}</h4>
       {{- range site.Menus.support }}
         {{ if .URL }}
           <a href="{{ .URL }}">{{ .Name }}</a>
@@ -75,7 +75,7 @@
       {{- end }}
     </div>
     <div>
-      <h4>Follow Us</h4>
+      <h4>{{ i18n "key.follow-us" }}</h4>
       {{ range $key, $value := .Site.Params.social }}
         {{ if and (eq $key "gitlab") (not $value.enabled) }}
           {{/* Skip the GitLab entry if it is enabled */}}
