@@ -1,34 +1,34 @@
 ---
-title: "People"
-description: "People: Who we are and what we do"
+title: "Personas"
+description: "Personas: Quiénes somos y qué hacemos"
 ---
 
-## How it all started
+## Cómo empezó todo
 
-It was in August 1993, when Ian Murdock started working on a new operating system which would be made openly, in the spirit of Linux and GNU. He sent out an open invitation to other software developers, asking them to contribute to a software distribution based on the Linux kernel, which was relatively new back then. Debian was meant to be carefully and conscientiously put together, and to be maintained and supported with similar care, embracing an open design, contributions, and support from the Free Software community.
+Fue en agosto de 1993, cuando Ian Murdock comenzó a trabajar en un nuevo sistema operativo que se haría abiertamente, en el espíritu de Linux y GNU. Envió una invitación abierta a otros desarrolladores de software, pidiéndoles que contribuyeran a una distribución de software basada en el kernel de Linux, que era relativamente nuevo en ese entonces. Debian estaba destinado a ser cuidadosamente y conscientemente ensamblado, y a ser mantenido y apoyado con similar cuidado, abrazando un diseño abierto, contribuciones y apoyo de la comunidad de Software Libre.
 
-It started as a small, tightly-knit group of Free Software hackers and gradually grew to become a large, well-organized community of developers, contributors, and users.
+Comenzó como un pequeño grupo de hackers de Software Libre y gradualmente creció hasta convertirse en una gran comunidad bien organizada de desarrolladores, colaboradores y usuarios.
 
-## Developers and Contributors
+## Desarrolladores y Colaboradores
 
-Debian is an all-volunteer organization. More than thousand active developers spread [around the world]({{<baseurl>}}devel/developers.loc) work on Debian in their spare time. Few of us have actually met in person. Instead, we communicate primarily through email (mailing lists at [lists.debian.org](https://list.debian.org)) and IRC (channel #debian at irc.debian.org).
+Debian es una organización totalmente voluntaria. Más de mil desarrolladores activos repartidos [por todo el mundo]({{<baseurl>}}devel/developers.loc) trabajan en Debian en su tiempo libre. Pocos de nosotros nos hemos conocido en persona. En cambio, nos comunicamos principalmente a través de correo electrónico (listas de correo en [lists.debian.org](https://list.debian.org)) e IRC (canal #debian en irc.debian.org).
 
-The complete list of official Debian members can be found on [nm.debian.org](https://nm.debian.org/members), and [contributors.debian.org](https://contributors.debian.org/) shows a list of all contributors and teams who work on the Debian distribution.
+La lista completa de miembros oficiales de Debian se puede encontrar en [nm.debian.org](https://nm.debian.org/members), y [contributors.debian.org](https://contributors.debian.org/) muestra una lista de todos los colaboradores y equipos que trabajan en la distribución de Debian.
 
-The Debian Project has a carefully [organized structure](https://www.debian.org/intro/organization). For more information on how the Debian project looks from the inside, please visit the [Developers' Corner](https://www.debian.org/devel/).
+El Proyecto Debian tiene una [estructura organizada](https://www.debian.org/intro/organization) cuidadosamente. Para más información sobre cómo se ve el proyecto Debian desde adentro, por favor visite el [Rincón de Desarrolladores](https://www.debian.org/devel/).
 
-## Individuals and Organizations supporting Debian
+## Individuos y Organizaciones que apoyan Debian
 
-Apart from developers and contributors, many other individuals and organizations are part of the Debian community:
+Además de desarrolladores y colaboradores, muchas otras personas y organizaciones forman parte de la comunidad Debian:
 
-- [Hosting and Hardware Sponsors](https://db.debian.org/machines.cgi)
-- [Mirror Sponsors](https://www.debian.org/mirror/sponsors)
-- [Development and service Partners](https://www.debian.org/partners)
-- [Consultants](https://www.debian.org/consultants)
-- [Vendors of Debian installation media](https://www.debian.org/CD/vendors)
-- [Computer vendors offering pre-installed Debian machines](https://www.debian.org/distrib/pre-installed)
-- [Merchandise vendors](https://www.debian.org/events/merchandise)
+- [Patrocinadores de Hosting y Hardware](https://db.debian.org/machines.cgi)
+- [Patrocinadores de Espejos](https://www.debian.org/mirror/sponsors)
+- [Socios de Desarrollo y Servicio](https://www.debian.org/partners)
+- [Consultores](https://www.debian.org/consultants)
+- [Vendedores de medios de instalación de Debian](https://www.debian.org/CD/vendors)
+- [Vendedores de computadoras que ofrecen máquinas con Debian preinstalado](https://www.debian.org/distrib/pre-installed)
+- [Vendedores de mercancía](https://www.debian.org/events/merchandise)
 
-## Debian Users
+## Usuarios de Debian
 
-Debian is used by a wide range of organizations, large and small, as well as many thousands of individuals. See our Who's using Debian? page for a list of educational, commercial, and non-profit organizations as well as government agencies which have submitted short descriptions of how and why they use Debian.
+Debian es utilizado por una amplia gama de organizaciones, grandes y pequeñas, así como por muchos miles de individuos. Vea nuestra página ¿Quién está usando Debian? para una lista de organizaciones educativas, comerciales y sin fines de lucro, así como agencias gubernamentales que han enviado descripciones breves de cómo y por qué usan Debian.

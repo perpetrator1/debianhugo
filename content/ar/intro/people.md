@@ -1,34 +1,34 @@
 ---
-title: "People"
-description: "People: Who we are and what we do (Arabic)"
+title: "الأشخاص"
+description: "الأشخاص: من نحن وماذا نفعل"
 ---
 
-## How it all started
+## كيف بدأت القصة
 
-It was in August 1993, when Ian Murdock started working on a new operating system which would be made openly, in the spirit of Linux and GNU. He sent out an open invitation to other software developers, asking them to contribute to a software distribution based on the Linux kernel, which was relatively new back then. Debian was meant to be carefully and conscientiously put together, and to be maintained and supported with similar care, embracing an open design, contributions, and support from the Free Software community.
+في أغسطس 1993، بدأ إيان مردوك العمل على نظام تشغيل جديد سيتم تطويره بشكل مفتوح، بروح لينكس وGNU. أرسل دعوة مفتوحة إلى مطوري البرمجيات الآخرين، طالبًا منهم المساهمة في توزيع برمجي يعتمد على نواة لينكس، التي كانت جديدة نسبيًا في ذلك الوقت. كان من المفترض أن يتم تجميع ديبيان بعناية واهتمام، وأن يتم صيانته ودعمه بنفس العناية، مع تبني تصميم مفتوح، ومساهمات، ودعم من مجتمع البرمجيات الحرة.
 
-It started as a small, tightly-knit group of Free Software hackers and gradually grew to become a large, well-organized community of developers, contributors, and users.
+بدأت كمجموعة صغيرة ومترابطة من مخترقي البرمجيات الحرة ونمت تدريجيًا لتصبح مجتمعًا كبيرًا ومنظمًا من المطورين والمساهمين والمستخدمين.
 
-## Developers and Contributors
+## المطورون والمساهمون
 
-Debian is an all-volunteer organization. More than thousand active developers spread [around the world]({{<baseurl>}}devel/developers.loc) work on Debian in their spare time. Few of us have actually met in person. Instead, we communicate primarily through email (mailing lists at [lists.debian.org](https://list.debian.org)) and IRC (channel #debian at irc.debian.org).
+ديبيان هي منظمة تطوعية بالكامل. أكثر من ألف مطور نشط منتشرين [حول العالم]({{<baseurl>}}devel/developers.loc) يعملون على ديبيان في أوقات فراغهم. قلة منا قد التقت شخصيًا. بدلاً من ذلك، نتواصل بشكل أساسي عبر البريد الإلكتروني (قوائم البريد على [lists.debian.org](https://list.debian.org)) وIRC (القناة #debian على irc.debian.org).
 
-The complete list of official Debian members can be found on [nm.debian.org](https://nm.debian.org/members), and [contributors.debian.org](https://contributors.debian.org/) shows a list of all contributors and teams who work on the Debian distribution.
+يمكن العثور على القائمة الكاملة لأعضاء ديبيان الرسميين على [nm.debian.org](https://nm.debian.org/members)، و[contributors.debian.org](https://contributors.debian.org/) تعرض قائمة بجميع المساهمين والفرق التي تعمل على توزيع ديبيان.
 
-The Debian Project has a carefully [organized structure](https://www.debian.org/intro/organization). For more information on how the Debian project looks from the inside, please visit the [Developers' Corner](https://www.debian.org/devel/).
+يتمتع مشروع ديبيان بهيكلية [منظمة بعناية](https://www.debian.org/intro/organization). لمزيد من المعلومات حول كيفية عمل مشروع ديبيان من الداخل، يرجى زيارة [ركن المطورين](https://www.debian.org/devel/).
 
-## Individuals and Organizations supporting Debian
+## الأفراد والمنظمات الداعمة لديبيان
 
-Apart from developers and contributors, many other individuals and organizations are part of the Debian community:
+بصرف النظر عن المطورين والمساهمين، فإن العديد من الأفراد والمنظمات هم جزء من مجتمع ديبيان:
 
-- [Hosting and Hardware Sponsors](https://db.debian.org/machines.cgi)
-- [Mirror Sponsors](https://www.debian.org/mirror/sponsors)
-- [Development and service Partners](https://www.debian.org/partners)
-- [Consultants](https://www.debian.org/consultants)
-- [Vendors of Debian installation media](https://www.debian.org/CD/vendors)
-- [Computer vendors offering pre-installed Debian machines](https://www.debian.org/distrib/pre-installed)
-- [Merchandise vendors](https://www.debian.org/events/merchandise)
+- [رعاة الاستضافة والأجهزة](https://db.debian.org/machines.cgi)
+- [رعاة المرايا](https://www.debian.org/mirror/sponsors)
+- [شركاء التطوير والخدمات](https://www.debian.org/partners)
+- [المستشارون](https://www.debian.org/consultants)
+- [بائعو وسائط تثبيت ديبيان](https://www.debian.org/CD/vendors)
+- [بائعو أجهزة الكمبيوتر التي تقدم أجهزة مثبت عليها ديبيان مسبقًا](https://www.debian.org/distrib/pre-installed)
+- [بائعو البضائع](https://www.debian.org/events/merchandise)
 
-## Debian Users
+## مستخدمو ديبيان
 
-Debian is used by a wide range of organizations, large and small, as well as many thousands of individuals. See our Who's using Debian? page for a list of educational, commercial, and non-profit organizations as well as government agencies which have submitted short descriptions of how and why they use Debian.
+يستخدم ديبيان مجموعة واسعة من المنظمات، الكبيرة والصغيرة، بالإضافة إلى العديد من الأفراد. راجع صفحة من يستخدم ديبيان؟ للحصول على قائمة بالمنظمات التعليمية والتجارية وغير الربحية وكذلك الوكالات الحكومية التي قدمت أوصافًا قصيرة حول كيفية ولماذا تستخدم ديبيان.
