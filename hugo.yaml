@@ -222,6 +222,10 @@ menu:
       pageRef: "/intro/help"
       weight: 60
 
+disableKinds:
+  - taxonomy
+  - term
+
 privacy:
   disqus:
     disable: true
