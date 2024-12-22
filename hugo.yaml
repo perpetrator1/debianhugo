@@ -208,7 +208,7 @@ menu:
       pageRef: "/distrib"
       weight: 10
     - name: "Network Install"
-      pageRef: "/distrib/netlist"
+      pageRef: "/distrib/netinst"
       weight: 20
     - name: "CD/USB ISO images"
       pageRef: "/CD"
