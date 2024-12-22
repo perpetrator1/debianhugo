@@ -88,7 +88,7 @@ download:
     pageRef: "/distrib"
     weight: 10
   - name: "Installation Réseau"
-    pageRef: "/distrib/netlist"
+    pageRef: "/distrib/netinst"
     weight: 20
   - name: "Images ISO CD/USB"
     pageRef: "/CD"

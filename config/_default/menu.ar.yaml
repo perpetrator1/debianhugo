@@ -88,7 +88,7 @@ download:
     pageRef: "/distrib"
     weight: 10
   - name: "التثبيت الشبكي"
-    pageRef: "/distrib/netlist"
+    pageRef: "/distrib/netinst"
     weight: 20
   - name: "صور ISO على CD/USB"
     pageRef: "/CD"
