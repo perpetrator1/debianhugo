@@ -175,6 +175,9 @@
     & > nav {
       @apply pt-[0.16em];
     }
+    &[open] summary::after {
+      content: "\e648";
+    }
   }
 
   ::file-selector-button {
