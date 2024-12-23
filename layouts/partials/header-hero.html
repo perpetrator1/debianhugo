@@ -4,27 +4,28 @@
     <div class="hero-logo"></div>
     <div class="hero-text">
       <div>
-        <h1>Debian OS</h1>
-        <p>The Universal Operating System</p>
+        <h1>{{ .Params.hero.hsmall }}</h1>
+        <p>{{ .Params.hero.descsmall }}</p>
       </div>
       <div>
-        <h1>The Universal Operating System</h1>
+        <h1>{{ .Params.hero.hlarge }}</h1>
         <p>
-          Debian is a free operating system (OS) for your computer. Debian
-          provides more than a pure OS: it comes with over 59000 packages,
-          precompiled software bundled up in a nice format for easy installation
-          on your machine.
+          {{ .Params.hero.desclarge }}
         </p>
       </div>
       <div>
         <a
           class="download-btn deb-btn"
-          href="{{ .Site.LanguagePrefix }}/distrib"
-          >Download
+          href="{{ .Site.LanguagePrefix }}/{{ .Params.hero.action1.url }}"
+          >{{ .Params.hero.action1.name }}
+          <i class="{{ .Params.hero.action1.icon }}"></i>
         </a>
-        <a href="{{ .Site.LanguagePrefix }}/intro" class="intro-link deb-btn"
-          >Intro</a
-        >
+        <a
+          href="{{ .Site.LanguagePrefix }}/{{ .Params.hero.action2.url }}"
+          class="intro-link deb-btn"
+          >{{ .Params.hero.action2.name }}
+          <i class="{{ .Params.hero.action2.icon }}"></i
+        ></a>
       </div>
     </div>
   </div>
