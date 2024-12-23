@@ -9,7 +9,7 @@
   <body class="bg-gray-50">
     {{ partial "header-banner.html" . }}
     <section class="py-[80px] px-0 w-[90%] m-auto">
-      <h2 class="text-center mb-[20px]">Debian is an Operating System</h2>
+      <h2 class="text-center mb-[20px]">{{ .Params.headings.h1 }}</h2>
       <div class="deb-container flex flex-wrap justify-center mt-[30px]">
         {{ range .Params.urls.os }}
           <a
@@ -29,7 +29,7 @@
       </div>
     </section>
     <section class="py-[80px] px-0 w-[90%] m-auto border-t border-gray-400">
-      <h2 class="text-center mb-[20px]">Debian is a Community</h2>
+      <h2 class="text-center mb-[20px]">{{ .Params.headings.h2 }}</h2>
       <div class="deb-container flex flex-wrap justify-center mt-[30px]">
         {{ range .Params.urls.community }}
           <a

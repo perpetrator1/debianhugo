@@ -1,6 +1,9 @@
 ---
 title: "مقدمة ديبيان"
 description: "مقدمة إلى ديبيان"
+headings:
+  h1: "ديبيان هو نظام تشغيل"
+  h2: "ديبيان هو مجتمع"
 urls:
   os:
     - url: "distrib"

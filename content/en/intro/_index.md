@@ -1,6 +1,9 @@
 ---
 title: "Debian Intro"
 description: "Introduction to Debian"
+headings:
+  h1: "Debian is an Operating System"
+  h2: "Debian is a Community"
 urls:
   os:
     - url: "distrib"
