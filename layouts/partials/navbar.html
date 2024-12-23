@@ -1,3 +1,4 @@
+{{ partial "search.html" . }}
 <nav class="deb-container">
   <a href="{{ absLangURL "" }}" class="logo"
     ><img src="/media/images/debian-text-logo.png" alt="deb-logo"
@@ -16,15 +17,19 @@
     {{- end }}
   </ul>
 
-  <div class="flex flex-1 justify-end items-center gap-x-12">
+  <div class="flex flex-1 justify-end items-center gap-x-10 max-md:gap-x-5">
+    <i
+      class="ti-search font-bold cursor-pointer search-btn"
+      id="search-btn"
+    ></i>
     <div
       id="languageSwitcher"
-      class="ms-1 flex items-center justify-center lg:flex-grow-0"
+      class="flex items-center justify-center lg:flex-grow-0"
     >
       <div class="relative">
         <button
           type="button"
-          class="-m-1.5 flex items-center p-1.5 language-button focus:outline-none"
+          class="flex items-center language-button focus:outline-none"
         >
           <span class="sr-only">{{ i18n "key.open-language" }}</span>
           <span class="flex items-center">
@@ -34,7 +39,7 @@
               viewBox="0 0 24 24"
               stroke-width="1.5"
               stroke="currentColor"
-              class="ms-2 h-5 w-5 text-gray-500"
+              class="h-5 w-5 text-gray-500"
               fill="currentColor"
             >
               <path
@@ -45,7 +50,8 @@
             </svg>
             {{ range .Site.Languages }}
               {{ if eq . $.Site.Language }}
-                <span class="ms-2 text-sm font-semibold leading-6 text-gray-900"
+                <span
+                  class="ml-2 rtl:mr-2 rtl:ml-0 text-sm font-semibold leading-6 text-gray-900 hidden md:block"
                   >{{ .LanguageName }}</span
                 >
               {{ end }}

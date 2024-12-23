@@ -3,9 +3,21 @@
   <div class="deb-container deb-banner prose">
     <h1>{{ .Page.Params.title }}</h1>
     <p>{{ .Page.Params.description }}</p>
-    <div class="deb-search">
-      <input placeholder="Type your keywords here!" />
+    <form
+      name="p"
+      method="get"
+      action="https://search.debian.org/cgi-bin/omega"
+      class="deb-search"
+    >
+      <input type="hidden" name="DB" value="{{ $.Site.LanguageCode }}" />
+      <input
+        type="search"
+        placeholder="{{ i18n "key.search" }}"
+        name="P"
+        value=""
+        size="14"
+      />
       <i class="fa-solid fa-magnifying-glass"></i>
-    </div>
+    </form>
   </div>
 </header>

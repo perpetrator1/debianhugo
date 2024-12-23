@@ -1,0 +1,21 @@
+<div class="deb__search" id="search">
+  <form
+    name="p"
+    method="get"
+    action="https://search.debian.org/cgi-bin/omega"
+    class="search__form"
+  >
+    <input type="hidden" name="DB" value="{{ $.Site.LanguageCode }}" />
+    <i class="ti-search search__icon"></i>
+    <input
+      type="search"
+      placeholder="{{ i18n "key.search" }}"
+      name="P"
+      value=""
+      size="14"
+      class="search__input focus:outline-none"
+    />
+  </form>
+
+  <i class="ti-close font-bold search__close" id="search-close"></i>
+</div>

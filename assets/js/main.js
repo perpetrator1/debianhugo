@@ -5,6 +5,9 @@ class App {
     this.header = document.querySelector("nav");
     this.languageMenu = document.querySelector(".language-menu");
     this.htmlElement = document.documentElement;
+    this.search = document.querySelector("#search");
+    this.searchBtn = document.querySelector("#search-btn");
+    this.searchClose = document.querySelector("#search-close");
 
     this.init();
   }
@@ -27,6 +30,14 @@ class App {
       ) {
         this.languageMenu.classList.add("hidden");
       }
+    });
+
+    this.searchBtn.addEventListener("click", () => {
+      this.search.classList.add("show-search");
+    });
+
+    this.searchClose.addEventListener("click", () => {
+      this.search.classList.remove("show-search");
     });
   }
 
