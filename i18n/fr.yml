@@ -8,6 +8,10 @@ key:
     translation:
       one: null
       other: Table des matières
+  - id: search
+    translation:
+      one: null
+      other: Que cherchez-vous?
   - id: community
     translation:
       one: null

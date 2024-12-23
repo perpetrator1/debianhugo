@@ -8,6 +8,10 @@ key:
     translation:
       one: null
       other: Tabla de Contenidos
+  - id: search
+    translation:
+      one: null
+      other: ¿Qué estás buscando?
   - id: community
     translation:
       one: null

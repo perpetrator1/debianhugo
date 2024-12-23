@@ -12,6 +12,10 @@ key:
     translation:
       one: null
       other: المجتمع
+  - id: search
+    translation:
+      one: null
+      other: ماذا تبحث عنه؟
   - id: development
     translation:
       one: null
