@@ -2,6 +2,21 @@
   {{ partial "header.html" . }}
   <main class="max-w-[1800px] flex-wrap justify-center m-auto mt-[30px] prose">
     <article class="m-0 w-[90%] max-w-[800px] p-0">
+      {{ with .Params.thumbnail }}
+        <img
+          src="/media/thumbnails/{{ . }}.jpg"
+          alt="{{ . }}"
+          class="w-full h-auto rounded-md shadow-md"
+        />
+      {{ end }}
+      {{ with .Params.date }}
+        <time
+          class="relative z-10 inline-block font-medium text-red-700"
+          datetime="{{ . }}"
+          ><i class="ti-alarm-clock"></i>
+          {{ . | dateFormat "January 2, 2006" }}</time
+        >
+      {{ end }}
       <h1 class="font-semibold text-3xl">{{ .Params.description }}</h1>
       {{ if not (in .TableOfContents "<nav id=\"TableOfContents\"></nav>") }}
         <details class="deb-card hidden max-xl:block text-[var(--text-color)]">
@@ -9,6 +24,8 @@
           {{ .TableOfContents }}
         </details>
       {{ end }}
+
+
       <div class="break-words">
         {{ .Content }}
       </div>
