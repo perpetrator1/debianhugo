@@ -1,0 +1,15 @@
+{{ define "main" }}
+  {{ partial "header.html" . }}
+  <div class="deb-news-list">
+    <h1 class="text-center m-auto mt-[60px] w-[90%] text-[45px]">
+      News From Debian
+    </h1>
+    <main>
+      {{ range .Paginator.Pages }}
+        {{ partial "news-card.html" . }}
+      {{ end }}
+
+      {{ template "_internal/pagination.html" . }}
+    </main>
+  </div>
+{{ end }}

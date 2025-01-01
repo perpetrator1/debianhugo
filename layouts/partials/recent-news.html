@@ -1,0 +1,13 @@
+<section class="deb-recent-news">
+  <h2 class="text-left mb-7">
+    Latest news from
+    <a href="{{ absLangURL "news" }}" class="whitespace-nowrap news-link"
+      >our feed</a
+    >
+  </h2>
+  <div class="m-auto flex justify-center flex-wrap max-2xl:max-w-[740px] px-8">
+    {{ range first 4 (where .Site.RegularPages "Type" "news") }}
+      {{ partial "news-card-alt.html" . }}
+    {{ end }}
+  </div>
+</section>
