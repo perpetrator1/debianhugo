@@ -241,6 +241,11 @@ privacy:
   youtube:
     disable: true
 
+pagination:
+  disableAliases: false
+  pagerSize: 10
+  path: page
+
 module:
   hugoVersion:
     extended: true
