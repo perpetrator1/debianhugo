@@ -15,19 +15,19 @@ Debian es una organización totalmente voluntaria. Más de mil desarrolladores a
 
 La lista completa de miembros oficiales de Debian se puede encontrar en [nm.debian.org](https://nm.debian.org/members), y [contributors.debian.org](https://contributors.debian.org/) muestra una lista de todos los colaboradores y equipos que trabajan en la distribución de Debian.
 
-El Proyecto Debian tiene una [estructura organizada](https://www.debian.org/intro/organization) cuidadosamente. Para más información sobre cómo se ve el proyecto Debian desde adentro, por favor visite el [Rincón de Desarrolladores](https://www.debian.org/devel/).
+El Proyecto Debian tiene una [estructura organizada]({{<baseurl>}}intro/organization) cuidadosamente. Para más información sobre cómo se ve el proyecto Debian desde adentro, por favor visite el [Rincón de Desarrolladores]({{<baseurl>}}devel/).
 
 ## Individuos y Organizaciones que apoyan Debian
 
 Además de desarrolladores y colaboradores, muchas otras personas y organizaciones forman parte de la comunidad Debian:
 
 - [Patrocinadores de Hosting y Hardware](https://db.debian.org/machines.cgi)
-- [Patrocinadores de Espejos](https://www.debian.org/mirror/sponsors)
-- [Socios de Desarrollo y Servicio](https://www.debian.org/partners)
-- [Consultores](https://www.debian.org/consultants)
-- [Vendedores de medios de instalación de Debian](https://www.debian.org/CD/vendors)
-- [Vendedores de computadoras que ofrecen máquinas con Debian preinstalado](https://www.debian.org/distrib/pre-installed)
-- [Vendedores de mercancía](https://www.debian.org/events/merchandise)
+- [Patrocinadores de Espejos]({{<baseurl>}}mirror/sponsors)
+- [Socios de Desarrollo y Servicio]({{<baseurl>}}partners)
+- [Consultores]({{<baseurl>}}consultants)
+- [Vendedores de medios de instalación de Debian]({{<baseurl>}}CD/vendors)
+- [Vendedores de computadoras que ofrecen máquinas con Debian preinstalado]({{<baseurl>}}distrib/pre-installed)
+- [Vendedores de mercancía]({{<baseurl>}}events/merchandise)
 
 ## Usuarios de Debian
 

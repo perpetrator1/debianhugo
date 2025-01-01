@@ -15,19 +15,19 @@ description: "الأشخاص: من نحن وماذا نفعل"
 
 يمكن العثور على القائمة الكاملة لأعضاء ديبيان الرسميين على [nm.debian.org](https://nm.debian.org/members)، و[contributors.debian.org](https://contributors.debian.org/) تعرض قائمة بجميع المساهمين والفرق التي تعمل على توزيع ديبيان.
 
-يتمتع مشروع ديبيان بهيكلية [منظمة بعناية](https://www.debian.org/intro/organization). لمزيد من المعلومات حول كيفية عمل مشروع ديبيان من الداخل، يرجى زيارة [ركن المطورين](https://www.debian.org/devel/).
+يتمتع مشروع ديبيان بهيكلية [منظمة بعناية]({{<baseurl>}}intro/organization). لمزيد من المعلومات حول كيفية عمل مشروع ديبيان من الداخل، يرجى زيارة [ركن المطورين]({{<baseurl>}}devel/).
 
 ## الأفراد والمنظمات الداعمة لديبيان
 
 بصرف النظر عن المطورين والمساهمين، فإن العديد من الأفراد والمنظمات هم جزء من مجتمع ديبيان:
 
 - [رعاة الاستضافة والأجهزة](https://db.debian.org/machines.cgi)
-- [رعاة المرايا](https://www.debian.org/mirror/sponsors)
-- [شركاء التطوير والخدمات](https://www.debian.org/partners)
-- [المستشارون](https://www.debian.org/consultants)
-- [بائعو وسائط تثبيت ديبيان](https://www.debian.org/CD/vendors)
-- [بائعو أجهزة الكمبيوتر التي تقدم أجهزة مثبت عليها ديبيان مسبقًا](https://www.debian.org/distrib/pre-installed)
-- [بائعو البضائع](https://www.debian.org/events/merchandise)
+- [رعاة المرايا]({{<baseurl>}}mirror/sponsors)
+- [شركاء التطوير والخدمات]({{<baseurl>}}partners)
+- [المستشارون]({{<baseurl>}}consultants)
+- [بائعو وسائط تثبيت ديبيان]({{<baseurl>}}CD/vendors)
+- [بائعو أجهزة الكمبيوتر التي تقدم أجهزة مثبت عليها ديبيان مسبقًا]({{<baseurl>}}distrib/pre-installed)
+- [بائعو البضائع]({{<baseurl>}}events/merchandise)
 
 ## مستخدمو ديبيان
 

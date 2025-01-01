@@ -15,19 +15,19 @@ Debian is an all-volunteer organization. More than thousand active developers sp
 
 The complete list of official Debian members can be found on [nm.debian.org](https://nm.debian.org/members), and [contributors.debian.org](https://contributors.debian.org/) shows a list of all contributors and teams who work on the Debian distribution.
 
-The Debian Project has a carefully [organized structure](https://www.debian.org/intro/organization). For more information on how the Debian project looks from the inside, please visit the [Developers' Corner](https://www.debian.org/devel/).
+The Debian Project has a carefully [organized structure]({{<baseurl>}}intro/organization). For more information on how the Debian project looks from the inside, please visit the [Developers' Corner]({{<baseurl>}}devel/).
 
 ## Individuals and Organizations supporting Debian
 
 Apart from developers and contributors, many other individuals and organizations are part of the Debian community:
 
 - [Hosting and Hardware Sponsors](https://db.debian.org/machines.cgi)
-- [Mirror Sponsors](https://www.debian.org/mirror/sponsors)
-- [Development and service Partners](https://www.debian.org/partners)
-- [Consultants](https://www.debian.org/consultants)
-- [Vendors of Debian installation media](https://www.debian.org/CD/vendors)
-- [Computer vendors offering pre-installed Debian machines](https://www.debian.org/distrib/pre-installed)
-- [Merchandise vendors](https://www.debian.org/events/merchandise)
+- [Mirror Sponsors]({{<baseurl>}}mirror/sponsors)
+- [Development and service Partners]({{<baseurl>}}partners)
+- [Consultants]({{<baseurl>}}consultants)
+- [Vendors of Debian installation media]({{<baseurl>}}CD/vendors)
+- [Computer vendors offering pre-installed Debian machines]({{<baseurl>}}distrib/pre-installed)
+- [Merchandise vendors]({{<baseurl>}}events/merchandise)
 
 ## Debian Users
 
