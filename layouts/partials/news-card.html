@@ -15,7 +15,7 @@
     >
     <h1 class="text-[32px] mb-[10px] font-normal leading-[1.7]"></h1>
   </a>
-  <p class="">{{ .Summary }}</p>
+  <p class="">{{ .Summary | truncate 300 }}</p>
   <a
     href="{{ .Permalink }}"
     class="inline-block mt-5 font-bold transition-shadow duration-400 shadow-inner text-center leading-10 text-sm text-gray-600 border-gray-200 border-[2px] border-solid bg-none px-[30px] py-0"

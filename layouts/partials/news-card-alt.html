@@ -32,7 +32,7 @@
             </time>
           </div>
           <p class="mt-2 text-sm leading-6 text-gray-600">
-            {{ .Summary }}
+            {{ .Summary | truncate 150 }}
           </p>
         </div>
       </div>
