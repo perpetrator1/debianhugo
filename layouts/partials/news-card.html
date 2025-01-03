@@ -13,7 +13,9 @@
       ><i class="ti-alarm-clock"></i>
       {{ .Date | dateFormat "January 2, 2006" }}</time
     >
-    <h1 class="text-[32px] mb-[10px] font-normal leading-[1.7]"></h1>
+    <h1 class="text-[32px] mb-[10px] font-normal leading-[1.7] deb-font-normal">
+      {{ .Title }}
+    </h1>
   </a>
   <p class="">{{ .Summary | truncate 300 }}</p>
   <a

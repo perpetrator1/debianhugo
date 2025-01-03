@@ -96,13 +96,6 @@
     @apply py-[120px] px-0;
   }
 
-  section h2,
-  section h3,
-  section h4 {
-    font-family: "IBM Plex Sans";
-    font-weight: 400;
-  }
-
   section > h1,
   section > h2,
   section > h3,
@@ -686,6 +679,11 @@
     margin-left: 0.2em;
     transition: transform 0.15s linear;
     will-change: transform;
+  }
+
+  .deb-font-normal {
+    font-family: "IBM Plex Sans";
+    font-weight: 400;
   }
 }
 
