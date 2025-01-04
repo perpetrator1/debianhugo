@@ -22,15 +22,12 @@ community:
   - name: "Wiki Debian"
     url: "https://wiki.debian.org/"
     weight: 40
-  - name: "Le Blog Debian"
-    url: "https://bits.debian.org/"
+  - name: "À propos"
+    pageRef: "/intro/about"
     weight: 50
-  - name: "Micronews Debian"
-    url: "https://micronews.debian.org/"
+  - name: "Aider Debian"
+    pageRef: "/intro/help"
     weight: 60
-  - name: "Planète Debian"
-    url: "https://planet.debian.org/"
-    weight: 70
 
 development:
   - name: "Coin des Développeurs"
@@ -45,14 +42,8 @@ development:
   - name: "Rapports de Bugs"
     pageRef: "/Bugs"
     weight: 40
-  - name: "Listes de Diffusion"
-    pageRef: "/MailingLists"
-    weight: 50
 
 policies:
-  - name: "À propos"
-    pageRef: "/intro/about"
-    weight: 10
   - name: "Contrat Social"
     pageRef: "/social_contract"
     weight: 20
@@ -82,6 +73,15 @@ support:
   - name: "Infos de Version"
     pageRef: "/releases"
     weight: 50
+  - name: "Recherche"
+    url: "https://search.debian.org"
+    weight: 60
+  - name: "Plan du Site"
+    pageRef: "/sitemap"
+    weight: 70
+  - name: "Listes de Diffusion"
+    pageRef: "/MailingLists"
+    weight: 80
 
 download:
   - name: "Obtenir Debian"
@@ -93,12 +93,3 @@ download:
   - name: "Images ISO CD/USB"
     pageRef: "/CD"
     weight: 30
-  - name: "Plan du Site"
-    pageRef: "/sitemap"
-    weight: 40
-  - name: "Recherche"
-    url: "https://search.debian.org"
-    weight: 50
-  - name: "Aider Debian"
-    pageRef: "/intro/help"
-    weight: 60

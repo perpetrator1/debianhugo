@@ -22,15 +22,12 @@ community:
   - name: "ويكي ديبيان"
     url: "https://wiki.debian.org/"
     weight: 40
-  - name: "مدونة ديبيان"
-    url: "https://bits.debian.org/"
+  - name: "حول"
+    pageRef: "/intro/about"
     weight: 50
-  - name: "أخبار ديبيان الصغيرة"
-    url: "https://micronews.debian.org/"
+  - name: "مساعدة ديبيان"
+    pageRef: "/intro/help"
     weight: 60
-  - name: "كوكب ديبيان"
-    url: "https://planet.debian.org/"
-    weight: 70
 
 development:
   - name: "ركن المطورين"
@@ -45,14 +42,8 @@ development:
   - name: "تقارير الأخطاء"
     pageRef: "/Bugs"
     weight: 40
-  - name: "قوائم البريد"
-    pageRef: "/MailingLists"
-    weight: 50
 
 policies:
-  - name: "حول"
-    pageRef: "/intro/about"
-    weight: 10
   - name: "العقد الاجتماعي"
     pageRef: "/social_contract"
     weight: 20
@@ -82,6 +73,15 @@ support:
   - name: "معلومات الإصدار"
     pageRef: "/releases"
     weight: 50
+  - name: "بحث"
+    url: "https://search.debian.org"
+    weight: 60
+  - name: "خريطة الموقع"
+    pageRef: "/sitemap"
+    weight: 70
+  - name: "قوائم البريد"
+    pageRef: "/MailingLists"
+    weight: 80
 
 download:
   - name: "الحصول على ديبيان"
@@ -93,12 +93,3 @@ download:
   - name: "صور ISO على CD/USB"
     pageRef: "/CD"
     weight: 30
-  - name: "خريطة الموقع"
-    pageRef: "/sitemap"
-    weight: 40
-  - name: "بحث"
-    url: "https://search.debian.org"
-    weight: 50
-  - name: "مساعدة ديبيان"
-    pageRef: "/intro/help"
-    weight: 60

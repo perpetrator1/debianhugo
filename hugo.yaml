@@ -83,6 +83,21 @@ params:
       enabled: true
       url: "https://salsa.debian.org/webmaster-team/webwml"
       icon: "fab fa-gitlab"
+    blog:
+      name: "Blog"
+      enabled: true
+      url: "https://bits.debian.org/"
+      icon: "fas fa-blog"
+    micronews:
+      name: "Micronews"
+      enabled: true
+      url: "https://micronews.debian.org/"
+      icon: "fas fa-newspaper"
+    planet:
+      name: "Planet"
+      enabled: true
+      url: "https://planet.debian.org/"
+      icon: "fas fa-globe"
 
 languages:
   en:
@@ -142,15 +157,12 @@ menu:
     - name: "Debian Wiki"
       url: "https://wiki.debian.org/"
       weight: 40
-    - name: "The Debian Blog"
-      url: "https://bits.debian.org/"
+    - name: "About"
+      pageRef: "/intro/about"
       weight: 50
-    - name: "Debian Micronews"
-      url: "https://micronews.debian.org/"
+    - name: "Help Debian"
+      pageRef: "/intro/help"
       weight: 60
-    - name: "Debian Planet"
-      url: "https://planet.debian.org/"
-      weight: 70
 
   development:
     - name: "Developers' Corner"
@@ -165,14 +177,8 @@ menu:
     - name: "Bug reports"
       pageRef: "/Bugs"
       weight: 40
-    - name: "Mailing Lists"
-      pageRef: "/MailingLists"
-      weight: 50
 
   policies:
-    - name: "About"
-      pageRef: "/intro/about"
-      weight: 10
     - name: "Social Contract"
       pageRef: "/social_contract"
       weight: 20
@@ -202,6 +208,15 @@ menu:
     - name: "Release Info"
       pageRef: "/releases"
       weight: 50
+    - name: "Search"
+      url: "https://search.debian.org"
+      weight: 60
+    - name: "Site Map"
+      pageRef: "/sitemap"
+      weight: 70
+    - name: "Mailing Lists"
+      pageRef: "/MailingLists"
+      weight: 80
 
   download:
     - name: "Getting Debian"
@@ -213,15 +228,6 @@ menu:
     - name: "CD/USB ISO images"
       pageRef: "/CD"
       weight: 30
-    - name: "Site Map"
-      pageRef: "/sitemap"
-      weight: 40
-    - name: "Search"
-      url: "https://search.debian.org"
-      weight: 50
-    - name: "Help Debian"
-      pageRef: "/intro/help"
-      weight: 60
 
 disableKinds:
   - taxonomy
