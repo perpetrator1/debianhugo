@@ -672,7 +672,7 @@
   }
 
   .deb-pagi {
-    @apply flex flex-wrap justify-center items-center h-[5rem] m-auto max-w-[90%] text-[1.2em] rounded-[0.6rem] bg-white shadow-md w-fit mt-[20px];
+    @apply flex flex-wrap justify-center items-center m-auto max-w-[90%] text-[1.2em] rounded-[0.6rem] bg-white shadow-md w-fit mt-[20px];
 
     &__numbers,
     &__btn,
