@@ -44,3 +44,7 @@ key:
     translation:
       one: null
       other: notre flux
+  - id: read-more
+    translation:
+      one: null
+      other: LIRE LA SUITE

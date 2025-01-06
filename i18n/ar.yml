@@ -44,3 +44,7 @@ key:
     translation:
       one: null
       other: تغذيتنا
+  - id: read-more
+    translation:
+      one: null
+      other: اقرأ المزيد

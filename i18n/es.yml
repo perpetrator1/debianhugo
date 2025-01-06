@@ -44,3 +44,7 @@ key:
     translation:
       one: null
       other: nuestro feed
+  - id: read-more
+    translation:
+      one: null
+      other: LEER MÁS
