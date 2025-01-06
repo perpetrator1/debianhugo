@@ -36,3 +36,11 @@ key:
     translation:
       one: null
       other: Suivez-nous
+  - id: recent-news
+    translation:
+      one: null
+      other: Dernières nouvelles de
+  - id: recent-news-ii
+    translation:
+      one: null
+      other: notre flux

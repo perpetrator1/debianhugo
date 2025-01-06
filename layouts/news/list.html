@@ -2,7 +2,7 @@
   {{ partial "header.html" . }}
   <div class="deb-news-list">
     <h1 class="text-center m-auto mt-[60px] w-[90%] text-[45px]">
-      News From Debian
+      {{ .Description }}
     </h1>
     <main class="max-w-[1800px] flex-wrap justify-center m-auto">
       {{ range .Paginator.Pages }}

@@ -36,3 +36,11 @@ key:
     translation:
       one: null
       other: تابعنا
+  - id: recent-news
+    translation:
+      one: null
+      other: آخر الأخبار من
+  - id: recent-news-ii
+    translation:
+      one: null
+      other: تغذيتنا
