@@ -3,7 +3,7 @@
   href="{{ .Permalink }}"
   class="flex rounded-3xl deb-card overflow-hidden w-[350px] m-[20px] max-2xl:m-[10px] max-md:max-w-[500px] max-md:py-[10px] max-md:px-[0px] max-md:w-[90%]"
 >
-  <div class="relatve flex space-x-3 bg-white px-6 py-5 shadow-sm">
+  <div class="relatve flex space-x-3 h-full bg-white px-6 py-5 shadow-sm">
     <article class="flex flex-col items-start">
       <div class="relative w-full">
         {{ if .Page.Params.thumbnail }}
@@ -32,7 +32,11 @@
             </time>
           </div>
           <p class="mt-2 text-sm leading-6 text-gray-600">
-            {{ .Summary | truncate 150 }}
+            {{ if .Page.Params.thumbnail }}
+              {{ .Summary | truncate 150 }}
+            {{ else }}
+              {{ .Summary | truncate 300 }}
+            {{ end }}
           </p>
         </div>
       </div>

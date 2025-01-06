@@ -249,7 +249,7 @@ privacy:
 
 pagination:
   disableAliases: false
-  pagerSize: 10
+  pagerSize: 2
   path: page
 
 module:

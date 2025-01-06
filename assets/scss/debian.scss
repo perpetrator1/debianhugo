@@ -670,6 +670,47 @@
       transform: translateY(-5px);
     }
   }
+
+  .deb-pagi {
+    @apply flex flex-wrap justify-center items-center h-[5rem] m-auto max-w-[90%] text-[1.2em] rounded-[0.6rem] bg-white shadow-md w-fit mt-[20px];
+
+    &__numbers,
+    &__btn,
+    &__dots {
+      @apply flex items-center justify-center m-[0.8rem] text-[1.4rem] cursor-pointer;
+    }
+
+    &__dots {
+      @apply size-[2.6rem] text-gray-500;
+      cursor: initial;
+    }
+
+    &__numbers {
+      @apply size-[2.6rem] rounded-[0.4rem] text-gray-500;
+      cursor: pointer;
+      &:hover {
+        color: var(--primary-color);
+      }
+
+      &.active {
+        @apply text-white bg-red-300 font-semibold border-red-300 border-solid border-[1px];
+        color: #ffffff;
+      }
+    }
+
+    &__btn {
+      @apply size-[2.6rem] text-red-300;
+      cursor: pointer;
+      pointer-events: none;
+      &.active {
+        @apply text-gray-500 font-semibold;
+        pointer-events: initial;
+        &:hover {
+          @apply text-red-300;
+        }
+      }
+    }
+  }
 }
 
 @layer utilities {
