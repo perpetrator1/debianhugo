@@ -1,6 +1,6 @@
 ---
 date: "2024-08-14T23:43:57+01:00"
-draft: true
+draft: false
 title: "تم تسليم دعم الأمان لـ Bullseye إلى فريق LTS"
 description: "تم تسليم دعم الأمان لـ Bullseye إلى فريق LTS"
 ---

@@ -1,6 +1,6 @@
 ---
 date: "2024-06-24T14:06:11+01:00"
-draft: true
+draft: false
 title: "بيان حول دانيال بوكوك"
 description: "بيان حول دانيال بوكوك"
 ---

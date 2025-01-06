@@ -1,6 +1,6 @@
 ---
 date: "2024-08-11T23:11:31+01:00"
-draft: true
+draft: false
 title: "اختتام Debconf24 في بوسان وإعلان تواريخ Debconf25"
 description: "اختتام Debconf24 في بوسان وإعلان تواريخ Debconf25"
 ---

@@ -1,6 +1,6 @@
 ---
 date: "2024-08-14T23:43:57+01:00"
-draft: true
+draft: false
 title: "Le support de sécurité pour Bullseye transféré à l'équipe LTS"
 description: "Le support de sécurité pour Bullseye transféré à l'équipe LTS"
 ---

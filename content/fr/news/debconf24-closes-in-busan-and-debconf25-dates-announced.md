@@ -1,6 +1,6 @@
 ---
 date: "2024-08-11T23:11:31+01:00"
-draft: true
+draft: false
 title: "Debconf24 se termine à Busan et les dates de Debconf25 sont annoncées"
 description: "Debconf24 se termine à Busan et les dates de Debconf25 sont annoncées"
 ---

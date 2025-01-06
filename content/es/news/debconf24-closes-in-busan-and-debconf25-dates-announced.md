@@ -1,6 +1,6 @@
 ---
 date: "2024-08-11T23:11:31+01:00"
-draft: true
+draft: false
 title: "Debconf24 Cierra en Busan y se Anuncian las Fechas de Debconf25"
 description: "Debconf24 Cierra en Busan y se Anuncian las Fechas de Debconf25"
 ---
