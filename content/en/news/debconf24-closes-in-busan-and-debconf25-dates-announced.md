@@ -3,6 +3,8 @@ date: "2024-08-11T23:11:31+01:00"
 draft: false
 title: "Debconf24 Closes in Busan and Debconf25 Dates Announced"
 description: "Debconf24 Closes in Busan and Debconf25 Dates Announced"
+aliases:
+  - /News/2024/20240811
 ---
 
 On Saturday 3 August 2024, the annual Debian Developers and Contributors Conference came to a close.

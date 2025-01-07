@@ -3,6 +3,8 @@ date: "2024-08-14T23:43:57+01:00"
 draft: false
 title: "Security Support for Bullseye Handed Over to the LTS Team"
 description: "Security Support for Bullseye Handed Over to the LTS Team"
+aliases:
+  - /News/2024/20240814
 ---
 
 As of 14 August 2024, three years after the initial release, the regular security support for Debian 11, alias Bullseye, comes to an end. The Debian [Long Term Support (LTS)](https://wiki.debian.org/LTS/) Team will take over security support from the Security and the Release Teams.

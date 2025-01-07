@@ -3,6 +3,8 @@ date: "2024-06-24T14:06:11+01:00"
 draft: false
 title: "Déclaration sur Daniel Pocock"
 description: "Déclaration sur Daniel Pocock"
+aliases:
+  - /News/2024/20240606.fr.html
 ---
 
 Suite à l'enregistrement abusif de la marque Debian en Suisse par la société d'un ancien développeur Debian qui mène une campagne de diffamation intense contre Debian depuis 2018, le projet Debian a pris des mesures robustes pour sécuriser ses marques et ses intérêts dans le monde entier.

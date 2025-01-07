@@ -3,6 +3,8 @@ date: "2024-06-24T14:06:11+01:00"
 draft: false
 title: "Statement on Daniel Pocock"
 description: "Statement on Daniel Pocock"
+aliases:
+  - /News/2024/20240606
 ---
 
 Following the undue registration of the Debian trademark in SWitzerland by the company of an ex-Debian Developer who has been conducting a heavy smear campaign against Debian since 2018, the Debian project has taken robust action to secure its trademarks and interests world-wide.
