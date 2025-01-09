@@ -29,14 +29,14 @@ Nous profitons donc de cette occasion pour remercier les membres de notre commun
 
 Nous restons déterminés à poursuivre les moyens légaux appropriés pour protéger notre communauté et d'autres contre de nouvelles formes de harcèlement.
 
-### Informations supplémentaires
+## Informations supplémentaires
 
-Le jugement du Tribunal Cantonal du canton de Vaud, daté du 27 novembre 2023, est disponible à l'adresse [https://www.debian.org/News/2024/judgement.pdf](https://www.debian.org/News/2024/judgement.pdf) et le texte complet de la décision de l'OMPI, daté du 3 mai 2024, est disponible à l'adresse [https://www.wipo.int/amc/en/domains/search/text.jsp?case=D2024-0770](https://www.wipo.int/amc/en/domains/search/text.jsp?case=D2024-0770)
+Le jugement du Tribunal Cantonal du canton de Vaud, daté du 27 novembre 2023, est disponible à l'adresse [https://www.debian.org/News/2024/judgement.pdf]({{<baseurl>}}News/2024/judgement.pdf) et le texte complet de la décision de l'OMPI, daté du 3 mai 2024, est disponible à l'adresse [https://www.wipo.int/amc/en/domains/search/text.jsp?case=D2024-0770](https://www.wipo.int/amc/en/domains/search/text.jsp?case=D2024-0770)
 
-### À propos de Debian
+## À propos de Debian
 
 Le projet Debian est une association de développeurs de logiciels libres qui consacrent leur temps et leurs efforts pour produire le système d'exploitation entièrement libre Debian.
 
-### Informations de contact
+## Informations de contact
 
-Pour plus d'informations, veuillez visiter les pages web de Debian à l'adresse [https://www.debian.org/](https://www.debian.org/) ou envoyer un courriel à <press@debian.org>.
+Pour plus d'informations, veuillez visiter les pages web de Debian à l'adresse [https://www.debian.org/]({{<baseurl>}}) ou envoyer un courriel à <press@debian.org>.

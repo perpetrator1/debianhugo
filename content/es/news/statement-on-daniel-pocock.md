@@ -27,14 +27,14 @@ Aprovechamos esta oportunidad para agradecer a los miembros de nuestra comunidad
 
 Seguimos comprometidos a seguir los medios legales apropiados para proteger a nuestra comunidad y a otros de más acoso.
 
-### Más información
+## Más información
 
-El fallo del Tribunal Cantonal del Cantón de Vaud, con fecha 27 de noviembre de 2023, se puede encontrar en [https://www.debian.org/News/2024/judgement.pdf](https://www.debian.org/News/2024/judgement.pdf) y el texto completo de la decisión de la OMPI, con fecha 3 de mayo de 2024, está disponible en [https://www.wipo.int/amc/en/domains/search/text.jsp?case=D2024-0770](https://www.wipo.int/amc/en/domains/search/text.jsp?case=D2024-0770)
+El fallo del Tribunal Cantonal del Cantón de Vaud, con fecha 27 de noviembre de 2023, se puede encontrar en [https://www.debian.org/News/2024/judgement.pdf]({{<baseurl>}}News/2024/judgement.pdf) y el texto completo de la decisión de la OMPI, con fecha 3 de mayo de 2024, está disponible en [https://www.wipo.int/amc/en/domains/search/text.jsp?case=D2024-0770](https://www.wipo.int/amc/en/domains/search/text.jsp?case=D2024-0770)
 
-### Sobre Debian
+## Sobre Debian
 
 El Proyecto Debian es una asociación de desarrolladores de Software Libre que voluntariamente dedican su tiempo y esfuerzo para producir el sistema operativo completamente libre Debian.
 
-### Información de contacto
+## Información de contacto
 
-Para más información, por favor visite las páginas web de Debian en [https://www.debian.org/](https://www.debian.org/) o envíe un correo a <press@debian.org>.
+Para más información, por favor visite las páginas web de Debian en [https://www.debian.org/]({{<baseurl>}}) o envíe un correo a <press@debian.org>.

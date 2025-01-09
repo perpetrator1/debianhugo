@@ -9,6 +9,8 @@ It was in August 1993, when Ian Murdock started working on a new operating syste
 
 It started as a small, tightly-knit group of Free Software hackers and gradually grew to become a large, well-organized community of developers, contributors, and users.
 
+> Since many people have asked: Debian is pronounced /ˈde.bi.ən/. It's named after the creator of Debian, Ian Murdock, and his wife, Debra.
+
 ## Developers and Contributors
 
 Debian is an all-volunteer organization. More than thousand active developers spread [around the world]({{<baseurl>}}devel/developers.loc) work on Debian in their spare time. Few of us have actually met in person. Instead, we communicate primarily through email (mailing lists at [lists.debian.org](https://list.debian.org)) and IRC (channel #debian at irc.debian.org).

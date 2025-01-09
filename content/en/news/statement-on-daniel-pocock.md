@@ -29,14 +29,14 @@ We thus take this opportunity to thank the members of our community who invested
 
 We remain committed to pursuing appropriate legal means to protect our community and others from further harassment.
 
-### Further information
+## Further information
 
-The judgment of the Tribunal Cantonal of the Canton of Vaud, dated November 27, 2023, can be found is at [https://www.debian.org/News/2024/judgement.pdf](https://www.debian.org/News/2024/judgement.pdf) and the WIPO full decision text, dated May 3, 2024, is available at [https://www.wipo.int/amc/en/domains/search/text.jsp?case=D2024-0770](https://www.wipo.int/amc/en/domains/search/text.jsp?case=D2024-0770)
+The judgment of the Tribunal Cantonal of the Canton of Vaud, dated November 27, 2023, can be found is at [https://www.debian.org/News/2024/judgement.pdf]({{<baseurl>}}News/2024/judgement.pdf) and the WIPO full decision text, dated May 3, 2024, is available at [https://www.wipo.int/amc/en/domains/search/text.jsp?case=D2024-0770](https://www.wipo.int/amc/en/domains/search/text.jsp?case=D2024-0770)
 
-### About Debian
+## About Debian
 
 The Debian Project is an association of Free Software developers who volunteer their time and effort in order to produce the completely free operating system Debian.
 
-### Contact Information
+## Contact Information
 
-For further information, please visit the Debian web pages at [https://www.debian.org/](https://www.debian.org/) or send mail to <press@debian.org>.
+For further information, please visit the Debian web pages at [https://www.debian.org/]({{<baseurl>}}) or send mail to <press@debian.org>.

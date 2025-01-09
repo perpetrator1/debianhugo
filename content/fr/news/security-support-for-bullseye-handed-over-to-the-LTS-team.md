@@ -9,7 +9,7 @@ aliases:
 
 À partir du 14 août 2024, trois ans après la sortie initiale, le support de sécurité régulier pour Debian 11, alias Bullseye, prend fin. L'équipe Debian [Long Term Support (LTS)](https://wiki.debian.org/LTS/) prendra en charge le support de sécurité à partir des équipes de sécurité et de publication.
 
-### Informations pour les utilisateurs
+## Informations pour les utilisateurs
 
 Bullseye LTS sera pris en charge du 15 août 2024 au 31 août 2026.
 
@@ -25,9 +25,9 @@ Debian et son équipe LTS tiennent à remercier tous les utilisateurs, développ
 
 Si vous dépendez de Debian LTS, veuillez envisager de [rejoindre l'équipe](https://wiki.debian.org/LTS/Development), de fournir des correctifs, de tester ou de [financer les efforts](https://wiki.debian.org/LTS/Funding).
 
-### À propos de Debian
+## À propos de Debian
 
 Le projet Debian a été fondé en 1993 par Ian Murdock pour être un véritable projet communautaire libre. Depuis lors, le projet est devenu l'un des plus grands et des plus influents projets open source. Des milliers de bénévoles du monde entier travaillent ensemble pour créer et maintenir le logiciel Debian. Disponible en 70 langues et prenant en charge une vaste gamme de types d'ordinateurs, Debian se qualifie de _"système d'exploitation universel"_.
 
 Informations de contact
-Pour plus d'informations, veuillez visiter les pages web de Debian à [https://www.debian.org/](https://www.debian.org/) ou envoyer un mail à <press@debian.org>.
+Pour plus d'informations, veuillez visiter les pages web de Debian à [https://www.debian.org/]({{<baseurl>}}) ou envoyer un mail à <press@debian.org>.

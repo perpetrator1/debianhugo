@@ -27,14 +27,14 @@ _"[...] قام المدعى عليه بتسجيل واستخدام أسماء ا
 
 نظل ملتزمين بمواصلة السبل القانونية المناسبة لحماية مجتمعنا والآخرين من المزيد من المضايقات.
 
-### معلومات إضافية
+## معلومات إضافية
 
-يمكن العثور على حكم المحكمة الكانتونية في كانتون فود، بتاريخ 27 نوفمبر 2023، على [https://www.debian.org/News/2024/judgement.pdf](https://www.debian.org/News/2024/judgement.pdf) والنص الكامل لقرار WIPO، بتاريخ 3 مايو 2024، متاح على [https://www.wipo.int/amc/en/domains/search/text.jsp?case=D2024-0770](https://www.wipo.int/amc/en/domains/search/text.jsp?case=D2024-0770)
+يمكن العثور على حكم المحكمة الكانتونية في كانتون فود، بتاريخ 27 نوفمبر 2023، على [https://www.debian.org/News/2024/judgement.pdf]({{<baseurl>}}News/2024/judgement.pdf) والنص الكامل لقرار WIPO، بتاريخ 3 مايو 2024، متاح على [https://www.wipo.int/amc/en/domains/search/text.jsp?case=D2024-0770](https://www.wipo.int/amc/en/domains/search/text.jsp?case=D2024-0770)
 
-### عن ديبيان
+## عن ديبيان
 
 مشروع ديبيان هو جمعية لمطوري البرمجيات الحرة الذين يتطوعون بوقتهم وجهدهم لإنتاج نظام التشغيل المجاني بالكامل ديبيان.
 
-### معلومات الاتصال
+## معلومات الاتصال
 
-لمزيد من المعلومات، يرجى زيارة صفحات الويب الخاصة بديبيان على [https://www.debian.org/](https://www.debian.org/) أو إرسال بريد إلى <press@debian.org>.
+لمزيد من المعلومات، يرجى زيارة صفحات الويب الخاصة بديبيان على [https://www.debian.org/]({{<baseurl>}}) أو إرسال بريد إلى <press@debian.org>.

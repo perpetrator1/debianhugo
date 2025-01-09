@@ -31,26 +31,26 @@ Debian remercie l'engagement de nombreux [sponsors](https://debconf24.debconf.or
 
 Nous souhaitons également remercier nos équipes Vidéo et Infrastructure, les comités DebConf24 et DebConf, notre pays hôte, la Corée du Sud, et chaque personne qui a contribué à cet événement et à Debian dans son ensemble. Merci à tous pour votre travail en aidant Debian à continuer d'être "Le Système d'Exploitation Universel". À l'année prochaine !
 
-### À propos de Debian
+## À propos de Debian
 
 Le projet Debian a été fondé en 1993 par Ian Murdock pour être un véritable projet communautaire libre. Depuis lors, le projet est devenu l'un des plus grands et des plus influents projets open source. Des milliers de bénévoles du monde entier travaillent ensemble pour créer et maintenir le logiciel Debian. Disponible en 70 langues et prenant en charge une large gamme de types d'ordinateurs, Debian se qualifie de système d'exploitation universel.
 
-### À propos de DebConf
+## À propos de DebConf
 
 DebConf est la conférence des développeurs du projet Debian. En plus d'un programme complet de conférences techniques, sociales et politiques, DebConf offre une opportunité aux développeurs, contributeurs et autres personnes intéressées de se rencontrer en personne et de travailler ensemble plus étroitement. Elle a lieu chaque année depuis 2000 dans des lieux aussi variés que l'Écosse, l'Argentine, la Bosnie-Herzégovine et l'Inde. Plus d'informations sur DebConf sont disponibles sur [https://debconf.org](https://debconf.org/).
 
-### À propos d'Infomaniak
+## À propos d'Infomaniak
 
 [Infomaniak](https://www.infomaniak.com/) est un fournisseur de services cloud indépendant reconnu dans toute l'Europe pour son engagement en faveur de la vie privée, de l'économie locale et de l'environnement. Enregistrant une croissance de 18 % en 2023, l'entreprise développe une suite d'outils collaboratifs en ligne et des solutions d'hébergement cloud, de streaming, de marketing et d'événements. Infomaniak utilise exclusivement de l'énergie renouvelable, construit ses propres centres de données et développe ses solutions en Suisse, sans délocalisation. L'entreprise alimente le site web du service de radio et de télévision belge (RTBF) et fournit du streaming pour plus de 3 000 stations de radio et de télévision en Europe.
 
-### À propos de Proxmox
+## À propos de Proxmox
 
 [Proxmox](https://www.proxmox.com/) fournit des logiciels de serveur Open Source puissants et conviviaux. Les entreprises de toutes tailles et de tous secteurs utilisent les solutions Proxmox pour déployer des infrastructures informatiques efficaces et simplifiées, minimiser le coût total de possession et éviter l'enfermement propriétaire. Proxmox propose également un support commercial, des services de formation et un vaste écosystème de partenaires pour assurer la continuité des activités de ses clients. Proxmox Server Solutions GmbH a été fondée en 2005 et est basée à Vienne, en Autriche. Proxmox construit ses offres de produits sur le système d'exploitation Debian.
 
-### À propos de Wind River
+## À propos de Wind River
 
 [Wind River](https://www.windriver.com/). Depuis près de 20 ans, Wind River est un leader des solutions Linux Open Source commerciales pour l'informatique de périphérie d'entreprise critique. Avec une expertise dans les secteurs de l'aérospatiale, de l'automobile, de l'industrie, des télécommunications et plus encore, l'entreprise s'engage dans l'Open Source à travers des initiatives telles que eLxr, Yocto, Zephyr et StarlingX.
 
-### Informations de contact
+## Informations de contact
 
 Pour plus d'informations, veuillez visiter la page web de DebConf24 à [https://debconf24.debconf.org/](https://debconf24.debconf.org/) ou envoyer un courriel à <press@debian.org>.
