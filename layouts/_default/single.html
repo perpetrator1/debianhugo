@@ -9,13 +9,15 @@
           class="w-full h-auto rounded-md shadow-md"
         />
       {{ end }}
-      {{ with .Params.date }}
-        <time
-          class="relative z-10 inline-block font-medium text-red-700"
-          datetime="{{ . }}"
-          ><i class="ti-alarm-clock"></i>
-          {{ . | dateFormat "January 2, 2006" }}</time
-        >
+      {{ if eq .Type "news" }}
+        {{ with .Params.date }}
+          <time
+            class="relative z-10 inline-block font-medium text-red-700"
+            datetime="{{ . }}"
+            ><i class="ti-alarm-clock"></i>
+            {{ . | dateFormat "January 2, 2006" }}</time
+          >
+        {{ end }}
       {{ end }}
       <h1 class="font-semibold text-3xl deb-font-normal">
         {{ .Params.description }}
