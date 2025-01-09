@@ -129,22 +129,22 @@
     li {
       padding-left: 20px;
       position: relative;
-      @apply flex items-center;
+      // @apply flex items-center;
       a {
         text-decoration: none;
       }
-      &::before {
-        position: absolute;
-        content: "";
-        height: 8px;
-        width: 8px;
-        border-radius: 50%;
-        background: var(--primary-color);
-        filter: contrast(0.2) brightness(1.7);
-        left: -0.5em;
-        top: 0.9em;
-        transform: translateY(-50%);
-      }
+      // &::before {
+      //   position: absolute;
+      //   content: "";
+      //   height: 8px;
+      //   width: 8px;
+      //   border-radius: 50%;
+      //   background: var(--primary-color);
+      //   filter: contrast(0.2) brightness(1.7);
+      //   left: -0.5em;
+      //   top: 0.9em;
+      //   transform: translateY(-50%);
+      // }
 
       [dir="rtl"] &::before {
         left: auto;
@@ -725,6 +725,10 @@
   .deb-font-normal {
     font-family: "IBM Plex Sans";
     font-weight: 400;
+  }
+
+  .partnerlogo {
+    max-width: 200px;
   }
 }
 
