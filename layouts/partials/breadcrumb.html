@@ -1,0 +1,28 @@
+<nav aria-label="breadcrumb" class="breadcrumb">
+  <ol>
+    {{ range .Ancestors.Reverse }}
+      <li>
+        <a class="no-underline" href="{{ .RelPermalink }}">
+          {{ if eq .Title "Home" }}
+            <i class="ti-home"></i>
+          {{ else }}
+            {{ .LinkTitle }}
+          {{ end }}
+        </a>
+      </li>
+    {{ end }}
+    <li class="active">
+      <a
+        class="no-underline text-red-300"
+        aria-current="page"
+        href="{{ .RelPermalink }}"
+      >
+        {{ if eq .Title "Home" }}
+          <i class="ti-home"></i>
+        {{ else }}
+          {{ .LinkTitle }}
+        {{ end }}
+      </a>
+    </li>
+  </ol>
+</nav>

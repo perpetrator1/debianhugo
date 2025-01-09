@@ -711,6 +711,18 @@
       }
     }
   }
+
+  .breadcrumb ol {
+    padding-left: 0;
+  }
+
+  .breadcrumb li {
+    display: inline;
+  }
+
+  .breadcrumb li:not(:last-child)::after {
+    content: "/";
+  }
 }
 
 @layer utilities {

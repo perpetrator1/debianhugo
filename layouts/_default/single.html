@@ -2,6 +2,7 @@
   {{ partial "header.html" . }}
   <main class="max-w-[1800px] flex-wrap justify-center m-auto mt-[30px] prose">
     <article class="m-0 w-[90%] max-w-[800px] p-0">
+      {{ partial "breadcrumb.html" . }}
       {{ with .Params.thumbnail }}
         <img
           src="/media/thumbnails/{{ . }}.jpg"
