@@ -1,6 +1,6 @@
 ---
 date: "2025-01-09T15:34:47+01:00"
-draft: true
+draft: false
 title: "Legal"
 description: "Legal Issues"
 ---
