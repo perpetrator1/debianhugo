@@ -1,6 +1,7 @@
 ---
 date: "2025-01-09T12:55:58+01:00"
 draft: false
+toc: false
 title: "Partners"
 description: "Debian Partners
 "

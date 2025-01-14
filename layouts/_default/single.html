@@ -23,7 +23,7 @@
       <h1 class="font-semibold text-3xl deb-font-normal">
         {{ .Params.description }}
       </h1>
-      {{ if not (in .TableOfContents "<nav id=\"TableOfContents\"></nav>") }}
+      {{ if and (not (in .TableOfContents "<nav id=\"TableOfContents\"></nav>")) (.Params.toc) }}
         <details class="deb-card hidden max-xl:block text-[var(--text-color)]">
           <summary>Table of Contents</summary>
           {{ .TableOfContents }}
@@ -45,7 +45,7 @@
         {{ $content | safeHTML }}
       </div>
     </article>
-    {{ if not (in .TableOfContents "<nav id=\"TableOfContents\"></nav>") }}
+    {{ if and (not (in .TableOfContents "<nav id=\"TableOfContents\"></nav>")) (.Params.toc) }}
       <details
         class="deb-card w-[300px] m-0 ml-[var(--margins)] sticky top-[var(--margins)] max-xl:hidden text-[var(--text-color)]"
         open
