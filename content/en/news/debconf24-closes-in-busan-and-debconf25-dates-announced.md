@@ -1,6 +1,7 @@
 ---
 date: "2024-08-11T23:11:31+01:00"
 draft: false
+toc: true
 title: "Debconf24 Closes in Busan and Debconf25 Dates Announced"
 description: "Debconf24 Closes in Busan and Debconf25 Dates Announced"
 aliases:

@@ -1,6 +1,7 @@
 ---
 date: "2024-08-14T23:43:57+01:00"
 draft: false
+toc: true
 title: "Security Support for Bullseye Handed Over to the LTS Team"
 description: "Security Support for Bullseye Handed Over to the LTS Team"
 aliases:

@@ -1,6 +1,7 @@
 ---
 date: "2025-01-09T14:35:19+01:00"
 draft: false
+toc: true
 title: "Donations"
 description: "How to donate to the Debian Project
 "

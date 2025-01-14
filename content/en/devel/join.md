@@ -1,6 +1,7 @@
 ---
 date: "2025-01-09T10:49:58+01:00"
 draft: false
+toc: true
 title: "Join"
 description: "How to join Debian"
 ---

@@ -1,6 +1,7 @@
 ---
 date: "2025-01-09T11:13:46+01:00"
 draft: false
+toc: true
 title: "Help"
 description: "Contribute: How you can help Debian
 "

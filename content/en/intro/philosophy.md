@@ -1,6 +1,7 @@
 ---
 date: "2025-01-08T16:58:32+01:00"
 draft: false
+toc: true
 title: "Philosophy"
 description: "Our Philosophy: Why we do it and how we do it"
 ---

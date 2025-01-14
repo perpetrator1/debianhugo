@@ -1,5 +1,6 @@
 ---
 title: "People"
+toc: true
 description: "People: Who we are and what we do"
 ---
 

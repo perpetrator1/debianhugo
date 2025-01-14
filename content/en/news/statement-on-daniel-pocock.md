@@ -1,6 +1,7 @@
 ---
 date: "2024-06-24T14:06:11+01:00"
 draft: false
+toc: true
 title: "Statement on Daniel Pocock"
 description: "Statement on Daniel Pocock"
 aliases:
