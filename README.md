@@ -1,6 +1,6 @@
 # Debian Website
 
-This is the git repository for the Debian Hugo Theme.
+This is the git repository for the Debian Hugo Theme. More details about this project in the [wiki](https://salsa.debian.org/Deaththekidd/debianhugo/-/wikis/home)
 
 ## Prerequisites
 
