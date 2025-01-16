@@ -63,6 +63,7 @@ params:
 
   # Prefix of link to the git commit detail page. GitInfo must be enabled.
   gitUrlPrefix: "https://salsa.debian.org/Deaththekidd/debianhugo/-/commit/"
+  gitIdeEditPrefix: "https://salsa.debian.org/-/ide/project/Deaththekidd/debianhugo/edit/main/"
 
   gitLabRepo: "debianhugo"
   gitLabBranch: "main"
@@ -103,34 +104,38 @@ languages:
   en:
     contentDir: "content/en"
     languageName: "English"
+    languageCode: "en-US"
+    languageDirection: "ltr"
     weight: 1
     params:
-      languageName: "English"
-      direction: "ltr"
+      description: "A Hugo theme built as a test for Debian webwml variant."
 
   fr:
     contentDir: "content/fr"
     languageName: "French"
+    languageCode: "fr-FR"
+    languageDirection: "ltr"
     weight: 2
     params:
-      languageName: "French"
-      direction: "ltr"
+      description: "Un thème Hugo construit comme un test pour la variante webwml de Debian."
 
   es:
     contentDir: "content/es"
     languageName: "Spanish"
+    languageCode: "es-ES"
+    languageDirection: "ltr"
     weight: 3
     params:
-      languageName: "Spanish"
-      direction: "ltr"
+      description: "Un tema de Hugo construido como una prueba para la variante webwml de Debian."
 
   ar:
     contentDir: "content/ar"
     languageName: "Arabic"
+    languageCode: "ar-AR"
+    languageDirection: "rtl"
     weight: 4
     params:
-      languageName: "Arabic"
-      direction: "rtl"
+      description: "موضوع Hugo بني كاختبار للإصدار الفرعي webwml من Debian."
 
 menu:
   main:
