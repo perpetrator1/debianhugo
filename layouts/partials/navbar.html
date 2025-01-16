@@ -7,9 +7,11 @@
     {{- range site.Menus.main }}
       <li>
         {{ if .URL }}
-          <a href="{{ .URL }}">{{ .Name }}</a>
+          <a class="deb-main" href="{{ .URL }}">{{ .Name }}</a>
         {{ else if .PageRef }}
-          <a href="{{ printf "%s%s" site.LanguagePrefix .PageRef | absURL }}"
+          <a
+            class="deb-main"
+            href="{{ printf "%s%s" site.LanguagePrefix .PageRef | absURL }}"
             >{{ .Name }}</a
           >
         {{ end }}

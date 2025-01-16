@@ -392,7 +392,7 @@
           @apply p-0 relative;
           transition: transform 0.1s linear;
 
-          a {
+          a.deb-main {
             @apply px-[10px] py-[13px] inline-block h-[43px] text-gray-800 uppercase cursor-pointer lg:text-gray-800 lg:drop-shadow-sm;
             border: 1px solid transparent;
             text-decoration: none;
@@ -488,7 +488,7 @@
     @apply text-white bg-black mt-[160px] text-[14px] py-[20px] px-0;
 
     & a {
-      @apply flex items-center;
+      @apply flex items-center relative w-fit;
       transition: all 0.2s ease;
       &::after {
         content: "";
@@ -673,7 +673,7 @@
   }
 
   .deb-pagi {
-    @apply flex flex-wrap justify-center items-center m-auto max-w-[90%] text-[1.2em] rounded-[0.6rem] bg-white shadow-md w-fit mt-[20px];
+    @apply flex flex-wrap justify-center items-center m-auto max-w-[90%] text-[1.2em] rounded-[0.6rem] bg-gray-100 shadow-md w-fit mt-[20px];
 
     &__numbers,
     &__btn,
