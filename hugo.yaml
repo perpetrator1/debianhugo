@@ -27,8 +27,6 @@ disableHugoGeneratorInject: true
 
 pluralizeListTitles: false
 
-pagination:
-  pagerSize: 6
 enableInlineShortcodes: true
 
 markup:
@@ -109,6 +107,17 @@ languages:
     weight: 1
     params:
       description: "A Hugo theme built as a test for Debian webwml variant."
+    menu:
+      main:
+        - name: "Blog"
+          url: "https://bits.debian.org"
+          weight: 10
+        - name: "Micronews"
+          url: "https://micronews.debian.org"
+          weight: 20
+        - name: "Planet"
+          url: "https://planet.debian.org"
+          weight: 30
 
   fr:
     contentDir: "content/fr"
@@ -136,6 +145,17 @@ languages:
     weight: 4
     params:
       description: "موضوع Hugo بني كاختبار للإصدار الفرعي webwml من Debian."
+    menu:
+      main:
+        - name: "المدونة"
+          url: "https://bits.debian.org"
+          weight: 10
+        - name: "أخبار ميكرو"
+          url: "https://micronews.debian.org"
+          weight: 20
+        - name: "كوكب"
+          url: "https://planet.debian.org"
+          weight: 30
 
 menu:
   main:
