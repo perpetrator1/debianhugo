@@ -1,0 +1,29 @@
+HUGOBASE = $(SCRIPTSBASE)/..
+
+STATICDIR = $(HUGOBASE)/static/$(CUR_DIR)
+SHORTCODEDIR = $(HUGOBASE)/layouts/shortcodes
+
+existing-SUBDIRS := $(shell for dir in $(sort $(wildcard $(SUBDIRS))) ''; do test -d $$dir && echo $$dir; done)
+existing-SUBDIRS-install := $(addsuffix -install,$(existing-SUBDIRS))
+existing-SUBDIRS-clean := $(addsuffix -clean,$(existing-SUBDIRS))
+existing-SUBDIRS-cleandest := $(addsuffix -cleandest,$(existing-SUBDIRS))
+
+all:: $(existing-SUBDIRS)
+
+$(existing-SUBDIRS):
+	$(MAKE) -C $@
+
+install:: $(existing-SUBDIRS-install)
+
+$(existing-SUBDIRS-install):
+	$(IGNORE)$(MAKE) -C $(patsubst %-install,%,$@) install
+
+clean:: $(existing-SUBDIRS-clean)
+
+$(existing-SUBDIRS-clean):
+	$(IGNORE)$(MAKE) -C $(patsubst %-clean,%,$@) clean
+
+cleandest:: $(existing-SUBDIRS-cleandest)
+
+$(existing-SUBDIRS-cleandest):
+	$(IGNORE)$(MAKE) -C $(patsubst %-cleandest,%,$@) cleandest

@@ -1,0 +1,26 @@
+# these are overrides of the links from a DSA to the mailing list archive, if
+# there's a typo or a wrong number in the mail or some other problem
+DSA-5482-1 2023/msg00174.html
+DSA-5443-1 2023/msg00135.html
+DSA-5248-1 2022/msg00217.html
+DSA-4986-1 2021/msg00171.html
+DSA-4727-1 2020/msg00133.html
+DSA-3941-1 2017/msg00202.html
+DSA-3768-1 2017/msg00019.html
+DSA-2799-1 2013/msg00211.html
+DSA-2767-1 2013/msg00178.html
+DSA-2470-1 2012/msg00106.html
+DSA-1351-1 2007/msg00113.html
+# these still need to be fixed
+# WARN: No link to mail for DSA-4342-1 (no mail in archive)
+# WARN: No link to mail for DSA-3931-1 (no mail in archive)
+# WARN: No link to mail for DSA-3043-1 (no mail in archive)
+# WARN: No link to mail for DSA-2458-1
+# WARN: No link to mail for DSA-2300-1
+# WARN: No link to mail for DSA-2273-3
+# WARN: No link to mail for DSA-2260-1
+# WARN: No link to mail for DSA-2119-1
+# WARN: No link to mail for DSA-2079-1
+# WARN: No link to mail for DSA-2005-1
+# WARN: No link to mail for DSA-1811-1
+# WARN: No link to mail for DSA-1788-1
