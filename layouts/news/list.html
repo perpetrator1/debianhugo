@@ -3,7 +3,12 @@
   <div class="deb-news-list">
     <h1 class="text-center m-auto mt-[60px] w-[90%] text-[45px]">
       {{ .Description }}
-      <a href="{{ absLangURL "news" }}/index.xml"><i class="ti-rss"></i></a>
+      <a
+        class="rss_logo"
+        style="float: none;"
+        href="{{ absLangURL "news" }}/index.xml"
+        >RSS</a
+      >
     </h1>
     <main class="max-w-[1800px] flex-wrap justify-center m-auto">
       {{ range .Paginator.Pages }}
