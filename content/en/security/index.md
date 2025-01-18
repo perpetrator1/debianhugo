@@ -20,11 +20,11 @@ Debian also participates in security standardization efforts:
 
 The packages [unattended-upgrades](https://packages.debian.org/stable/admin/unattended-upgrades) can be installed to keep the computer current with the latest security (and other) updates automatically. [The wiki entry](https://wiki.debian.org/UnattendedUpgrades) has more detailed information how to manually set up unattended-upgrades.
 
-For more information about security issues in Debian, please refer to our [FAQ](http://webwml.local/security/faq) and our [documentation](http://webwml.local/doc/user-manuals#securing).
+For more information about security issues in Debian, please refer to our [FAQ]({{<baseurl>}}security/faq) and our [documentation]({{<baseurl>}}doc/user-manuals#securing).
 
-<h2>Recent Advisories<a class="rss_logo" style="float: none;" href="/security/dsa-long">RSS</a></h2>
+## Recent Advisories
 
-These are the recent Debian Security Advisories (DSA) posted to the [debian-security-announce](https://lists.debian.org/debian-security-announce/) list.
+These are the recent Debian Security Advisories (DSA) posted to the [debian-security-announce](https://lists.debian.org/debian-security-announce/) list. <a class="rss_logo" style="float: none;" href="/security/dsa-long">RSS</a>
 T is the link to the [Debian Security Tracker](https://security-tracker.debian.org/tracker) information, the DSA number links to the announcement mail.
 
 {{<dsa>}}
