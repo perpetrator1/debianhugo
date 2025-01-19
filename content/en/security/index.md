@@ -46,8 +46,8 @@ These are the recent Debian Security Advisories (DSA) posted to the [debian-secu
 - <a class="rss_logo" style="float: none;" href="/security/dla">RSS</a> of the DLA or <a class="rss_logo" style="float: none;" href="/security/dla-long">RSS</a> long version including the text of the advisory
 - [Oval files](/security/oval)
 - Lookup a DSA (uppercase is important)
-  e.g. https://security-tracker.debian.org/tracker/DSA-3814
+  e.g. `https://security-tracker.debian.org/tracker/DSA-3814`
 - Lookup a DLA ( -1 is important)
-  e.g. https://security-tracker.debian.org/tracker/DLA-867-1
+  e.g. `https://security-tracker.debian.org/tracker/DLA-867-1`
 - Lookup a CVE
-  e.g. https://security-tracker.debian.org/tracker/CVE-2017-6827
+  e.g. `https://security-tracker.debian.org/tracker/CVE-2017-6827`
