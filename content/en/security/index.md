@@ -22,13 +22,17 @@ The packages [unattended-upgrades](https://packages.debian.org/stable/admin/unat
 
 For more information about security issues in Debian, please refer to our [FAQ]({{<baseurl>}}security/faq) and our [documentation]({{<baseurl>}}doc/user-manuals#securing).
 
+---
+
 ## Recent Advisories
 
 These are the recent Debian Security Advisories (DSA) posted to the [debian-security-announce](https://lists.debian.org/debian-security-announce/) list. <a class="rss_logo" style="float: none;" href="/security/dsa-long">RSS</a>
 
-T is the link to the [Debian Security Tracker](https://security-tracker.debian.org/tracker) information, the DSA number links to the announcement mail.
+**T** is the link to the [Debian Security Tracker](https://security-tracker.debian.org/tracker) information, the DSA number links to the announcement mail.
 
 {{<dsa>}}
+
+---
 
 ## Sources of Security Information
 
