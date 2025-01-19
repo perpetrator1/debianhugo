@@ -11,7 +11,7 @@ DEST ?= ./public
 
 all: $(DIRS)
 
-install: $(DIRS-install) hugo-build
+install: $(DIRS-install) package-install hugo-build
 clean: $(DIRS-clean)
 cleandest: $(DIRS-cleandest)
 
@@ -26,6 +26,9 @@ $(DIRS-cleandest):
 
 $(DIRS):
 	$(MAKE) -C $@
+
+package-install:
+	npm install
 
 hugo-build:
 	hugo --destination=$(DEST)
