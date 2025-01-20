@@ -26,4 +26,4 @@ These are the recent Debian LTS Advisory (DLA) posted to the [debian-lts-announc
 
 ## Sources of Security Information
 
-{{<security-sources>}}
+{{% security-sources %}}
