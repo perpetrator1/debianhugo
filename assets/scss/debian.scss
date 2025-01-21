@@ -89,8 +89,13 @@
   }
 
   p {
-    @apply text-gray-500;
+    @apply text-gray-800;
     font-size: 15px;
+  }
+
+  strong,
+  b {
+    font-family: "IBM Plex Sans Bold", sans-serif;
   }
 
   section {
@@ -772,6 +777,13 @@
 .prose h5,
 .prose h6 {
   @apply relative;
+}
+
+.prose a {
+  @apply text-blue-500 visited:text-blue-300 hover:text-blue-600;
+  &:hover {
+    text-decoration: none;
+  }
 }
 
 .anchor-link {
