@@ -34,4 +34,6 @@ These are the recent Debian Security Advisories (DSA) posted to the [debian-secu
 
 ---
 
+## Sources of Security Information
+
 {{% security-sources %}}
