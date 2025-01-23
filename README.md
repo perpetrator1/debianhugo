@@ -4,9 +4,9 @@ This is the git repository for the Debian Hugo Theme. More details about this pr
 
 ## Prerequisites
 
-- [Hugo (V0.131.0-extended)](https://github.com/gohugoio/hugo/releases/tag/v0.131.0)
-- [Node.js](https://packages.debian.org/bookworm/nodejs)
-- [NPM](https://packages.debian.org/bookworm/npm)
+- [Hugo (v0.131.0-extended)](https://github.com/gohugoio/hugo/releases/tag/v0.131.0)
+- [Node.js (v18.19.0)](https://packages.debian.org/bookworm/nodejs)
+- [NPM (v9.2.0)](https://packages.debian.org/bookworm/npm)
 
 ## Installation
 
