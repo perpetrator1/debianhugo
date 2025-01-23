@@ -102,7 +102,7 @@ languages:
   en:
     contentDir: "content/en"
     languageName: "English"
-    languageCode: "en-US"
+    languageCode: "en"
     languageDirection: "ltr"
     weight: 1
     params:
@@ -122,7 +122,7 @@ languages:
   fr:
     contentDir: "content/fr"
     languageName: "French"
-    languageCode: "fr-FR"
+    languageCode: "fr"
     languageDirection: "ltr"
     weight: 2
     params:
@@ -131,7 +131,7 @@ languages:
   es:
     contentDir: "content/es"
     languageName: "Spanish"
-    languageCode: "es-ES"
+    languageCode: "es"
     languageDirection: "ltr"
     weight: 3
     params:
@@ -140,7 +140,7 @@ languages:
   ar:
     contentDir: "content/ar"
     languageName: "Arabic"
-    languageCode: "ar-AR"
+    languageCode: "ar"
     languageDirection: "rtl"
     weight: 4
     params:
