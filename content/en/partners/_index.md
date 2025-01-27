@@ -15,7 +15,7 @@ For more information on the Debian Partners Program, visit [Partners Program]({{
 
 ## Alphabetical List of Partners
 
-[![1and1](/media/thumbnails/1und1.png "1and1")](https://www.1und1.de/)
+[![1and1](/media/partners/1und1.png "1and1")](https://www.1und1.de/)
 
 [1&1](http://www.1and1.info/) supports us by providing several servers in their Karlsruhe high-performance datacenter.
 
@@ -23,7 +23,7 @@ For more information on the Debian Partners Program, visit [Partners Program]({{
 
 ---
 
-[![ampere](/media/thumbnails/ampere.png "ampere")](https://amperecomputing.com/)
+[![ampere](/media/partners/ampere.png "ampere")](https://amperecomputing.com/)
 
 [Ampere®](https://amperecomputing.com/) provides hardware for arm64/armhf/armel build daemons and other Debian services (current Ampere hardware donations are listed in the [Debian machines](https://db.debian.org/machines.cgi) page).
 
@@ -33,7 +33,7 @@ Ampere is designing the future of hyperscale cloud and edge computing with the w
 
 <p class="partnerlogo">
 <a href="https://www.bytemark.co.uk/">
-<img src="/media/thumbnails/bytemark_logo.svg" alt="bytemark" title="bytemark"/></a></p>
+<img src="/media/partners/bytemark_logo.svg" alt="bytemark" title="bytemark"/></a></p>
 
 [Bytemark](https://www.bytemark.co.uk/r/deb-partners) support us by providing hosting services and sponsorship for the Debian Conference.
 
@@ -41,7 +41,7 @@ They are a leading Internet Service Provider (ISP) in the United Kingdom and pro
 
 ---
 
-[![conova](/media/thumbnails/conova.png "conova")](https://www.conova.com/)
+[![conova](/media/partners/conova.png "conova")](https://www.conova.com/)
 
 [conova communications GmbH](https://www.conova.com/) has been supporting the Debian project as a hosting partner for several years. In addition, the IT specialists also host the Debian Bug Squashing Parties in Salzburg/Austria. Debian is also used on many systems used on a daily basis at conova.
 
@@ -49,7 +49,7 @@ conova operates one of the most modern data centers in all of Europe in Salzburg
 
 ---
 
-[![credativ](/media/thumbnails/credativ.png "credativ")](https://www.credativ.de/)
+[![credativ](/media/partners/credativ.png "credativ")](https://www.credativ.de/)
 
 [credativ](https://www.credativ.com/) is an independent consulting and services company and since 1999 been offering comprehensive services and technical support for the implementation and operation of open source software in business applications. Our Open Source Support Center is always available, 365 days a year, around the clock.
 
@@ -57,7 +57,7 @@ From the very beginning credativ has actively supported the Debian project and w
 
 ---
 
-[![fastliv](/media/thumbnails/fastly.png "fastliv")](https://www.fastly.com/)
+[![fastliv](/media/partners/fastly.png "fastliv")](https://www.fastly.com/)
 
 [Fastly](https://www.fastly.com/) provides Debian with content delivery network (CDN) services and is helping us deliver packages to users through [deb.debian.org](https://deb.debian.org/) and [security.debian.org](http://security.debian.org/).
 
@@ -67,7 +67,7 @@ Fastly’s edge cloud platform provides advanced application delivery and cloud 
 
 <p class="partnerlogo">
 <a href="https://www.freexian.com/">
-<img src="/media/thumbnails/freexian.svg" alt="freexian" title="freexian"/></a></p>
+<img src="/media/partners/freexian.svg" alt="freexian" title="freexian"/></a></p>
 
 [Freexian](https://www.freexian.com/) is a services company specialized in Free Software and in particular Debian GNU/Linux. Most of Freexian's employees are well-known contributors in the free software community, a choice that is integral to Freexian's business model.
 
@@ -77,7 +77,7 @@ Freexian is a major contributor to the Debian LTS team. Freexian assist in exten
 
 <p class="partnerlogo">
 <a href="https://www.gandi.net/">
-<img src="/media/thumbnails/gandi.svg" alt="gandi" title="grandi"/></a></p>
+<img src="/media/partners/gandi.svg" alt="gandi" title="grandi"/></a></p>
 
 [Gandi](https://www.gandi.net/) is Debian's DNS registrar and provides hosting and discounts to Debian developers and maintainers, supporting Debian France since 2014 and Debian Worldwide via SPI since 2022.
 
@@ -87,7 +87,7 @@ Gandi is a French registrar which is deeply engaged in supporting Free Open Sour
 
 <p class="partnerlogo">
 <a href="https://www.google.com/">
-<img src="/media/thumbnails/google.svg" alt="google" title="google"/></a></p>
+<img src="/media/partners/google.svg" alt="google" title="google"/></a></p>
 
 [Google](https://www.google.com/) sponsors parts of Salsa's continuous integration infrastructure within Google Cloud Platform.
 
@@ -97,7 +97,7 @@ Google is one of the largest technology companies in the world, providing a wide
 
 <p class="partnerlogo">
 <a href="https://www.hetzner.com/">
-<img src="/media/thumbnails/hetzner-logo.svg" alt="google" title="google"/></a></p>
+<img src="/media/partners/hetzner-logo.svg" alt="google" title="google"/></a></p>
 
 [Hetzner](https://www.hetzner.com/) provides the Debian project with hosting services.
 
@@ -105,7 +105,7 @@ Hetzner Online is a professional web hosting provider and experienced data cente
 
 ---
 
-[![hpe](/media/thumbnails/hpe.png "hpe")](https://developer.hpe.com/)
+[![hpe](/media/partners/hpe.png "hpe")](https://developer.hpe.com/)
 
 [Hewlett Packard Enterprise (HPE)](https://developer.hpe.com/) provides hardware for port development, Debian mirrors, and other Debian services (current HPE hardware donations are listed in the [Debian machines](https://db.debian.org/machines.cgi) page).
 
@@ -113,7 +113,7 @@ HPE is one of the largest computer companies in the world, providing a wide rang
 
 ---
 
-[![leaseweb](/media/thumbnails/logo_leaseweb.png "leaseweb")](https://www.leaseweb.com/)
+[![leaseweb](/media/partners/logo_leaseweb.png "leaseweb")](https://www.leaseweb.com/)
 
 [LeaseWeb](https://www.leaseweb.com/) has been one of two partners that provide the infrastructure for the [Debian OS Snapshot Archive](https://snapshot.debian.org/) since [October 2014]({{<baseurl>}}News/2014/20141014), providing 300 Terabytes (TB) of capacity. In 2020 they renewed their support by provisioning new dedicated servers with bigger disk drives, enough to accommodate anticipated growth for years to come.
 
@@ -121,7 +121,7 @@ LeaseWeb is a global Infrastructure-as-a-Service (IaaS) provider – offering cu
 
 ---
 
-[![loongson](/media/thumbnails/loongson.png "loongson")](https://www.loongson.cn/index.html)
+[![loongson](/media/partners/loongson.png "loongson")](https://www.loongson.cn/index.html)
 
 [Loongson](http://www.loongson.cn/) and Lemote have provided several Loongson-based machines to Debian.
 
@@ -129,7 +129,7 @@ Loongson processors are a series of MIPS-compatible processors. They have been w
 
 ---
 
-[![manda](/media/thumbnails/manda_logo.png "manda")](https://www.man-da.de/)
+[![manda](/media/partners/manda_logo.png "manda")](https://www.man-da.de/)
 
 [man-da.de GmbH](http://www.man-da.de/) is the backbone provider of the Metropolitan Area Network Darmstadt. It is supporting Debian by hosting several debian.org and debian.net servers.
 
@@ -137,7 +137,7 @@ man-da.de GmbH is operating MANDA, a wide area network in the South Hessen regio
 
 ---
 
-[![osuosl](/media/thumbnails/osuosl.png "osuosl")](https://osuosl.org/)
+[![osuosl](/media/partners/osuosl.png "osuosl")](https://osuosl.org/)
 
 [The Oregon State University Open Source Lab](http://osuosl.org/) provides hosting and administration services to the Debian project.
 
@@ -145,7 +145,7 @@ The Open Source Lab is a focal point for open source development at Oregon State
 
 ---
 
-[![rcodezerodns](/media/thumbnails/rcodezerodns.png "rcodezerodns")](https://www.rcodezero.at/)
+[![rcodezerodns](/media/partners/rcodezerodns.png "rcodezerodns")](https://www.rcodezero.at/)
 
 nic.at is sponsoring the anycast service [RcodeZero DNS](https://www.rcodezero.at/) for Debian as it meets the needs to have geographically disperse locations and support DNSSEC.
 
@@ -153,7 +153,7 @@ ipcom is a subsidiary of nic.at, the Austrian domain registry. nic.at has been m
 
 ---
 
-[![ubc](/media/thumbnails/ubc.png "ubc")](https://arc.ubc.ca/)
+[![ubc](/media/partners/ubc.png "ubc")](https://arc.ubc.ca/)
 
 [The University of British Columbia (UBC)](https://arc.ubc.ca/) provides Debian with infrastructure hosting since 2005.
 
@@ -161,7 +161,7 @@ UBC Advanced Research Computing (ARC) supports the high-performance computing, d
 
 ---
 
-[![wellcome_sanger](/media/thumbnails/wellcome_sanger.png "wellcome_sanger")](https://www.sanger.ac.uk/)
+[![wellcome_sanger](/media/partners/wellcome_sanger.png "wellcome_sanger")](https://www.sanger.ac.uk/)
 
 The [Wellcome Sanger Institute](https://www.sanger.ac.uk/) provides infrastructure for the [Debian OS Snapshot Archive](https://snapshot.debian.org/) since the creation of the service in [April 2010]({{<baseurl>}}News/2010/20100412). In 2018 they renewed their support by provisioning a new frontend server and increasing the amount of snapshot storage provided.
 
