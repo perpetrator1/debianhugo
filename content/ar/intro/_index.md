@@ -1,6 +1,7 @@
 ---
 title: "مقدمة ديبيان"
 description: "مقدمة إلى ديبيان"
+layout: intro-home
 headings:
   h1: "ديبيان هو نظام تشغيل"
   h2: "ديبيان هو مجتمع"

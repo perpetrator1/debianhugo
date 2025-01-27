@@ -1,6 +1,7 @@
 ---
 title: "Introduction à Debian"
 description: "Introduction à Debian"
+layout: intro-home
 headings:
   h1: "Debian est un système d'exploitation"
   h2: "Debian est une communauté"
