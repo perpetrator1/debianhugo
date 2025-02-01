@@ -7,7 +7,7 @@
   </h2>
   <div class="m-auto flex justify-center flex-wrap max-2xl:max-w-[740px] px-8">
     {{ range first 4 (where .Site.RegularPages "Type" "news") }}
-      {{ partial "news-card-alt.html" . }}
+      {{ partial "news/news-card-alt.html" . }}
     {{ end }}
   </div>
 </section>
