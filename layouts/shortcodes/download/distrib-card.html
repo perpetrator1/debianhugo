@@ -1,0 +1,19 @@
+<a
+  href="#{{ .Get "link" }}"
+  class="deb-card"
+  style="--card-bg: {{ .Get "bg" }}"
+>
+  <div>
+    <figure><i class="{{ .Get "icon" }}"></i></figure>
+    <h3>{{ .Get "header" }}</h3>
+    <div>
+      <ul class="positives">
+        {{ $positives :=  split (.Get "positives") "|" }}
+        {{ range $positives }}
+          <li>{{ chomp . }}</li>
+        {{ end }}
+      </ul>
+    </div>
+  </div>
+  <p>{{ .Get "info" }}</p>
+</a>
