@@ -742,6 +742,130 @@
       font-size: 45px;
       font-family: "IBM Plex Sans";
     }
+    & .deb-card.recommended {
+      box-shadow:
+        0 5px 15px rgba(0, 0, 0, 7%),
+        0 4px 4px -2px rgba(0, 0, 0, 0.1) !important;
+      border: 1px solid rgba(127, 127, 127, 0.4);
+      border-bottom-width: 2px;
+      margin: 30px 30px 50px;
+    }
+    & .deb-distrib__cards {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      margin: auto;
+      width: 95%;
+      max-width: 1260px;
+      border-bottom: 1px solid rgba(127, 127, 127, 0.2);
+      padding-bottom: 30px;
+    }
+    & .deb-card {
+      display: block;
+      width: 400px;
+      margin: 20px 10px;
+      position: relative;
+      transform-origin: bottom;
+      transition-property: transform, box-shadow;
+      border: 1px solid rgba(127, 127, 127, 0.2);
+      box-shadow: none !important;
+      h3 {
+        color: #000;
+        left: calc(50% - 20px);
+        top: 1em;
+        position: absolute;
+        transform: translateY(-50%);
+        font-size: 22px;
+        margin: 1.3em 0;
+        & ~ div {
+          padding-top: 80px;
+        }
+      }
+
+      ul {
+        margin-bottom: 10px;
+        opacity: 0.6;
+        &.positives li::before {
+          content: "\e64c";
+        }
+        & li::before {
+          top: 1px;
+          background: 0 0;
+          font-weight: 700;
+          filter: none;
+          color: inherit;
+          font-family: themify;
+          position: absolute;
+          height: 8px;
+          width: 8px;
+          border-radius: 50%;
+          left: 0;
+          transform: translateY(-50%);
+        }
+        li {
+          font-size: 12px;
+          padding: 0 20px;
+          width: 220px;
+          position: relative;
+        }
+      }
+
+      &:hover > figure::after {
+        opacity: 0;
+      }
+
+      figure {
+        overflow: hidden;
+        width: 50%;
+        position: relative;
+        margin: 0;
+        border-radius: var(--border-radius) 0 0 0;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: var(--color-deb-red);
+        i::before {
+          margin: 0;
+          transition: transform 0.3s;
+          font-size: 5em;
+        }
+        &::after {
+          content: "";
+          z-index: 10;
+          width: 200%;
+          height: 100%;
+          top: -90%;
+          left: -20px;
+          opacity: 0.1;
+          transform: rotate(45deg);
+          background: linear-gradient(
+            to top,
+            rgba(255, 255, 255, 0),
+            #fff 15%,
+            rgba(255, 255, 255, 0.5)
+          );
+          transition-property: transform, top, opacity;
+          transition-duration: 0.3s;
+          position: absolute;
+        }
+      }
+      p {
+        margin: 20px;
+        font-size: 14px;
+        color: #636363;
+      }
+      & > div {
+        display: flex;
+        background-image: linear-gradient(
+          120deg,
+          var(--card-bg) -10%,
+          white 110%
+        );
+        color: #000;
+        height: 210px;
+        border-radius: var(--border-radius) var(--border-radius) 0 0;
+      }
+    }
   }
 }
 
