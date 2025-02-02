@@ -7,7 +7,7 @@ headings:
   h2: "ديبيان هو مجتمع"
 urls:
   os:
-    - url: "distrib"
+    - url: "download"
       name: "تحميل"
       description: "أين تحصل على ديبيان"
       icon: "ti-import"

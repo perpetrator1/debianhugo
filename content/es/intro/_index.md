@@ -7,7 +7,7 @@ headings:
   h2: "Debian es una Comunidad"
 urls:
   os:
-    - url: "distrib"
+    - url: "download"
       name: "Descargar"
       description: "Dónde obtener Debian"
       icon: "ti-import"

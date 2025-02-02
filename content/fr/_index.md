@@ -11,7 +11,7 @@ hero:
   desclarge: "Debian est un système d'exploitation (OS) gratuit pour votre ordinateur. Debian offre plus qu'un simple OS : il est livré avec plus de 59000 paquets, des logiciels précompilés regroupés dans un format pratique pour une installation facile sur votre machine."
   action1:
     name: "Télécharger"
-    url: "distrib"
+    url: "download"
     icon: "ti-import"
   action2:
     name: "Introduction"

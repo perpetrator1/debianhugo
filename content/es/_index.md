@@ -11,7 +11,7 @@ hero:
   desclarge: "Debian es un sistema operativo (SO) libre para tu computadora. Debian proporciona más que un SO puro: viene con más de 59000 paquetes, software precompilado empaquetado en un formato agradable para una fácil instalación en tu máquina."
   action1:
     name: "Descargar"
-    url: "distrib"
+    url: "download"
     icon: "ti-import"
   action2:
     name: "Introducción"

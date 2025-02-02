@@ -9,7 +9,7 @@ hero:
   desclarge: "Debian is a free operating system (OS) for your computer. Debian provides more than a pure OS: it comes with over 59000 packages, precompiled software bundled up in a nice format for easy installation on your machine."
   action1:
     name: "Download"
-    url: "distrib"
+    url: "download"
     icon: "ti-import"
   action2:
     name: "Intro"
