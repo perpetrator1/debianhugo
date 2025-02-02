@@ -8,12 +8,12 @@ var typewriter = new Typewriter(header, {
 });
 
 typewriter
-  .typeString('Download <span style="color: #d31156;">Debian</span>')
+  .typeString('<span style="color: #d31156;">Debian</span>')
   .pauseFor(1000)
-  .deleteChars(15)
-  .typeString("Choose <strong>your</strong> platform")
-  .pauseFor(1000)
-  .deleteChars(8)
+  .deleteChars(6)
   .typeString("mirror")
+  .pauseFor(1000)
+  .deleteChars(6)
+  .typeString("platform")
   .pauseFor(1000)
   .start();
