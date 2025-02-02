@@ -4,6 +4,11 @@
   dir="{{ or site.Language.LanguageDirection `ltr` }}"
 >
   <head>
+    {{ if eq .Section "download" }}
+      <meta name="viewport" content="width=1001" />
+    {{ else }}
+      <meta name="viewport" content="width=device-width" />
+    {{ end }}
     {{ partial "head.html" . }}
   </head>
   <body
