@@ -756,6 +756,28 @@ print "</ul>\n";
 EOM
 }
 
+sub cdimage_mirrors_dropdown($) {
+    my $which = shift;
+    die unless $which;
+
+    print "<select name='cdmirrors'>\n";
+
+    foreach my $country (sort keys %countries) {
+        foreach my $id (@{ $countries{$country} }) {
+            my $countrycode = $code_of_country{$country};
+            if ($which eq "httpftp") {
+                if (defined $mirror[$id]{method}{'cdimage-http'}) {
+                    my $mirror_site = $mirror[$id]{site};
+                    my $mirror_link = "http://$mirror_site$mirror[$id]{method}{'cdimage-http'}";
+                    print qq(  <option value="$mirror_link">$country</option>\n);
+                }
+            }
+        }
+    }
+
+    print "</select>\n";
+}
+
 sub header {
   print <<END;
 <html>
@@ -1128,6 +1150,8 @@ if ($output_type eq 'html') {
   cdimage_mirrors("httpftp");
 } elsif ($output_type eq 'cdimages-rsync') {
   cdimage_mirrors("rsync");
+} elsif ($output_type eq 'cdimages-dropdown') {
+  cdimage_mirrors_dropdown("httpftp");
 } else {
   die "Error: unknown output type requested, $output_type\n";
 }
