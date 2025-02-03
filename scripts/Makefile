@@ -1,4 +1,4 @@
 SCRIPTSBASE=.
-SUBDIRS=lts security
+SUBDIRS=lts security download
 
 include $(SCRIPTSBASE)/Makefile.scripts
