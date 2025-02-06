@@ -769,7 +769,7 @@ sub cdimage_mirrors_dropdown($) {
                 if (defined $mirror[$id]{method}{'cdimage-http'}) {
                     my $mirror_site = $mirror[$id]{site};
                     my $mirror_link = "http://$mirror_site$mirror[$id]{method}{'cdimage-http'}";
-                    print qq(  <option value="$mirror_link">$country</option>\n);
+                    print qq(  <option value="$mirror_link">$country: $mirror_site$mirror[$id]{method}{'cdimage-http'}</option>\n);
                 }
             }
         }
