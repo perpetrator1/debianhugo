@@ -971,7 +971,14 @@
           }
           a,
           select {
-            @apply outline-none;
+            -webkit-appearance: none;
+            -moz-appearance: none;
+            appearance: none;
+            background-image: url("");
+            &::-ms-expand {
+              display: none;
+            }
+            @apply outline-none text-center;
             flex: 1;
             position: relative;
             z-index: 2;
