@@ -1,6 +1,6 @@
 {{ define "main" }}
   {{ partial "header.html" . }}
   {{ .Content }}
-  {{ $built := resources.Get "js/download-typewritter.js" | js.Build }}
+  {{ $built := resources.Get "js/download.js" | js.Build }}
   <script src="{{ $built.RelPermalink }}" defer></script>
 {{ end }}
