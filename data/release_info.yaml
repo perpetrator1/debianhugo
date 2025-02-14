@@ -1,0 +1,12 @@
+current_release_name: "bookworm"
+current_testing_name: "trixie"
+current_oldstable_name: "bullseye"
+
+current_initial_release: "12.0"
+
+current_cd_release: "12.9.0"
+current_cd_release_dirname: "current"
+current_tiny_cd_release_dirname: "current"
+current_live_cd_release_dirname: "current-live"
+
+standard_image_url: "https://cdimage.debian.org/debian-cd/"

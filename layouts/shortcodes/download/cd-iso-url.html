@@ -1,0 +1,6 @@
+{{ $arch := .Get "arch" }}
+{{ $release := .Site.Data.release_info.current_cd_release }}
+{{ $baseURL := .Site.Data.release_info.standard_image_url }}
+{{ $netinstISO := printf "%s/current/%s/iso-cd/debian-%s-%s-netinst.iso" $baseURL $arch $release $arch }}
+
+{{ $netinstISO }}

@@ -1,0 +1,6 @@
+{{ $arch := .Get "arch" }}
+{{ $release := .Site.Data.release_info.current_cd_release }}
+{{ $baseURL := .Site.Data.release_info.standard_image_url }}
+{{ $dvdISO := printf "%s/current/%s/iso-dvd/debian-%s-%s-DVD-1.iso" $baseURL $arch $release $arch }}
+
+{{ $dvdISO }}
