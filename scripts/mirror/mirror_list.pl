@@ -760,7 +760,7 @@ sub cdimage_mirrors_dropdown($) {
     my $which = shift;
     die unless $which;
 
-    print "<select name='cdmirrors' class='cdmirrors' title='Choose Mirror Installation'>\n<option value="" disabled selected>mirror</option>\n";
+    print "<select name='cdmirrors' class='cdmirrors' title='Choose Mirror Installation'>\n<option value='' disabled selected>mirror</option>\n";
 
     foreach my $country (sort keys %countries) {
         foreach my $id (@{ $countries{$country} }) {
