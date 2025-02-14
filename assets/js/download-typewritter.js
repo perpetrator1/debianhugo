@@ -100,6 +100,8 @@ document.querySelectorAll(".cdmirrors").forEach((select) => {
 
       // Optionally, trigger the download
       window.location.href = newUrl; // This will start the download
+
+      this.selectedIndex = 0;
     }
   });
 });
