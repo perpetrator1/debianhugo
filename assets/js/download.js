@@ -18,9 +18,9 @@ typewriter
   .pauseFor(1000)
   .start();
 
+const validHashes = ["#amd64", "#arm64"];
+
 function showTab(tabId) {
-  // Remove active class from all tabs and hide all content
-  console.log(document.querySelectorAll(".download-tab"));
   document
     .querySelectorAll(".download-tab")
     .forEach((li) => li.classList.remove("active"));
@@ -28,10 +28,9 @@ function showTab(tabId) {
     .querySelectorAll(".tab-pane")
     .forEach((content) => content.classList.remove("active"));
 
-  // Add active class to the clicked tab's parent <li> and show the corresponding content
   const activeLink = document.querySelector(`a[href="${tabId}"]`);
   if (activeLink) {
-    activeLink.parentElement.classList.add("active"); // Add active class to <li>
+    activeLink.parentElement.classList.add("active");
   }
 
   const activeTab = document.querySelector(tabId);
@@ -41,26 +40,29 @@ function showTab(tabId) {
 }
 
 // Event listener for anchor link clicks
-document.querySelectorAll(".tabs a").forEach((tab) => {
+document.querySelectorAll(".downloads-tabs a").forEach((tab) => {
   tab.addEventListener("click", function (e) {
-    e.preventDefault(); // Prevent default anchor click behavior
+    e.preventDefault();
     const tabId = this.getAttribute("href");
     showTab(tabId);
-    window.location.hash = tabId; // Update the URL hash
+    window.location.hash = tabId;
   });
 });
 
 // Event listener for hash changes
 window.addEventListener("hashchange", function () {
-  const tabId = window.location.hash || "#amd64"; // Default to AMD64 if no hash
-  showTab(tabId);
+  const tabId = window.location.hash || "#amd64";
+  if (validHashes.includes(tabId)) {
+    showTab(tabId);
+  }
 });
 
 // Show the tab based on the current hash on page load
 window.addEventListener("load", function () {
-  // Set the first tab to active if no hash is present
-  const tabId = window.location.hash || "#amd64"; // Default to AMD64
-  showTab(tabId);
+  const tabId = window.location.hash || "#amd64";
+  if (validHashes.includes(tabId)) {
+    showTab(tabId);
+  }
 });
 
 // Initial setup to ensure only the first tab pane is active on load
@@ -68,15 +70,13 @@ window.addEventListener("DOMContentLoaded", function () {
   const firstTabPane = document.querySelector(".tab-pane");
   const allTabPanes = document.querySelectorAll(".tab-pane");
 
-  // Hide all tab panes except the first one
   allTabPanes.forEach((pane, index) => {
     if (index !== 0) {
       pane.classList.remove("active");
     }
   });
 
-  // Set the first <li> to active
-  const firstTabLi = document.querySelector(".tabs li");
+  const firstTabLi = document.querySelector(".downloads-tabs li");
   if (firstTabLi) {
     firstTabLi.classList.add("active");
   }
@@ -85,20 +85,20 @@ window.addEventListener("DOMContentLoaded", function () {
 // Function to handle the change event for select dropdowns
 document.querySelectorAll(".cdmirrors").forEach((select) => {
   select.addEventListener("change", function () {
-    const selectedMirror = this.value; // Get the selected mirror URL
+    const selectedMirror = this.value;
     console.log(selectedMirror);
-    const isoLink = this.parentElement.previousElementSibling; // Get the sibling <a> element with the class iso-url
+    const isoLink = this.parentElement.previousElementSibling;
     console.log(isoLink);
 
     if (isoLink) {
-      const originalUrl = isoLink.href; // Get the original ISO URL
+      const originalUrl = isoLink.href;
       const newUrl = originalUrl.replace(
         /https:\/\/cdimage\.debian\.org\/debian-cd\//,
         selectedMirror,
       ); // Replace the base URL with the selected mirror
-      isoLink.href = newUrl; // Update the href of the <a> element
 
-      // Optionally, trigger the download
+      //   isoLink.href = newUrl; // Update the href of the <a> element
+
       window.location.href = newUrl; // This will start the download
 
       this.selectedIndex = 0;
