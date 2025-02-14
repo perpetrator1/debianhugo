@@ -85,18 +85,18 @@ layout: download-home
 				<div class="m-auto flex flex-row max-w-[400px] h-[40px] text-[14px]"><a style="color: #4291bd" class="border-r border-gray-200 h-[100%] w-[50%] flex items-center justify-start"><strong>📖 Installation Manual</strong></a><a style="color: #4291bd" class="pl-6 justify-start border-l border-gray-200 h-[100%] w-[50%] flex items-center"><strong>📄 Release Notes</strong></a></div>
 				<div class="download-cards my-[60px]">
 					<div class="download-card">
-						<a><h4>Network Installer (Packages are downloaded during installation)</h4></a>
+						<a href="https://cdimage.debian.org/debian-cd/current/arm64/iso-cd/debian-12.9.0-arm64-netinst.iso" ><h4>Network Installer (Packages are downloaded during installation)</h4></a>
 						<div class="download-card__downloads">
 							<a class="download-card__download-btn" data-size="632M"><i class="ti-download"></i></a>
-							<a>torrent</a>
+							<a href="https://cdimage.debian.org/debian-cd/current/arm64/bt-cd/debian-12.9.0-arm64-DVD-1.iso.torrent">torrent</a>
 							{{< download/cdimage_mirrors_dropdown >}}
 						</div>
 					</div>
 					<div class="download-card">
-						<a><h4>Complete Offline Installation</h4></a>
+						<a href="https://cdimage.debian.org/debian-cd/current/arm64/iso-dvd/debian-12.9.0-arm64-DVD-1.iso"><h4>Complete Offline Installation</h4></a>
 						<div class="download-card__downloads">
 							<a class="download-card__download-btn" data-size="3.7G"><i class="ti-download"></i></a>
-							<a>torrent</a>
+							<a href="https://cdimage.debian.org/debian-cd/current/armd64/bt-dvd/debian-12.9.0-arm64-DVD-1.iso.torrent">torrent</a>
 							{{< download/cdimage_mirrors_dropdown >}}
 						</div>
 					</div>
