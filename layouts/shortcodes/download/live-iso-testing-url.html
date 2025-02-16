@@ -1,0 +1,7 @@
+{{ $flavor := .Get "flavor" }}
+{{ $release := .Site.Data.release_info.current_cd_release }}
+{{ $baseURL := .Site.Data.release_info.standard_image_url }}
+{{ $liveDirname := .Site.Data.testing_live_cd_release_dirname }}
+{{ $liveISO := printf "%s/%s/amd64/iso-hybrid/debian-live-%s-amd64-%s.iso" $baseURL $liveDirname $release $flavor }}
+
+{{ $liveISO }}

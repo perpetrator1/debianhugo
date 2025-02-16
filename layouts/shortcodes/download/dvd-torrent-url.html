@@ -1,6 +1,7 @@
 {{ $arch := .Get "arch" }}
 {{ $release := .Site.Data.release_info.current_cd_release }}
 {{ $baseURL := .Site.Data.release_info.standard_image_url }}
-{{ $dvdTorrent := printf "%s/current/%s/bt-dvd/debian-%s-%s-DVD-1.iso.torrent" $baseURL $arch $release $arch }}
+{{ $dvdDirname := .Site.Data.current_cd_release_dirname }}
+{{ $dvdTorrent := printf "%s/%s/%s/bt-dvd/debian-%s-%s-DVD-1.iso.torrent" $baseURL $dvdDirname $arch $release $arch }}
 
 {{ $dvdTorrent }}
