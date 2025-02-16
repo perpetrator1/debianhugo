@@ -9,4 +9,6 @@ current_cd_release_dirname: "current"
 current_tiny_cd_release_dirname: "current"
 current_live_cd_release_dirname: "current-live"
 
-standard_image_url: "https://cdimage.debian.org/debian-cd/"
+testing_live_cd_release_dirname: "weekly-live-builds"
+
+standard_image_url: "https://cdimage.debian.org/debian-cd"
