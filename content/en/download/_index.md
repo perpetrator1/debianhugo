@@ -191,6 +191,167 @@ layout: download-home
 					<a class="" href="#cloud-powerpc"><strong>PowerPc</strong></a>
 				</li>
 			</ul>
+			<div class="tab-content">
+				<div class="cloud-pane tab-pane active" id="cloud-amd64">
+					<h3 class="mt-[40px] mb-[10px] text-[21px] text-[#36b] deb-font-normal">amd64 - x86_64</h3>
+					<div class="download-cards my-[60px]">
+						<div class="download-card !mb-0 !rounded-b-none">
+							<a class="iso-url" href="{{< download/cloud-openstack-url arch="amd64" format="qcow2" >}}">
+								<p class="flex flex-wrap gap-x-5 text-[18px] text-[#040404] leading-[50px]">
+									<span class="font-semibold">Debian Bookworm</span>
+									<span>OpenStack</span>
+									<span class="dl-format text-gray-500">qcow2</span>
+								</p>
+							</a>
+							<div class="download-card__downloads">
+								<a class="download-card__download-btn" data-size="425M"><i class="ti-download"></i></a>
+							</div>
+						</div>
+						<div class="download-card">
+							<a class="iso-url" href="{{< download/cloud-openstack-url arch="amd64" format="raw" >}}">
+								<p class="flex flex-wrap gap-x-5 text-[18px] text-[#040404] leading-[50px]">
+									<span class="font-semibold">Debian Bookworm</span>
+									<span>OpenStack</span>
+									<span class="dl-format text-gray-500">raw</span>
+								</p>
+							</a>
+							<div class="download-card__downloads">
+								<a class="download-card__download-btn" data-size="3.0G"><i class="ti-download"></i></a>
+							</div>
+						</div>
+						<div class="download-card !mb-0 !rounded-b-none">
+							<a class="iso-url" href="{{< download/cloud-qemu-url arch="amd64" format="qcow2" >}}">
+								<p class="flex flex-wrap gap-x-5 text-[18px] text-[#040404] leading-[50px]">
+									<span class="font-semibold">Debian Bookworm</span>
+									<span>QEMU Virtual Machine</span>
+									<span class="dl-format text-gray-500">qcow2</span>
+								</p>
+							</a>
+							<div class="download-card__downloads">
+								<a class="download-card__download-btn" data-size="397M"><i class="ti-download"></i></a>
+							</div>
+						</div>
+						<div class="download-card">
+							<a class="iso-url" href="{{< download/cloud-qemu-url arch="amd64" format="raw" >}}">
+								<p class="flex flex-wrap gap-x-5 text-[18px] text-[#040404] leading-[50px]">
+									<span class="font-semibold">Debian Bookworm</span>
+									<span>QEMU VIrtual Machine</span>
+									<span class="dl-format text-gray-500">raw</span>
+								</p>
+							</a>
+							<div class="download-card__downloads">
+								<a class="download-card__download-btn" data-size="3.0G"><i class="ti-download"></i></a>
+							</div>
+						</div>
+					</div>
+				</div>
+				<div class="cloud-pane tab-pane active" id="cloud-arm64">
+					<h3 class="mt-[40px] mb-[10px] text-[21px] text-[#36b] deb-font-normal">arm64 - Apple Silicon</h3>
+					<div class="download-cards my-[60px]">
+						<div class="download-card !mb-0 !rounded-b-none">
+							<a class="iso-url" href="{{< download/cloud-openstack-url arch="arm64" format="qcow2" >}}">
+								<p class="flex flex-wrap gap-x-5 text-[18px] text-[#040404] leading-[50px]">
+									<span class="font-semibold">Debian Bookworm</span>
+									<span>OpenStack</span>
+									<span class="dl-format text-gray-500">qcow2</span>
+								</p>
+							</a>
+							<div class="download-card__downloads">
+								<a class="download-card__download-btn" data-size="410M"><i class="ti-download"></i></a>
+							</div>
+						</div>
+						<div class="download-card">
+							<a class="iso-url" href="{{< download/cloud-openstack-url arch="arm64" format="raw" >}}">
+								<p class="flex flex-wrap gap-x-5 text-[18px] text-[#040404] leading-[50px]">
+									<span class="font-semibold">Debian Bookworm</span>
+									<span>OpenStack</span>
+									<span class="dl-format text-gray-500">raw</span>
+								</p>
+							</a>
+							<div class="download-card__downloads">
+								<a class="download-card__download-btn" data-size="3.0G"><i class="ti-download"></i></a>
+							</div>
+						</div>
+						<div class="download-card !mb-0 !rounded-b-none">
+							<a class="iso-url" href="{{< download/cloud-qemu-url arch="arm64" format="qcow2" >}}">
+								<p class="flex flex-wrap gap-x-5 text-[18px] text-[#040404] leading-[50px]">
+									<span class="font-semibold">Debian Bookworm</span>
+									<span>QEMU Virtual Machine</span>
+									<span class="dl-format text-gray-500">qcow2</span>
+								</p>
+							</a>
+							<div class="download-card__downloads">
+								<a class="download-card__download-btn" data-size="386M"><i class="ti-download"></i></a>
+							</div>
+						</div>
+						<div class="download-card">
+							<a class="iso-url" href="{{< download/cloud-qemu-url arch="arm64" format="raw" >}}">
+								<p class="flex flex-wrap gap-x-5 text-[18px] text-[#040404] leading-[50px]">
+									<span class="font-semibold">Debian Bookworm</span>
+									<span>QEMU VIrtual Machine</span>
+									<span class="dl-format text-gray-500">raw</span>
+								</p>
+							</a>
+							<div class="download-card__downloads">
+								<a class="download-card__download-btn" data-size="3.0G"><i class="ti-download"></i></a>
+							</div>
+						</div>
+					</div>
+				</div>
+				<div class="cloud-pane tab-pane active" id="cloud-powerpc">
+					<h3 class="mt-[40px] mb-[10px] text-[21px] text-[#36b] deb-font-normal">64-bit Little Endian PowerPC </h3>
+					<div class="download-cards my-[60px]">
+						<div class="download-card !mb-0 !rounded-b-none">
+							<a class="iso-url" href="{{< download/cloud-openstack-url arch="ppc64el" format="qcow2" >}}">
+								<p class="flex flex-wrap gap-x-5 text-[18px] text-[#040404] leading-[50px]">
+									<span class="font-semibold">Debian Bookworm</span>
+									<span>OpenStack</span>
+									<span class="dl-format text-gray-500">qcow2</span>
+								</p>
+							</a>
+							<div class="download-card__downloads">
+								<a class="download-card__download-btn" data-size="386M"><i class="ti-download"></i></a>
+							</div>
+						</div>
+						<div class="download-card">
+							<a class="iso-url" href="{{< download/cloud-openstack-url arch="ppc64el" format="raw" >}}">
+								<p class="flex flex-wrap gap-x-5 text-[18px] text-[#040404] leading-[50px]">
+									<span class="font-semibold">Debian Bookworm</span>
+									<span>OpenStack</span>
+									<span class="dl-format text-gray-500">raw</span>
+								</p>
+							</a>
+							<div class="download-card__downloads">
+								<a class="download-card__download-btn" data-size="3.0G"><i class="ti-download"></i></a>
+							</div>
+						</div>
+						<div class="download-card !mb-0 !rounded-b-none">
+							<a class="iso-url" href="{{< download/cloud-qemu-url arch="ppc64el" format="qcow2" >}}">
+								<p class="flex flex-wrap gap-x-5 text-[18px] text-[#040404] leading-[50px]">
+									<span class="font-semibold">Debian Bookworm</span>
+									<span>QEMU Virtual Machine</span>
+									<span class="dl-format text-gray-500">qcow2</span>
+								</p>
+							</a>
+							<div class="download-card__downloads">
+								<a class="download-card__download-btn" data-size="347M"><i class="ti-download"></i></a>
+							</div>
+						</div>
+						<div class="download-card">
+							<a class="iso-url" href="{{< download/cloud-qemu-url arch="ppc64el" format="raw" >}}">
+								<p class="flex flex-wrap gap-x-5 text-[18px] text-[#040404] leading-[50px]">
+									<span class="font-semibold">Debian Bookworm</span>
+									<span>QEMU VIrtual Machine</span>
+									<span class="dl-format text-gray-500">raw</span>
+								</p>
+							</a>
+							<div class="download-card__downloads">
+								<a class="download-card__download-btn" data-size="3.0G"><i class="ti-download"></i></a>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
 		</div>
 	</section>
 </div>

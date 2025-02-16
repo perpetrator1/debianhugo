@@ -1,0 +1,6 @@
+{{ $arch := .Get "arch" }}
+{{ $format := .Get "format" }}
+{{ $baseURL := .Site.Data.release_info.standard_cloud_image_url }}
+{{ $cloudUrl := printf "%s/debian-12-generic-%s.%s" $baseURL $arch $format }}
+
+{{ $cloudUrl }}
