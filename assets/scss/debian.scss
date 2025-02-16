@@ -790,6 +790,9 @@
         &.positives li::before {
           content: "\e64c";
         }
+        &.negatives li::before {
+          content: "\e646";
+        }
         & li::before {
           top: 1px;
           background: 0 0;
@@ -1066,6 +1069,51 @@
     &:hover {
       background: none;
       color: #ff6600;
+    }
+  }
+
+  .overlay-url {
+    flex: 1;
+    &::after {
+      display: block;
+      content: "";
+      position: absolute;
+      top: 0;
+      right: 0;
+      bottom: 0;
+      left: 0;
+      z-index: 1;
+    }
+  }
+
+  .live-size {
+    @apply relative w-[80px] block text-center;
+    &::after {
+      display: block;
+      position: absolute;
+      content: attr(data-size);
+      writing-mode: vertical-lr;
+      top: 0;
+      bottom: 0;
+      right: 0;
+      text-align: center;
+      color: var(--text-color-dark);
+      font-size: 12px;
+      opacity: 0.4;
+      line-height: 30px;
+    }
+  }
+
+  .list-group {
+    .list-group-item {
+      @apply bg-white py-[10px] px-[15px] flex flex-row relative;
+      border: 1px solid #ddd;
+      &:first-child {
+        @apply rounded-tl rounded-tr;
+      }
+      &:last-child {
+        @apply rounded-bl rounded-br;
+      }
     }
   }
 }
