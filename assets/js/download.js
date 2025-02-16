@@ -20,12 +20,14 @@ typewriter
 
 const validHashes = ["#amd64", "#arm64"];
 
+const cloudHashes = ["#cloud-amd64", "#cloud-arm64", "#cloud-powerpc"];
+
 function showTab(tabId) {
   document
-    .querySelectorAll(".download-tab")
+    .querySelectorAll(".install-tab")
     .forEach((li) => li.classList.remove("active"));
   document
-    .querySelectorAll(".tab-pane")
+    .querySelectorAll(".install-pane")
     .forEach((content) => content.classList.remove("active"));
 
   const activeLink = document.querySelector(`a[href="${tabId}"]`);
@@ -39,46 +41,87 @@ function showTab(tabId) {
   }
 }
 
-// Event listener for anchor link clicks
-document.querySelectorAll(".downloads-tabs a").forEach((tab) => {
-  tab.addEventListener("click", function (e) {
-    e.preventDefault();
-    const tabId = this.getAttribute("href");
-    showTab(tabId);
-    window.location.hash = tabId;
-  });
-});
+function showCloudTab(tabId) {
+  document
+    .querySelectorAll(".cloud-tab")
+    .forEach((li) => li.classList.remove("active"));
+  document
+    .querySelectorAll(".cloud-pane")
+    .forEach((content) => content.classList.remove("active"));
+
+  const activeLink = document.querySelector(`a[href="${tabId}"]`);
+  if (activeLink) {
+    activeLink.parentElement.classList.add("active");
+  }
+
+  const activeTab = document.querySelector(tabId);
+  if (activeTab) {
+    activeTab.classList.add("active");
+  }
+}
+
+// // Event listener for anchor link clicks
+// document.querySelectorAll(".install-tabs a").forEach((tab) => {
+//   tab.addEventListener("click", function (e) {
+//     e.preventDefault();
+//     const tabId = this.getAttribute("href");
+//     showTab(tabId);
+//     window.location.hash = tabId;
+//   });
+// });
 
 // Event listener for hash changes
 window.addEventListener("hashchange", function () {
-  const tabId = window.location.hash || "#amd64";
+  const tabId = window.location.hash;
   if (validHashes.includes(tabId)) {
     showTab(tabId);
+  }
+
+  if (cloudHashes.includes(tabId)) {
+    showCloudTab(tabId);
   }
 });
 
 // Show the tab based on the current hash on page load
 window.addEventListener("load", function () {
-  const tabId = window.location.hash || "#amd64";
+  const tabId = window.location.hash;
   if (validHashes.includes(tabId)) {
     showTab(tabId);
+  }
+
+  if (cloudHashes.includes(tabId)) {
+    showCloudTab(tabId);
   }
 });
 
 // Initial setup to ensure only the first tab pane is active on load
 window.addEventListener("DOMContentLoaded", function () {
-  const firstTabPane = document.querySelector(".tab-pane");
-  const allTabPanes = document.querySelectorAll(".tab-pane");
+  const firstInstallTabPane = document.querySelector(".install-pane");
+  const allInstallTabPanes = document.querySelectorAll(".install-pane");
 
-  allTabPanes.forEach((pane, index) => {
+  const firstCloudTabPane = document.querySelector(".cloud-pane");
+  const allCloudTabPanes = document.querySelectorAll(".cloud-pane");
+
+  allInstallTabPanes.forEach((pane, index) => {
     if (index !== 0) {
       pane.classList.remove("active");
     }
   });
 
-  const firstTabLi = document.querySelector(".downloads-tabs li");
+  const firstTabLi = document.querySelector(".install-tabs li");
   if (firstTabLi) {
     firstTabLi.classList.add("active");
+  }
+
+  allCloudTabPanes.forEach((pane, index) => {
+    if (index !== 0) {
+      pane.classList.remove("active");
+    }
+  });
+
+  const firstCloudTabLi = document.querySelector(".cloud-tabs li");
+  if (firstCloudTabLi) {
+    firstCloudTabLi.classList.add("active");
   }
 });
 

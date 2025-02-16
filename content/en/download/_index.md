@@ -48,19 +48,19 @@ layout: download-home
 	<section id="debian-installation-images" class="pt-[40px] box-content">
 		<div class="w-[90%] max-w-[800px] m-auto">
 			<h1 class="[text-shadow:_0_-1px_-1px_rgb(127_127_127_/_40%)]"><i style="color: #d9534f" class="ti-harddrive mr-4"></i> Installation Images</h1>
-			<p class="my-[1.3em]">Bootable images providing a user-friendly installation experience that accommodates a wide range of hardware configurations. They support various hardware architectures, including x86 and ARM.</p>
+			<p class="my-[1.3em] text-[18px]">Bootable images providing a user-friendly installation experience that accommodates a wide range of hardware configurations. They support various hardware architectures, including x86 and ARM.</p>
 			<hr></hr>
 			<a class=""><h2 class="header-link mt-[70px]">Debian Stable Release<i class="ti-link"></i></h2></a>
-			<ul class="!mt-[80px] downloads-tabs">
-				<li class="download-tab">
+			<ul class="!mt-[80px] downloads-tabs install-tabs">
+				<li class="download-tab install-tab">
 					<a class="" href="#amd64"><strong>AMD64</strong></a>
 				</li>
-				<li class="download-tab">
+				<li class="download-tab install-tab">
 					<a class="" href="#arm64"><strong>ARM64</strong></a>
 				</li>
 			</ul>
 			<div class="tab-content other-arches">
-				<div class="tab-pane active" id="amd64">
+				<div class="tab-pane install-pane active" id="amd64">
 					<h3 class="mt-[40px] mb-[10px] text-[21px] text-[#36b] deb-font-normal">amd64 - x86_64</h3>
 					<div class="m-auto flex flex-row max-w-[400px] h-[40px] text-[14px]"><a style="color: #4291bd" class="border-r border-gray-200 h-[100%] w-[50%] flex items-center justify-start"><strong>📖 Installation Manual</strong></a><a style="color: #4291bd" class="pl-6 justify-start border-l border-gray-200 h-[100%] w-[50%] flex items-center"><strong>📄 Release Notes</strong></a></div>
 					<div class="download-cards my-[60px]">
@@ -73,16 +73,16 @@ layout: download-home
 							</div>
 						</div>
 						<div class="download-card">
-							<a href="{{< download/cd-iso-url arch="amd64" >}}"><h4>Complete Offline Installation</h4></a>
+							<a href="{{< download/dvd-iso-url arch="amd64" >}}"><h4>Complete Offline Installation</h4></a>
 							<div class="download-card__downloads">
 								<a class="download-card__download-btn" data-size="3.7G"><i class="ti-download"></i></a>
-								<a href="{{< download/cd-torrent-url arch="amd64" >}}">torrent</a>
+								<a href="{{< download/dvd-torrent-url arch="amd64" >}}">torrent</a>
 								{{< download/cdimage_mirrors_dropdown >}}
 							</div>
 						</div>
 					</div>
 				</div>
-				<div class="tab-pane active" id="arm64">
+				<div class="tab-pane install-pane active" id="arm64">
 					<h3 class="mt-[40px] mb-[10px] text-[21px] text-[#36b] deb-font-normal">arm64 - Apple Silicon</h3>
 					<div class="m-auto flex flex-row max-w-[400px] h-[40px] text-[14px]"><a style="color: #4291bd" class="border-r border-gray-200 h-[100%] w-[50%] flex items-center justify-start"><strong>📖 Installation Manual</strong></a><a style="color: #4291bd" class="pl-6 justify-start border-l border-gray-200 h-[100%] w-[50%] flex items-center"><strong>📄 Release Notes</strong></a></div>
 					<div class="download-cards my-[60px]">
@@ -111,7 +111,7 @@ layout: download-home
 	<section id="debian-live" class="pt-[40px] box-content">
 		<div class="w-[90%] max-w-[800px] m-auto">
 			<h1 class="[text-shadow:_0_-1px_-1px_rgb(127_127_127_/_40%)]"><i style="color: #d9a89a" class="ti-desktop mr-4"></i> Debian Live</h1>
-			<p class="my-[1.3em]">A live install image contains a Debian system that can boot without modifying any files on the hard drive and also allows installation of Debian from the contents of the image. The live images contain the end-user-friendly Calamares Installer, a distribution-independent installer framework. This installation is currently only available for 64bit PC (amd64)</p>
+			<p class="my-[1.3em] text-[18px]">A live install image contains a Debian system that can boot without modifying any files on the hard drive and also allows installation of Debian from the contents of the image. The live images contain the end-user-friendly Calamares Installer, a distribution-independent installer framework. This installation is currently only available for 64bit PC (amd64)</p>
 			<hr></hr>
 			<div class="flex flex-wrap release-tabs gap-3 w-[100%] py-[2em]">
 				<div class="release-tab flex-1 bg-[#eaeaea] p-[15px]">
@@ -173,6 +173,24 @@ layout: download-home
 					</div>
 				</div>
 			</div>
+		</div>
+	</section>
+	<hr></hr>
+	<section id="debian-cloud-images" class="pt-[40px] box-content">
+		<div class="w-[90%] max-w-[800px] m-auto">
+			<h1 class="[text-shadow:_0_-1px_-1px_rgb(127_127_127_/_40%)]"><i style="color: #5a6b82" class="ti-cloud mr-4"></i>Cloud Images</h1>
+			<p class="my-[1.3em] text-[18px]">Download Debian <strong>stable</strong> images for <strong>amd64</strong>, <strong>arm64</strong> and <strong>powerPc</strong> cloud operators</p>
+			<ul class="!mt-[80px] downloads-tabs cloud-tabs">
+				<li class="download-tab cloud-tab">
+					<a class="" href="#cloud-amd64"><strong>AMD64</strong></a>
+				</li>
+				<li class="download-tab cloud-tab">
+					<a class="" href="#cloud-arm64"><strong>ARM64</strong></a>
+				</li>
+				<li class="download-tab cloud-tab">
+					<a class="" href="#cloud-powerpc"><strong>PowerPc</strong></a>
+				</li>
+			</ul>
 		</div>
 	</section>
 </div>
