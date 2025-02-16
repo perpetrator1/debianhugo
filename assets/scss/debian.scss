@@ -780,7 +780,7 @@
         font-size: 22px;
         margin: 1.3em 0;
         & ~ div {
-          padding-top: 80px;
+          @apply pt-[80px] pb-[20px];
         }
       }
 
@@ -867,7 +867,6 @@
           white 110%
         );
         color: #000;
-        height: 210px;
         border-radius: var(--border-radius) var(--border-radius) 0 0;
       }
     }
