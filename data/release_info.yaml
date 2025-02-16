@@ -12,3 +12,4 @@ current_live_cd_release_dirname: "current-live"
 testing_live_cd_release_dirname: "weekly-live-builds"
 
 standard_image_url: "https://cdimage.debian.org/debian-cd"
+standard_cloud_image_url: "https://cloud.debian.org/images/cloud/bookworm/latest"
