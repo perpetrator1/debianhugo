@@ -15,6 +15,17 @@
           <li>{{ chomp . }}</li>
         {{ end }}
       </ul>
+      <ul class="negatives">
+        {{ $negativesStr := .Get "negatives" }}
+        {{ if ne $negativesStr "" }}
+          {{ $negatives := split $negativesStr "|" }}
+          {{ range $negatives }}
+            {{ if ne (chomp .) "" }}
+              <li>{{ chomp . }}</li>
+            {{ end }}
+          {{ end }}
+        {{ end }}
+      </ul>
     </div>
   </div>
   <p>{{ .Get "info" }}</p>
