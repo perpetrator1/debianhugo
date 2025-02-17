@@ -141,6 +141,22 @@ layout: download-home
 								</a>
 							</div>
 						</div>
+						<div class="list-group-item">
+							<a class="text-[#040404] overlay-url" title="Check other live ISO flavors" href="https://cdimage.debian.org/cdimage/current-live/amd64/iso-hybrid/">Other live ISO</a>
+							<div class="ml-auto">
+								<a class="text-[#54313d] z-0 live-size !text-end">
+									<i class="ti-link"></i>
+								</a>
+							</div>
+						</div>
+						<div class="list-group-item">
+							<a class="text-[#040404] overlay-url" title="Check live torrent flavors" href="https://cdimage.debian.org/debian-cd/current-live/amd64/bt-hybrid/">Live torrents</a>
+							<div class="ml-auto">
+								<a class="text-[#54313d] z-0 live-size !text-end">
+									<i class="ti-link"></i>
+								</a>
+							</div>
+						</div>
 					</div>
 				</div>
 				<div class="release-tab flex-1 bg-[#eaeaea] p-[15px]">
@@ -167,6 +183,14 @@ layout: download-home
 							<div class="ml-auto">
 								<a class="text-[#54313d] z-0 live-size" data-size="3.9G">
 									<i class="ti-download"></i>
+								</a>
+							</div>
+						</div>
+						<div class="list-group-item">
+							<a class="text-[#040404] overlay-url" title="Check other live ISO flavors" href="https://cdimage.debian.org/cdimage/weekly-live-builds/amd64/iso-hybrid/">Other live ISO</a>
+							<div class="ml-auto">
+								<a class="text-[#54313d] z-0 live-size !text-end">
+									<i class="ti-link"></i>
 								</a>
 							</div>
 						</div>
