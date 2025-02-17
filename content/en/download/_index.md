@@ -142,7 +142,7 @@ layout: download-home
 							</div>
 						</div>
 						<div class="list-group-item">
-							<a class="text-[#040404] overlay-url" title="Check other live ISO flavors" href="https://cdimage.debian.org/cdimage/current-live/amd64/iso-hybrid/">Other live ISO</a>
+							<a class="text-[#040404] overlay-url" title="Check other live ISO flavors" href="https://cdimage.debian.org/debian-cd/current-live/amd64/iso-hybrid">Other live ISO</a>
 							<div class="ml-auto">
 								<a class="text-[#54313d] z-0 live-size !text-end">
 									<i class="ti-link"></i>
