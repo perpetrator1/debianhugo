@@ -8,8 +8,8 @@ layout: download-home
 ---
 
 <section class="deb-distrib">
-    <h1>Choose <strong>your</strong> <span id="header"></span> </h1>
-    <div class="deb-distrib__cards">
+    <h1>Download <span style="color: #d31156;">Debian Bookworm</span></h1>
+    <div class="deb-distrib__cards !gap-[60px]">
 		{{< download/distrib-card 
 			link="debian-installation-images" 
 			bg="#f2d9e3" 
@@ -45,13 +45,13 @@ layout: download-home
 
 </section>
 <div class="downloads">
-	<section id="debian-installation-images" class="pt-[40px] box-content">
-		<div class="w-[90%] max-w-[800px] m-auto">
-			<h1 class="[text-shadow:_0_-1px_-1px_rgb(127_127_127_/_40%)]"><i style="color: #d9534f" class="ti-harddrive mr-4"></i> Installation Images</h1>
-			<p class="my-[1.3em] text-[18px]">Bootable images providing a user-friendly installation experience that accommodates a wide range of hardware configurations. They support various hardware architectures, including x86 and ARM.</p>
+	<section id="debian-installation-images" class="download-section">
+		<div>
+			<h1><i style="color: #d9534f" class="ti-harddrive"></i> Installation Images</h1>
+			<p class="download-desc">Bootable images providing a user-friendly installation experience that accommodates a wide range of hardware configurations. They support various hardware architectures, including x86 and ARM.</p>
 			<hr></hr>
-			<a class=""><h2 class="header-link mt-[70px]">Debian Stable Release<i class="ti-link"></i></h2></a>
-			<ul class="!mt-[80px] downloads-tabs install-tabs">
+			<a><h2 class="header-link">Debian Stable Release<i class="ti-link"></i></h2></a>
+			<ul class="downloads-tabs install-tabs">
 				<li class="download-tab install-tab">
 					<a class="" href="#amd64"><strong>AMD64</strong></a>
 				</li>
@@ -61,9 +61,9 @@ layout: download-home
 			</ul>
 			<div class="tab-content other-arches">
 				<div class="tab-pane install-pane active" id="amd64">
-					<h3 class="mt-[40px] mb-[10px] text-[21px] text-[#36b] deb-font-normal">amd64 - x86_64</h3>
-					<div class="m-auto flex flex-row max-w-[400px] h-[40px] text-[14px]"><a style="color: #4291bd" class="border-r border-gray-200 h-[100%] w-[50%] flex items-center justify-start"><strong>📖 Installation Manual</strong></a><a style="color: #4291bd" class="pl-6 justify-start border-l border-gray-200 h-[100%] w-[50%] flex items-center"><strong>📄 Release Notes</strong></a></div>
-					<div class="download-cards my-[60px]">
+					<h3 class="deb-font-normal">amd64 - x86_64</h3>
+					<div class="doc-log"><a ><strong>📖 Installation Manual</strong></a><a><strong>📄 Release Notes</strong></a></div>
+					<div class="download-cards">
 						<div class="download-card">
 							<a class="iso-url" href="{{< download/cd-iso-url arch="amd64" >}}"><h4>Network Installer (Packages are downloaded during installation)</h4></a>
 							<div class="download-card__downloads">
@@ -83,8 +83,8 @@ layout: download-home
 					</div>
 				</div>
 				<div class="tab-pane install-pane active" id="arm64">
-					<h3 class="mt-[40px] mb-[10px] text-[21px] text-[#36b] deb-font-normal">arm64 - Apple Silicon</h3>
-					<div class="m-auto flex flex-row max-w-[400px] h-[40px] text-[14px]"><a style="color: #4291bd" class="border-r border-gray-200 h-[100%] w-[50%] flex items-center justify-start"><strong>📖 Installation Manual</strong></a><a style="color: #4291bd" class="pl-6 justify-start border-l border-gray-200 h-[100%] w-[50%] flex items-center"><strong>📄 Release Notes</strong></a></div>
+					<h3 >arm64 - Apple Silicon</h3>
+					<div ><a><strong>📖 Installation Manual</strong></a><a><strong>📄 Release Notes</strong></a></div>
 					<div class="download-cards my-[60px]">
 						<div class="download-card">
 							<a href="{{< download/cd-iso-url arch="arm64" >}}" ><h4>Network Installer (Packages are downloaded during installation)</h4></a>
@@ -108,10 +108,10 @@ layout: download-home
 		</div>
     </section>
 	<hr></hr>
-	<section id="debian-live" class="pt-[40px] box-content">
-		<div class="w-[90%] max-w-[800px] m-auto">
-			<h1 class="[text-shadow:_0_-1px_-1px_rgb(127_127_127_/_40%)]"><i style="color: #d9a89a" class="ti-desktop mr-4"></i> Debian Live</h1>
-			<p class="my-[1.3em] text-[18px]">A live install image contains a Debian system that can boot without modifying any files on the hard drive and also allows installation of Debian from the contents of the image. The live images contain the end-user-friendly Calamares Installer, a distribution-independent installer framework. This installation is currently only available for 64bit PC (amd64)</p>
+	<section id="debian-live" class="download-section">
+		<div>
+			<h1><i style="color: #d9a89a" class="ti-desktop"></i> Debian Live</h1>
+			<p class="download-desc">A live install image contains a Debian system that can boot without modifying any files on the hard drive and also allows installation of Debian from the contents of the image. The live images contain the end-user-friendly Calamares Installer, a distribution-independent installer framework. This installation is currently only available for 64bit PC (amd64)</p>
 			<hr></hr>
 			<div class="flex flex-wrap release-tabs gap-3 w-[100%] py-[2em]">
 				<div class="release-tab flex-1 bg-[#eaeaea] p-[15px]">
@@ -200,10 +200,10 @@ layout: download-home
 		</div>
 	</section>
 	<hr></hr>
-	<section id="debian-cloud-images" class="pt-[40px] box-content">
-		<div class="w-[90%] max-w-[800px] m-auto">
-			<h1 class="[text-shadow:_0_-1px_-1px_rgb(127_127_127_/_40%)]"><i style="color: #5a6b82" class="ti-cloud mr-4"></i>Cloud Images</h1>
-			<p class="my-[1.3em] text-[18px]">Download Debian <strong>stable</strong> images for <strong>amd64</strong>, <strong>arm64</strong> and <strong>powerPc</strong> cloud operators</p>
+	<section id="debian-cloud-images" class="download-section">
+		<div>
+			<h1><i style="color: #5a6b82" class="ti-cloud"></i>Cloud Images</h1>
+			<p class="download-desc">Download Debian <strong>stable</strong> images for <strong>amd64</strong>, <strong>arm64</strong> and <strong>powerPc</strong> cloud operators</p>
 			<ul class="!mt-[80px] downloads-tabs cloud-tabs">
 				<li class="download-tab cloud-tab">
 					<a class="" href="#cloud-amd64"><strong>AMD64</strong></a>
@@ -217,7 +217,7 @@ layout: download-home
 			</ul>
 			<div class="tab-content">
 				<div class="cloud-pane tab-pane active" id="cloud-amd64">
-					<h3 class="mt-[40px] mb-[10px] text-[21px] text-[#36b] deb-font-normal">amd64 - x86_64</h3>
+					<h3>amd64 - x86_64</h3>
 					<div class="download-cards my-[60px]">
 						<div class="download-card !mb-0 !rounded-b-none">
 							<a class="iso-url" href="{{< download/cloud-openstack-url arch="amd64" format="qcow2" >}}">
