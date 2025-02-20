@@ -40,9 +40,7 @@ layout: download-home
 			positives="Pre-configured for cloud platforms. | Quick deployment and scaling. | Secure and efficient."
 			negatives="" 
 		>}}
-
 </div>
-
 </section>
 <div class="downloads">
 	<section id="debian-installation-images" class="download-section">

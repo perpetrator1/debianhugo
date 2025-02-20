@@ -759,12 +759,12 @@
       justify-content: center;
       margin: auto;
       width: 95%;
-      max-width: 1000px;
+      max-width: 1200px;
       border-bottom: 1px solid rgba(127, 127, 127, 0.2);
       padding-bottom: 30px;
     }
     & .deb-card {
-      @apply w-[95%] md:w-[400px];
+      @apply w-[95%] md:w-[500px];
       display: block;
       //   width: 400px;
       //   margin: 20px 10px;
