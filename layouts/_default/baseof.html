@@ -5,15 +5,20 @@
 >
   <head>
     {{ if eq .Section "download" }}
-      <meta name="viewport" content="width=1001" />
+      {{/* <meta name="viewport" content="width=1001" /> */}}
+      <meta name="viewport" content="width=device-width" />
     {{ else }}
       <meta name="viewport" content="width=device-width" />
     {{ end }}
     {{ partial "head.html" . }}
   </head>
   <body
-    class="bg-gray-50 {{ if eq .Section "download" }}min-w-[1000px]{{ end }}"
+    class="bg-gray-50 {{ if eq .Section "download" }}min-w-[475px]{{ end }}"
   >
+    {{/* <body
+      class="bg-gray-50"
+      >
+    */}}
     {{ block "main" . }}{{ end }}
 
     {{ partial "footer.html" . }}
