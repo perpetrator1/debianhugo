@@ -63,40 +63,40 @@ layout: download-home
 					<div class="doc-log"><a ><strong>📖 Installation Manual</strong></a><a><strong>📄 Release Notes</strong></a></div>
 					<div class="download-cards">
 						<div class="download-card">
-							<a class="iso-url" href="{{< download/cd-iso-url arch="amd64" >}}"><h4>Network Installer (Packages are downloaded during installation)</h4></a>
+							<a class="iso-url" href="{{< download/iso-url/iso-cd-url arch="amd64" release="stable" >}}"><h4>Network Installer (Packages are downloaded during installation)</h4></a>
 							<div class="download-card__downloads">
 								<a class="download-card__download-btn" data-size="632M"><i class="ti-download"></i></a>
-								<a href="{{< download/cd-torrent-url arch="amd64" >}}">torrent</a>
+								<a href="{{< download/bt-url/bt-cd-url arch="amd64" release="stable" >}}">torrent</a>
 								{{< download/cdimage_mirrors_dropdown id="mirrors__amd64__netinst" >}}
 							</div>
 						</div>
 						<div class="download-card">
-							<a href="{{< download/dvd-iso-url arch="amd64" >}}"><h4>Complete Offline Installation</h4></a>
+							<a href="{{< download/iso-url/iso-dvd-url arch="amd64" release="stable" >}}"><h4>Complete Offline Installation</h4></a>
 							<div class="download-card__downloads">
 								<a class="download-card__download-btn" data-size="3.7G"><i class="ti-download"></i></a>
-								<a href="{{< download/dvd-torrent-url arch="amd64" >}}">torrent</a>
+								<a href="{{< download/bt-url/bt-dvd-url arch="amd64" release="stable" >}}">torrent</a>
 								{{< download/cdimage_mirrors_dropdown >}}
 							</div>
 						</div>
 					</div>
 				</div>
 				<div class="tab-pane install-pane active" id="arm64">
-					<h3 >arm64 - Apple Silicon</h3>
-					<div ><a><strong>📖 Installation Manual</strong></a><a><strong>📄 Release Notes</strong></a></div>
-					<div class="download-cards my-[60px]">
+					<h3 class="deb-font-normal">amd64 - x86_64</h3>
+					<div class="doc-log"><a ><strong>📖 Installation Manual</strong></a><a><strong>📄 Release Notes</strong></a></div>
+					<div class="download-cards">
 						<div class="download-card">
-							<a href="{{< download/cd-iso-url arch="arm64" >}}" ><h4>Network Installer (Packages are downloaded during installation)</h4></a>
+							<a href="{{< download/iso-url/iso-cd-url arch="arm64" release="stable" >}}" ><h4>Network Installer (Packages are downloaded during installation)</h4></a>
 							<div class="download-card__downloads">
 								<a class="download-card__download-btn" data-size="632M"><i class="ti-download"></i></a>
-								<a href="{{< download/cd-torrent-url arch="arm64" >}}">torrent</a>
+								<a href="{{< download/bt-url/bt-cd-url arch="arm64" release="stable" >}}">torrent</a>
 								{{< download/cdimage_mirrors_dropdown >}}
 							</div>
 						</div>
 						<div class="download-card">
-							<a href="{{< download/dvd-iso-url arch="arm64" >}}"><h4>Complete Offline Installation</h4></a>
+							<a href="{{< download/iso-url/iso-dvd-url arch="arm64" release="stable" >}}"><h4>Complete Offline Installation</h4></a>
 							<div class="download-card__downloads">
 								<a class="download-card__download-btn" data-size="3.7G"><i class="ti-download"></i></a>
-								<a href="{{< download/dvd-torrent-url arch="arm64" >}}">torrent</a>
+								<a href="{{< download/bt-url/bt-dvd-url arch="arm64" release="stable" >}}">torrent</a>
 								{{< download/cdimage_mirrors_dropdown >}}
 							</div>
 						</div>
@@ -215,8 +215,8 @@ layout: download-home
 			</ul>
 			<div class="tab-content">
 				<div class="cloud-pane tab-pane active" id="cloud-amd64">
-					<h3>amd64 - x86_64</h3>
-					<div class="download-cards my-[60px]">
+					<h3 class="deb-font-normal">amd64 - x86_64</h3>
+					<div class="download-cards">
 						<div class="download-card !mb-0 !rounded-b-none">
 							<a class="iso-url" href="{{< download/cloud-openstack-url arch="amd64" format="qcow2" >}}">
 								<p class="flex flex-wrap gap-x-5 text-[18px] text-[#040404] leading-[50px]">
@@ -268,7 +268,7 @@ layout: download-home
 					</div>
 				</div>
 				<div class="cloud-pane tab-pane active" id="cloud-arm64">
-					<h3 class="mt-[40px] mb-[10px] text-[21px] text-[#36b] deb-font-normal">arm64 - Apple Silicon</h3>
+					<h3 class="mt-[40px] mb-[10px] text-[21px] text-[#36b] deb-font-normal">arm64</h3>
 					<div class="download-cards my-[60px]">
 						<div class="download-card !mb-0 !rounded-b-none">
 							<a class="iso-url" href="{{< download/cloud-openstack-url arch="arm64" format="qcow2" >}}">
