@@ -1,7 +1,0 @@
-{{ $arch := .Get "arch" }}
-{{ $release := .Site.Data.release_info.current_cd_release }}
-{{ $baseURL := .Site.Data.release_info.standard_image_url }}
-{{ $cdDirname := .Site.Data.release_info.current_tiny_cd_release_dirname }}
-{{ $netinstTorrent := printf "%s/%s/%s/bt-cd/debian-%s-%s-netinst.iso.torrent" $baseURL $cdDirname $arch $release $arch }}
-
-{{ $netinstTorrent }}
