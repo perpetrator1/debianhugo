@@ -46,7 +46,9 @@ layout: download-home
 	<section id="debian-installation-images" class="download-section">
 		<div>
 			<h1><i style="color: #d9534f" class="ti-harddrive"></i> Installation Images</h1>
-			<p class="download-desc">Bootable images providing a user-friendly installation experience that accommodates a wide range of hardware configurations. They support various hardware architectures, including x86 and ARM.</p>
+			<p class="download-desc">Bootable images providing a user-friendly installation experience that accommodates a wide range of hardware configurations. They support various hardware architectures, including x86 and ARM. See <a class="text-gray-500 text-[14px]" href="{{< baseurl >}}download/alt/#installer-images"
+          ><code> https://debian.org/download/alt/#installer-images</code></a
+        > for more download options </p>
 			<hr></hr>
 			<a><h2 class="header-link">Debian Stable Release<i class="ti-link"></i></h2></a>
 			<ul class="downloads-tabs install-tabs">
@@ -81,7 +83,7 @@ layout: download-home
 					</div>
 				</div>
 				<div class="tab-pane install-pane active" id="arm64">
-					<h3 class="deb-font-normal">amd64 - x86_64</h3>
+					<h3 class="deb-font-normal">arm64</h3>
 					<div class="doc-log"><a ><strong>📖 Installation Manual</strong></a><a><strong>📄 Release Notes</strong></a></div>
 					<div class="download-cards">
 						<div class="download-card">
