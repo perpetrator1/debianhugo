@@ -375,6 +375,57 @@ layout: download-home
 						</div>
 					</div>
 				</div>
+				<hr></hr>
+				<div class="download-cards my-[60px]">
+					<div class="download-card !mb-0 !rounded-b-none">
+						<a class="iso-url" href="https://wiki.debian.org/Cloud/AmazonEC2Image/">
+							<p class="flex flex-wrap gap-x-5 text-[18px] text-[#040404] leading-[50px]">
+								<span class="font-semibold">Debian Bookworm</span>
+								<span>Amazon EC2</span>
+								<span class="dl-format text-gray-500">Amazon Machine Images</span>
+							</p>
+						</a>
+						<div class="download-card__downloads">
+							<a class="download-card__download-btn" data-size=""><i class="ti-link"></i></a>
+						</div>
+					</div>
+					<div class="download-card">
+						<a class="iso-url" href="https://aws.amazon.com/marketplace/seller-profile?id=4d4d4e5f-c474-49f2-8b18-94de9d43e2c0">
+							<p class="flex flex-wrap gap-x-5 text-[18px] text-[#040404] leading-[50px]">
+								<span class="font-semibold">Debian Bookworm</span>
+								<span>Amazon EC2</span>
+								<span class="dl-format text-gray-500">AWS Marketplace</span>
+							</p>
+						</a>
+						<div class="download-card__downloads">
+							<a class="download-card__download-btn" data-size=""><i class="ti-link"></i></a>
+						</div>
+					</div>
+					<div class="download-card !mb-0 !rounded-b-none">
+						<a class="iso-url" href="https://azuremarketplace.microsoft.com/en-us/marketplace/apps/debian.debian-12?tab=PlansAndPrice">
+							<p class="flex flex-wrap gap-x-5 text-[18px] text-[#040404] leading-[50px]">
+								<span class="font-semibold">Debian Bookworm</span>
+								<span>Microsoft Azure</span>
+								<span class="dl-format text-gray-500">Azure Market Place</span>
+							</p>
+						</a>
+						<div class="download-card__downloads">
+							<a class="download-card__download-btn" data-size=""><i class="ti-link"></i></a>
+						</div>
+					</div>
+					<div class="download-card">
+						<a class="iso-url" href="https://azuremarketplace.microsoft.com/en-us/marketplace/apps/debian.debian-11?tab=PlansAndPrice">
+							<p class="flex flex-wrap gap-x-5 text-[18px] text-[#040404] leading-[50px]">
+								<span class="font-semibold">Debian Bullseye</span>
+								<span>Microsoft Azure</span>
+								<span class="dl-format text-gray-500">Azure Marketplace</span>
+							</p>
+						</a>
+						<div class="download-card__downloads">
+							<a class="download-card__download-btn" data-size=""><i class="ti-link"></i></a>
+						</div>
+					</div>
+				</div>
 			</div>
 		</div>
 	</section>
