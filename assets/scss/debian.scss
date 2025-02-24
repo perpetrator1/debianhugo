@@ -900,6 +900,14 @@
           vertical-align: middle;
         }
       }
+      h2 {
+        text-shadow: 0 2px 6px rgba(127, 127, 127, 0.5);
+        text-align: center;
+        font-weight: 400;
+        font-size: 32px;
+        font-family: "IBM Plex Sans";
+        color: var(--text-color-dark);
+      }
       .download-desc {
         @apply my-[1.3em] text-[18px];
       }
@@ -907,21 +915,89 @@
         margin-top: 80px !important;
       }
     }
+    .alt-download-section {
+      @apply container mx-auto mb-8 max-w-7xl px-4;
+      p {
+        @apply text-[1.15rem];
+      }
+      .download-heading {
+        @apply mb-6 text-center lg:text-start;
+        h2 {
+          @apply mb-4 scroll-mt-20 text-[#16171d] text-[1.875rem] lg:text-[2.25rem];
+          i {
+            @apply -mt-4 text-black;
+          }
+        }
+        p {
+          @apply text-gray-600;
+        }
+      }
+      .tab-content {
+        .tab-pane {
+          @apply container mx-auto my-3 max-w-7xl grid-flow-row grid-flow-dense auto-rows-max grid-cols-1 gap-8 lg:grid-cols-2;
+          &.active {
+            @apply grid;
+          }
+          div {
+            p {
+              @apply my-2 font-bold;
+            }
+            &:first-child {
+              @apply row-span-3;
+            }
+            &:last-child {
+            }
+          }
+          .download-card {
+            @apply mb-2;
+            .db-download-item {
+              @apply border-[1px] py-[0.5rem] px-[1.25rem] relative;
+              border-color: #e5e7eb;
+              background-color: #fff;
+              margin-top: -1px;
 
-    h2 {
-      text-shadow: 0 2px 6px rgba(127, 127, 127, 0.5);
-      text-align: center;
-      font-weight: 400;
-      font-size: 32px;
-      font-family: "IBM Plex Sans";
-      color: var(--text-color-dark);
+              .download-btn {
+                &::after {
+                  display: block;
+                  position: absolute;
+                  content: attr(data-size);
+                  writing-mode: vertical-lr;
+                  top: 0;
+                  bottom: 0;
+                  right: 0;
+                  text-align: center;
+                  color: var(--text-color-dark);
+                  font-size: 12px;
+                  opacity: 0.4;
+                  line-height: 30px;
+                }
+                i {
+                  @apply mr-[0.2em];
+                }
+              }
+              &:first-child {
+                @apply rounded-t-[0.75rem];
+              }
+              &:last-child {
+                @apply rounded-b-[0.75rem];
+              }
+              & > div {
+                @apply flex items-center justify-between gap-4;
+                p {
+                  @apply flex flex-wrap gap-x-5 text-gray-800 leading-[1.5rem] lg:leading-[1.75rem];
+                }
+              }
+            }
+          }
+        }
+      }
     }
 
     .downloads-tabs {
-      @apply flex flex-row;
+      @apply flex flex-row text-[1em];
       margin: auto;
       height: 40px;
-      font-size: 18px;
+      //   font-size: 18px;
       //   max-width: 600px;
       li {
         flex: 1;
