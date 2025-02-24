@@ -77,10 +77,10 @@ params:
       enabled: true
       url: "https://www.linkedin.com/company/debian/"
       icon: "fab fa-linkedin"
-    salsa:
-      name: "Salsa"
+    gitlab:
+      name: "Gitlab"
       enabled: true
-      url: "https://salsa.debian.org/webmaster-team/webwml"
+      url: "https://salsa.debian.org/"
       icon: "fab fa-gitlab"
     blog:
       name: "Blog"
