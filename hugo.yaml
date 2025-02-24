@@ -77,8 +77,8 @@ params:
       enabled: true
       url: "https://www.linkedin.com/company/debian/"
       icon: "fab fa-linkedin"
-    gitlab:
-      name: "Gitlab"
+    salsa:
+      name: "Salsa"
       enabled: true
       url: "https://salsa.debian.org/webmaster-team/webwml"
       icon: "fab fa-gitlab"
