@@ -4,7 +4,7 @@ current_oldstable_name: "bullseye"
 
 current_initial_release: "12.0"
 
-current_cd_release: "12.9.0"
+current_cd_release: "12.10.0"
 current_cd_release_dirname: "current"
 current_tiny_cd_release_dirname: "current"
 current_live_cd_release_dirname: "current-live"
