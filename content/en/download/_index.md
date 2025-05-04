@@ -49,7 +49,7 @@ layout: download-home
           ><code> https://debian.org/download/alt/#installer-images</code></a
         > for more download options </p>
 			<hr></hr>
-			<a><h2 class="header-link">Debian Stable Release<i class="ti-link"></i></h2></a>
+			<a><h2 class="header-link">Debian 12, Stable Release<i class="ti-link"></i></h2></a>
 			<ul class="downloads-tabs install-tabs">
 				<li class="download-tab install-tab">
 					<a class="" href="#amd64"><strong>AMD64</strong></a>
@@ -114,7 +114,7 @@ layout: download-home
 			<hr></hr>
 			<div class="flex flex-wrap release-tabs gap-3 w-[100%] py-[2em]">
 				<div class="release-tab flex-1 bg-[#eaeaea] p-[15px]">
-					<h2 class="!text-[25px] !text-[#36b] deb-font-normal !text-start">"stable" release</h2>
+					<h2 class="!text-[25px] !text-[#36b] deb-font-normal !text-start">Debian 12, stable release</h2>
 					<div class="mt-3 list-group">
 						<div class="list-group-item">
 							<a class="text-[#040404] overlay-url" title="Download Gnome live ISO for 64-bit Intel and AMD PC" href="{{< download/live-iso-url flavor="gnome">}}">Live Gnome</a>
@@ -159,7 +159,7 @@ layout: download-home
 					</div>
 				</div>
 				<div class="release-tab flex-1 bg-[#eaeaea] p-[15px]">
-					<h2 class="!text-[25px] !text-[#36b] deb-font-normal !text-start">"testing" release</h2>
+					<h2 class="!text-[25px] !text-[#36b] deb-font-normal !text-start">Debian 12, testing release</h2>
 					<div class="mt-3 list-group">
 						<div class="list-group-item">
 							<a class="text-[#040404] overlay-url" title="Download Gnome live ISO for 64-bit Intel and AMD PC" href="{{< download/live-iso-testing-url flavor="gnome">}}">Live Gnome</a>
