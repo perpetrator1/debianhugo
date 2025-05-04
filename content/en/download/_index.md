@@ -17,7 +17,7 @@ layout: download-home
 			icon-fill="#d9534f"
 			header="Installation Images" 
 			info="Bootable images for installing the Debian operating system. They offer a user-friendly installation experience, accommodating a wide range of hardware configurations." 
-			positives="Supports various architectures, including x86 and ARM. | Tailor your installation with package selection and partitioning. | Direct access to hardware."
+			positives="Supports various architectures, including x86 and ARM. | Tailor your installation with package selection and partitioning."
 			negatives="" 
 		>}}
 		{{< download/distrib-card 
@@ -26,9 +26,8 @@ layout: download-home
 			icon="ti-desktop" 
 			icon-fill="#d9a89a"
 			header="Debian Live" 
-			info="Try Debian by booting a live system from a CD, DVD or USB key without installing any files to the computer. " 
-			positives="Comes with several choice of desktop environments (GNOME, KDE, Cinnamon, e.t.c) | Great for testing and troubleshooting."
-			negatives="Only available for 64-bit PC" 
+			info="Try Debian by booting a live system from a USB stick without installing any files to the computer. " 
+			positives="Comes with several choice of desktop environments (GNOME, KDE, Cinnamon, e.t.c) | Includes the end user friendly Calamares installer | Great for testing"
 		>}}
 		{{< download/distrib-card 
 			link="debian-cloud-images" 
