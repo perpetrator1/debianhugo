@@ -110,7 +110,7 @@ layout: download-home
 	<section id="debian-live" class="download-section">
 		<div>
 			<h1><i style="color: #d9a89a" class="ti-desktop"></i> Debian Live</h1>
-			<p class="download-desc">A live install image contains a Debian system that can boot without modifying any files on the hard drive and also allows installation of Debian from the contents of the image. The live images contain the end-user-friendly Calamares Installer, a distribution-independent installer framework. This installation is currently only available for 64bit PC (amd64)</p>
+			<p class="download-desc">A live install image contains a Debian system that can boot without modifying any files on the hard drive and also allows installation of Debian from the contents of the image. The live images contain the end-user-friendly <a href="https://calamares.io/">Calamares Installer</a>, a distribution-independent installer framework. This installation is currently only available for 64bit PC (amd64)</p>
 			<hr></hr>
 			<div class="flex flex-wrap release-tabs gap-3 w-[100%] py-[2em]">
 				<div class="release-tab flex-1 bg-[#eaeaea] p-[15px]">
