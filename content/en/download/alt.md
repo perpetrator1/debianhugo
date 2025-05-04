@@ -56,7 +56,7 @@ layout: alt-download
     <div class="tab-content">
       <div class="tab-pane active install-pane" id="amd64">
         <div>
-          <p><strong>Stable</strong></p>
+          <p><strong>Stable, Debian 12 aka Bookworm</strong></p>
           <div class="download-card">
             <div class="db-download-item">
               <div>
@@ -171,7 +171,7 @@ layout: alt-download
           </div>
         </div>
         <div>
-          <p><strong>Testing</strong></p>
+          <p><strong>Testing, Debian 13 aka Trixie</strong></p>
           <div class="download-card">
             <div class="db-download-item">
               <div>
