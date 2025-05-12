@@ -10,37 +10,37 @@ layout: download-home
 <section class="deb-distrib">
     <h1>Download <span style="color: #d31156;">Debian Bookworm</span></h1>
     <div class="deb-distrib__cards !gap-[60px]">
-		{{< download/distrib-card 
-			link="debian-installation-images" 
-			bg="#f2d9e3" 
+		{{< download/distrib-card
+			link="debian-installation-images"
+			bg="#f2d9e3"
 			icon="ti-harddrive"
 			icon-fill="#d9534f"
-			header="Installation Images" 
+			header="Installation Images"
 			info="Bootable images for installing the Debian operating system. They offer a user-friendly installation experience, accommodating a wide range of hardware configurations."
 			positives="Supports various hardware and architectures, including Intel/AMD 64-bit, ARMv7+, mips64el, ppc64el and riscv64. | Customize the installation to your needs with package selection and partitioning."
-			negatives="" 
+			negatives=""
 		>}}
-		{{< download/distrib-card 
-			link="debian-live" 
+		{{< download/distrib-card
+			link="debian-live"
 			bg="#f2e8d9"
-			icon="ti-desktop" 
+			icon="ti-desktop"
 			icon-fill="#d9a89a"
-			header="Debian Live" 
+			header="Debian Live"
 			info="Try out Debian by booting a live system from a USB flash drive or also by CD and DVD without installing any files to your device."
 			positives="Comes with several choice of desktop environments (GNOME, KDE, Cinnamon, Xfce). | Includes the end user friendly Calamares installer. | Great for testing and troubleshooting."
 			negatives="Only available for Intel/AMD 64-bit!"
 		>}}
-		{{< download/distrib-card 
-			link="debian-cloud-images" 
+		{{< download/distrib-card
+			link="debian-cloud-images"
 			bg="#cddbee"
-			icon="ti-cloud" 
+			icon="ti-cloud"
 			icon-fill="#5a6b82"
-			header="Cloud Images" 
+			header="Cloud Images"
 			info="Dedicated images for cloud environments, providing a seamless experience on various cloud platforms."
 			positives="Pre-configured for cloud platforms. | Quick deployment and scaling. | Secure and efficient."
-			negatives="" 
+			negatives=""
 		>}}
-</div>
+    </div>
 </section>
 <div class="downloads">
 	<section id="debian-installation-images" class="download-section">
