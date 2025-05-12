@@ -2,8 +2,8 @@
 date: "2025-01-31T04:10:49+01:00"
 draft: false
 toc: false
-title: "Download"
-description: "Download"
+title: "Download Debian"
+description: "Download an Debian image for installation, live booting/testing or cloud usage"
 layout: download-home
 ---
 
@@ -16,8 +16,8 @@ layout: download-home
 			icon="ti-harddrive"
 			icon-fill="#d9534f"
 			header="Installation Images" 
-			info="Bootable images for installing the Debian operating system. They offer a user-friendly installation experience, accommodating a wide range of hardware configurations." 
-			positives="Supports various architectures, including x86 and ARM. | Tailor your installation with package selection and partitioning."
+			info="Bootable images for installing the Debian operating system. They offer a user-friendly installation experience, accommodating a wide range of hardware configurations."
+			positives="Supports various hardware and architectures, including Intel/AMD 64-bit, ARMv7+, mips64el, ppc64el and riscv64. | Customize the installation to your needs with package selection and partitioning."
 			negatives="" 
 		>}}
 		{{< download/distrib-card 
@@ -26,8 +26,9 @@ layout: download-home
 			icon="ti-desktop" 
 			icon-fill="#d9a89a"
 			header="Debian Live" 
-			info="Try Debian by booting a live system from a USB stick without installing any files to the computer. " 
-			positives="Comes with several choice of desktop environments (GNOME, KDE, Cinnamon, e.t.c) | Includes the end user friendly Calamares installer | Great for testing"
+			info="Try out Debian by booting a live system from a USB flash drive or also by CD and DVD without installing any files to your device."
+			positives="Comes with several choice of desktop environments (GNOME, KDE, Cinnamon, Xfce). | Includes the end user friendly Calamares installer. | Great for testing and troubleshooting."
+			negatives="Only available for Intel/AMD 64-bit!"
 		>}}
 		{{< download/distrib-card 
 			link="debian-cloud-images" 
@@ -35,7 +36,7 @@ layout: download-home
 			icon="ti-cloud" 
 			icon-fill="#5a6b82"
 			header="Cloud Images" 
-			info="Optimized images for cloud environments, providing a seamless experience on various cloud platforms." 
+			info="Dedicated images for cloud environments, providing a seamless experience on various cloud platforms."
 			positives="Pre-configured for cloud platforms. | Quick deployment and scaling. | Secure and efficient."
 			negatives="" 
 		>}}
