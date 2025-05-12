@@ -797,9 +797,11 @@
 
         &.positives li::before {
           content: "\e64c";
+          color: green;
         }
         &.negatives li::before {
           content: "\e646";
+          color: red;
         }
         & li::before {
           top: 1px;
