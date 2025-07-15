@@ -1,5 +1,5 @@
-{{ $arch := .Get "arch" }}
-{{ $release := .Get "release" }}
+{{ $arch := .arch }}
+{{ $release := .release }}
 
 {{ $point := "" }}
 {{ $cdDirname := "" }}
@@ -14,6 +14,6 @@
   {{ $baseURL = .Site.Data.release_info.alt_image_url }}
 {{ end }}
 
-{{ $netinstISO := printf "%s/%s/%s/bt-dvd/debian-%s-%s-DVD-1.torrent" $baseURL $cdDirname $arch $point $arch }}
+{{ $netinstISO := printf "%s/%s/%s/iso-dvd/debian-%s-%s-DVD-1.iso" $baseURL $cdDirname $arch $point $arch }}
 
 {{ $netinstISO }}

@@ -1,0 +1,15 @@
+{{- $arch := .arch -}}
+{{- $release := .release -}}
+{{- $point := "" -}}
+{{- $cdDirname := "" -}}
+{{- $baseURL := .Site.Data.release_info.standard_image_url -}}
+{{- if eq $release "stable" -}}
+  {{- $point = .Site.Data.release_info.current_cd_release -}}
+  {{- $cdDirname = .Site.Data.release_info.current_tiny_cd_release_dirname -}}
+{{- else if eq $release "testing" -}}
+  {{- $point = .Site.Data.release_info.testing_cd_release -}}
+  {{- $cdDirname = .Site.Data.release_info.testing_cd_release_dirname -}}
+  {{- $baseURL = .Site.Data.release_info.alt_image_url -}}
+{{- end -}}
+{{- $netinstISO := printf "%s/%s/%s/iso-cd/debian-%s-%s-netinst.iso" $baseURL $cdDirname $arch $point $arch -}}
+{{- $netinstISO -}}

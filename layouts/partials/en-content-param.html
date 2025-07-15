@@ -1,0 +1,17 @@
+{{- $page := .page -}}
+{{- $param := .param -}}
+
+{{- $englishPage := "" -}}
+
+{{- if eq $page.Lang "en" -}}
+  {{- $englishPage = $page -}}
+{{- else -}}
+  {{- range $page.Translations -}}
+    {{- if eq .Lang "en" -}}
+      {{- $englishPage = . -}}
+      {{- break -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+
+{{ $englishPage.Param $param }}
