@@ -4,10 +4,6 @@ key:
     translation:
       one: null
       other: Ouvrir le menu de la langue
-  - id: toc
-    translation:
-      one: null
-      other: Table des matières
   - id: search
     translation:
       one: null
@@ -48,3 +44,8 @@ key:
     translation:
       one: null
       other: LIRE LA SUITE
+
+# Download page
+
+downloadInstallImageCardHeading:
+  other: "Images d'installation"

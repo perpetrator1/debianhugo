@@ -1,8 +1,6 @@
 title: "Debian"
 baseURL: /
 
-defaultContentLanguage: en
-
 rssLimit: 300
 
 archetypeDir: "archetypes"
@@ -19,7 +17,7 @@ canonifyURLs: true
 enableRobotsTXT: true
 enableGitInfo: true
 enableEmoji: true
-enableMissingTranslationPlaceholders: true
+enableMissingTranslationPlaceholders: false
 disableRSS: false
 disableSitemap: false
 disable404: false

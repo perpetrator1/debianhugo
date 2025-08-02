@@ -48,3 +48,66 @@ key:
     translation:
       one: null
       other: READ MORE
+
+# Download page
+
+downloadInstallImageCardHeading:
+  other: "Installation images"
+
+downloadInstallImageCardDescription:
+  other: "Bootable images for installing the Debian operating system. They offer a user-friendly installation experience, accommodating a wide range of hardware configurations."
+
+downloadInstallImageCardPositives1:
+  other: "Supports various hardware and architectures, including Intel/AMD 64-bit, ARMv7+, mips64el, ppc64el and riscv64."
+
+downloadInstallImageCardPositives2:
+  other: "Customize the installation to your needs with package selection and partitioning."
+
+downloadLiveImageCardHeading:
+  other: "Debian live"
+
+downloadLiveImageCardDescription:
+  other: "Try out Debian by booting a live system from a USB flash drive or also by CD and DVD without installing any files to your device."
+
+downloadLiveImageCardPositives1:
+  other: "Comes with several choice of desktop environments (GNOME, KDE, Cinnamon, Xfce)."
+
+downloadLiveImageCardPositives2:
+  other: "Includes the end user friendly Calamares installer."
+
+downloadLiveImageCardPositives3:
+  other: "Great for testing and troubleshooting."
+
+downloadLiveImageCardNegatives1:
+  other: "Only available for Intel/AMD 64-bit!"
+
+downloadCloudImageCardHeading:
+  other: "Cloud images"
+
+downloadCloudImageCardDescription:
+  other: "Dedicated images for cloud environments, providing a seamless experience on various cloud platforms."
+
+downloadCloudImageCardPositives1:
+  other: "Pre-configured for cloud platforms."
+
+downloadCloudImageCardPositives2:
+  other: "Quick deployment and scaling."
+
+downloadCloudImageCardPositives3:
+  other: "Secure and efficient."
+
+downloadInstallationImagesHeading:
+  other: "Installation images"
+
+downloadInstallationImagesDescription:
+  other: Bootable images providing a user-friendly installation experience that accommodates a wide range of hardware configurations. They support various hardware architectures, including x86 and ARM. See <a href="{{ .altInstallImagesLink }}" target="_blank">https://debian.org/download/alt/#installer-images</a> for more download options
+
+downloadInstallationImagesStableHeader:
+  other: "Debian 12, Stable Release"
+
+downloadInstallationManual:
+  other: "Installation manual"
+
+downloadReleaseNotes:
+  other: "Release notes"
+
