@@ -4,23 +4,12 @@
   dir="{{ or site.Language.LanguageDirection `ltr` }}"
 >
   <head>
-    {{ if eq .Section "download" }}
-      {{/* <meta name="viewport" content="width=1001" /> */}}
-      <meta name="viewport" content="width=device-width" />
-    {{ else }}
-      <meta name="viewport" content="width=device-width" />
-    {{ end }}
+    <meta name="viewport" content="width=device-width" />
     {{ partial "head.html" . }}
   </head>
-  <body
-    class="bg-gray-50 {{ if eq .Section "download" }}min-w-[700px]{{ end }}"
-  >
-    {{/* <body
-      class="bg-gray-50"
-      >
-    */}}
+  <body class="bg-gray-50">
+    {{ partial "header.html" . }}
     {{ block "main" . }}{{ end }}
-
     {{ partial "footer.html" . }}
   </body>
 </html>

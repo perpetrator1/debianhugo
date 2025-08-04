@@ -50,52 +50,6 @@ markup:
       unsafe: true
       xhtml: false
 
-params:
-  author: Divine Attah-Ohiemi
-  og_image:
-  moto: "The Universal operating system"
-  description: "A Hugo theme built as a test for Debian webwml variant."
-  keywords: "debian, GNU, linux, unix, open source, free, DFSG"
-
-  # Prefix of link to the git commit detail page. GitInfo must be enabled.
-  gitUrlPrefix: "https://salsa.debian.org/Deaththekidd/debianhugo/-/commit/"
-  gitIdeEditPrefix: "https://salsa.debian.org/-/ide/project/Deaththekidd/debianhugo/edit/main/"
-
-  gitLabRepo: "debianhugo"
-  gitLabBranch: "main"
-
-  social:
-    x:
-      name: "Twitter"
-      enabled: true
-      url: "https://x.com/debian"
-      icon: "fab fa-x"
-    linkedin:
-      name: "Linkedin"
-      enabled: true
-      url: "https://www.linkedin.com/company/debian/"
-      icon: "fab fa-linkedin"
-    gitlab:
-      name: "Gitlab"
-      enabled: true
-      url: "https://salsa.debian.org/"
-      icon: "fab fa-gitlab"
-    blog:
-      name: "Blog"
-      enabled: true
-      url: "https://bits.debian.org/"
-      icon: "fas fa-blog"
-    micronews:
-      name: "Micronews"
-      enabled: true
-      url: "https://micronews.debian.org/"
-      icon: "fas fa-newspaper"
-    planet:
-      name: "Planet"
-      enabled: true
-      url: "https://planet.debian.org/"
-      icon: "fas fa-globe"
-
 languages:
   en:
     contentDir: "content/en"
@@ -105,17 +59,24 @@ languages:
     weight: 1
     params:
       description: "A Hugo theme built as a test for Debian webwml variant."
-    menu:
-      main:
-        - name: "Blog"
-          url: "https://bits.debian.org"
-          weight: 10
-        - name: "Micronews"
-          url: "https://micronews.debian.org"
-          weight: 20
-        - name: "Planet"
-          url: "https://planet.debian.org"
-          weight: 30
+
+  ar:
+    contentDir: "content/ar"
+    languageName: "Arabic"
+    languageCode: "ar"
+    languageDirection: "rtl"
+    weight: 2
+    params:
+      description: "موضوع Hugo بني كاختبار للإصدار الفرعي webwml من Debian."
+
+  es:
+    contentDir: "content/es"
+    languageName: "Spanish"
+    languageCode: "es"
+    languageDirection: "ltr"
+    weight: 2
+    params:
+      description: "Un tema de Hugo construido como una prueba para la variante webwml de Debian."
 
   fr:
     contentDir: "content/fr"
@@ -126,149 +87,16 @@ languages:
     params:
       description: "Un thème Hugo construit comme un test pour la variante webwml de Debian."
 
-  es:
-    contentDir: "content/es"
-    languageName: "Spanish"
-    languageCode: "es"
+  ml:
+    contentDir: "content/ml"
+    languageName: "Malayalam"
+    languageCode: "ml"
     languageDirection: "ltr"
-    weight: 3
-    params:
-      description: "Un tema de Hugo construido como una prueba para la variante webwml de Debian."
-
-  ar:
-    contentDir: "content/ar"
-    languageName: "Arabic"
-    languageCode: "ar"
-    languageDirection: "rtl"
-    weight: 4
-    params:
-      description: "موضوع Hugo بني كاختبار للإصدار الفرعي webwml من Debian."
-    menu:
-      main:
-        - name: "المدونة"
-          url: "https://bits.debian.org"
-          weight: 10
-        - name: "أخبار ميكرو"
-          url: "https://micronews.debian.org"
-          weight: 20
-        - name: "كوكب"
-          url: "https://planet.debian.org"
-          weight: 30
-
-menu:
-  main:
-    - name: "Blog"
-      url: "https://bits.debian.org"
-      weight: 10
-    - name: "Micronews"
-      url: "https://micronews.debian.org"
-      weight: 20
-    - name: "Planet"
-      url: "https://planet.debian.org"
-      weight: 30
-
-  community:
-    - name: "News"
-      pageRef: "/News"
-      weight: 10
-    - name: "Project News"
-      pageRef: "/News/weekly"
-      weight: 20
-    - name: "Events"
-      pageRef: "/events"
-      weight: 30
-    - name: "Debian Wiki"
-      url: "https://wiki.debian.org/"
-      weight: 40
-    - name: "About"
-      pageRef: "/intro/about"
-      weight: 50
-    - name: "Help Debian"
-      pageRef: "/intro/help"
-      weight: 60
-
-  development:
-    - name: "Developers' Corner"
-      pageRef: "/devel"
-      weight: 10
-    - name: "Debian Packages"
-      pageRef: "/distrib/packages"
-      weight: 20
-    - name: "Pure Blends"
-      pageRef: "/blends"
-      weight: 30
-    - name: "Bug reports"
-      pageRef: "/Bugs"
-      weight: 40
-
-  policies:
-    - name: "Social Contract"
-      pageRef: "/social_contract"
-      weight: 20
-    - name: "Code of Conduct"
-      pageRef: "/code_of_conduct"
-      weight: 30
-    - name: "Free Software"
-      pageRef: "/intro/free"
-      weight: 40
-    - name: "Legal Info"
-      pageRef: "/legal"
-      weight: 50
-
-  support:
-    - name: "Support"
-      pageRef: "/support"
-      weight: 10
-    - name: "Debian International"
-      pageRef: "/international"
-      weight: 20
-    - name: "Security Information"
-      pageRef: "/security"
-      weight: 30
-    - name: "Documentation"
-      pageRef: "/doc"
-      weight: 40
-    - name: "Release Info"
-      pageRef: "/releases"
-      weight: 50
-    - name: "Search"
-      url: "https://search.debian.org"
-      weight: 60
-    - name: "Site Map"
-      pageRef: "/sitemap"
-      weight: 70
-    - name: "Mailing Lists"
-      pageRef: "/MailingLists"
-      weight: 80
-
-  download:
-    - name: "Getting Debian"
-      pageRef: "/distrib"
-      weight: 10
-    - name: "Network Install"
-      pageRef: "/distrib/netinst"
-      weight: 20
-    - name: "CD/USB ISO images"
-      pageRef: "/CD"
-      weight: 30
+    weight: 2
 
 disableKinds:
   - taxonomy
   - term
-
-privacy:
-  disqus:
-    disable: true
-  googleAnalytics:
-    disable: true
-  instagram:
-    disable: true
-  twitter:
-    disable: true
-  vimeo:
-    disable: true
-  youtube:
-    disable: true
 
 pagination:
   disableAliases: false

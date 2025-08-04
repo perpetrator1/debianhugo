@@ -1,4 +1,3 @@
-filename: Translations in Arabic
 key:
   - id: open-language
     translation:
@@ -48,3 +47,9 @@ key:
     translation:
       one: null
       other: اقرأ المزيد
+
+# ---
+# Common
+# ---
+
+debian: "دبيان"

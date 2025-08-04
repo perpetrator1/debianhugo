@@ -1,3 +1,14 @@
-<header class="deb-header">
-  {{ partial "navbar.html" . }}
+<header id="header" class="bg-primary">
+  <div class="container flex space-between items-center">
+    <div>
+      <a href="{{ absLangURL "" }}">
+        <img src="/media/stable/logo.svg" alt="Debian logo" id="logo" />
+      </a>
+    </div>
+    <div class="flex gap-1">
+      <a href="https://bits.debian.org">{{ T "blog" }}</a>
+      <a href="https://micronews.debian.org">{{ T "micronews" }}</a>
+      <a href="https://planet.debian.org">{{ T "planet" }}</a>
+    </div>
+  </div>
 </header>

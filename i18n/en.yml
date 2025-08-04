@@ -49,6 +49,17 @@ key:
       one: null
       other: READ MORE
 
+# Common
+
+debian: "Debian"
+
+# BEGIN header
+blog: "Blog"
+planet: "Planet"
+micronews: "Micronews"
+# END header
+
+
 # Download page
 
 downloadInstallImageCardHeading:
