@@ -2,6 +2,7 @@ html, body {
   margin: 0;
   padding: 0;
   font-size: 16px;
+  font-family: Ubuntu;
 }
 
 .flex {
@@ -34,8 +35,45 @@ html, body {
 }
 
 /* Colors */
+/**
+ * Since trixie is dark colored by default, primary color scheme = dark
+ */
+html {
+  color-scheme: dark;
+}
+
+html.secondary-color-scheme {
+  color-scheme: light;
+}
+
 .bg-primary {
   background-color: #26536eff;
+  color: #fff;
+}
+
+.secondary-color-scheme .bg-primary {
+  background-color: #a8c2d1;
+  color: #000;
+}
+
+.bg-shade-1 {
+  background-color: #8e9daf;
+  color: #fff;
+}
+
+.secondary-color-scheme .bg-shade-1 {
+  background-color: #f3f4f6;
+  color: #000;
+}
+
+.bg-shade-2 {
+  background-color: #687c95;
+  color: #000;
+}
+
+.secondary-color-scheme .bg-shade-2 {
+  background-color: #fff;
+  color: #000;
 }
 
 /* BEGIN header */
@@ -56,6 +94,18 @@ html, body {
 }
 
 /* END header */
+
+#footer {
+  padding: 40px 0 80px;
+}
+
+#footer h4 {
+  font-size: 1.2rem;
+}
+
+#footer .footer-links {
+  gap: 0.5rem;
+}
 
 @media (min-width: 1200px) {
   .container {

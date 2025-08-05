@@ -1,104 +1,42 @@
-<footer class="deb-footer">
-  <div class="deb-container">
+<footer class="bg-primary" id="footer">
+  <div class="container flex space-between">
     <div>
-      <h4>{{ i18n "key.community" }}</h4>
-      {{- range site.Menus.community }}
-        {{ if .URL }}
-          <a href="{{ .URL }}">{{ .Name }}</a>
-        {{ else if .PageRef }}
-          <a href="{{ printf "%s%s" site.LanguagePrefix .PageRef | absURL }}"
-            >{{ .Name }}</a
-          >
-        {{ end }}
-      {{- end }}
+      <h4>{{ T "common.community" }}</h4>
+      <div class="flex flex-col footer-links">
+        <a>News</a>
+        <a>Events</a>
+        <a>Wiki</a>
+        <a>About</a>
+      </div>
     </div>
     <div>
-      <h4>{{ i18n "key.development" }}</h4>
-      {{- range site.Menus.development }}
-        {{ if .URL }}
-          <a href="{{ .URL }}">{{ .Name }}</a>
-        {{ else if .PageRef }}
-          <a href="{{ printf "%s%s" site.LanguagePrefix .PageRef | absURL }}"
-            >{{ .Name }}</a
-          >
-        {{ end }}
-      {{- end }}
-
-      {{ with .Site.Params.social.gitlab }}
-        {{ if .enabled }}
-          <a
-            href="{{ .url }}"
-            target="_blank"
-            rel="noopener noreferrer"
-            title="gitlab"
-          >
-            <i class="{{ .icon }}"></i>
-            GitLab
-          </a>
-        {{ end }}
-      {{ end }}
+      <h4>{{ T "common.development" }}</h4>
+      <div class="flex flex-col footer-links">
+        <a>Developer's corner</a>
+        <a>Debian packages</a>
+        <a>Pure blends</a>
+        <a>Bug reports</a>
+        <a>GitLab</a>
+      </div>
     </div>
     <div>
-      <h4>{{ i18n "key.download" }}</h4>
-      {{- range site.Menus.download }}
-        {{ if .URL }}
-          <a href="{{ .URL }}">{{ .Name }}</a>
-        {{ else if .PageRef }}
-          <a href="{{ printf "%s%s" site.LanguagePrefix .PageRef | absURL }}"
-            >{{ .Name }}</a
-          >
-        {{ end }}
-      {{- end }}
+      <h4>{{ T "common.support" }}</h4>
+      <div class="flex flex-col footer-links">
+        <a>Support</a>
+        <a>Security information</a>
+        <a>Documentation</a>
+        <a>Mailing lists</a>
+      </div>
     </div>
     <div>
-      <h4>{{ i18n "key.policies" }}</h4>
-      {{- range site.Menus.policies }}
-        {{ if .URL }}
-          <a href="{{ .URL }}">{{ .Name }}</a>
-        {{ else if .PageRef }}
-          <a href="{{ printf "%s%s" site.LanguagePrefix .PageRef | absURL }}"
-            >{{ .Name }}</a
-          >
-        {{ end }}
-      {{- end }}
-    </div>
-    <div>
-      <h4>{{ i18n "key.support" }}</h4>
-      {{- range site.Menus.support }}
-        {{ if .URL }}
-          <a href="{{ .URL }}">{{ .Name }}</a>
-        {{ else if .PageRef }}
-          <a href="{{ printf "%s%s" site.LanguagePrefix .PageRef | absURL }}"
-            >{{ .Name }}</a
-          >
-        {{ end }}
-      {{- end }}
-    </div>
-    <div>
-      <h4>{{ i18n "key.follow-us" }}</h4>
-      {{ range $key, $value := .Site.Params.social }}
-        {{ if and (eq $key "gitlab") (not $value.enabled) }}
-          {{/* Skip the GitLab entry if it is enabled */}}
-        {{ else if (and (ne $key "gitlab") $value.enabled) }}
-          <a
-            href="{{ $value.url }}"
-            target="_blank"
-            rel="noopener noreferrer"
-            title="{{ $key }}"
-          >
-            <i class="{{ $value.icon }}"></i>
-            {{ $value.name }}
-          </a>
-        {{ end }}
-      {{ end }}
-    </div>
-    <div>
-      <img
-        class="deb-footer-logo"
-        src="/media/images/debian-white.png"
-        alt="footer logo"
-        srcset=""
-      />
+      <h4>{{ i18n "common.followUs" }}</h4>
+      <div class="flex flex-col footer-links">
+        <a>Blog</a>
+        <a>Mastodon</a>
+        <a>Micronews</a>
+        <a>Planet</a>
+        <a>LinkedIn</a>
+      </div>
     </div>
   </div>
 </footer>

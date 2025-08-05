@@ -5,10 +5,10 @@
         <img src="/media/stable/logo.svg" alt="Debian logo" id="logo" />
       </a>
     </div>
-    <div class="flex gap-1">
-      <a href="https://bits.debian.org">{{ T "blog" }}</a>
-      <a href="https://micronews.debian.org">{{ T "micronews" }}</a>
-      <a href="https://planet.debian.org">{{ T "planet" }}</a>
+    <div class="flex gap-1 items-center">
+      <a href="https://bits.debian.org">{{ T "header.blog" }}</a>
+      <a href="https://micronews.debian.org">{{ T "header.micronews" }}</a>
+      <a href="https://planet.debian.org">{{ T "header.planet" }}</a>
       <select onchange="location.href = this.value">
         {{ $translations := slice }}
 
@@ -27,6 +27,26 @@
           </option>
         {{ end }}
       </select>
+      <a id="toggle-color-scheme">🌕</a>
+      <script>
+        (function() {
+          const toggler = document.getElementById("toggle-color-scheme");
+          toggler.addEventListener("click", () => {
+            const html = document.documentElement;
+            html.classList.toggle('secondary-color-scheme');
+            if (html.className.includes("secondary-color-scheme")) {
+              toggler.innerText = "🌑";
+            } else {
+              toggler.innerText = "🌕";
+            }
+          })
+
+          const doesSystemPrefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+          if (!doesSystemPrefersDark) {
+            document.documentElement.classList.add("secondary-color-scheme");
+          }
+        })();
+      </script>
     </div>
   </div>
 </header>

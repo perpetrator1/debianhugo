@@ -1,64 +1,14 @@
-filename: Translations in English
-key:
-  - id: open-language
-    translation:
-      one: null
-      other: Open language menu
-  - id: toc
-    translation:
-      one: null
-      other: Table of Contents
-  - id: search
-    translation:
-      one: null
-      other: What are you looking for?
-  - id: community
-    translation:
-      one: null
-      other: Community
-  - id: development
-    translation:
-      one: null
-      other: Development
-  - id: download
-    translation:
-      one: null
-      other: Download
-  - id: policies
-    translation:
-      one: null
-      other: Policies
-  - id: support
-    translation:
-      one: null
-      other: Support
-  - id: follow-us
-    translation:
-      one: null
-      other: Follow Us
-  - id: recent-news
-    translation:
-      one: null
-      other: Latest news from
-  - id: recent-news-ii
-    translation:
-      one: null
-      other: our feed
-  - id: read-more
-    translation:
-      one: null
-      other: READ MORE
+common:
+  debian: "Debian"
+  community: "Community"
+  development: "Development"
+  support: "Support"
+  followUs: "Follow us"
 
-# Common
-
-debian: "Debian"
-
-# BEGIN header
-blog: "Blog"
-planet: "Planet"
-micronews: "Micronews"
-# END header
-
+header:
+  blog: "Blog"
+  planet: "Planet"
+  micronews: "Micronews"
 
 # Download page
 
