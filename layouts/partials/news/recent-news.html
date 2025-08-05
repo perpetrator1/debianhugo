@@ -1,5 +1,0 @@
-<div class="container flex">
-  {{ range first 4 (where .Site.RegularPages "Type" "news") }}
-    {{ partial "news/news-card-alt.html" . }}
-  {{ end }}
-</div>

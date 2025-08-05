@@ -47,7 +47,7 @@ html.secondary-color-scheme {
 }
 
 .bg-primary {
-  background-color: #26536eff;
+  background-color: #26536e;
   color: #fff;
 }
 
@@ -58,7 +58,7 @@ html.secondary-color-scheme {
 
 .bg-shade-1 {
   background-color: #8e9daf;
-  color: #fff;
+  color: #000;
 }
 
 .secondary-color-scheme .bg-shade-1 {
@@ -68,7 +68,7 @@ html.secondary-color-scheme {
 
 .bg-shade-2 {
   background-color: #687c95;
-  color: #000;
+  color: #fff;
 }
 
 .secondary-color-scheme .bg-shade-2 {

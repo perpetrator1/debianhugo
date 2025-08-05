@@ -22,21 +22,8 @@
   <title>{{ .Title }} - {{ T "debian" }}</title>
 {{ end }}
 
-<link rel="icon" href="{{ "favicons/favicon.svg" | relURL }}" />
+<link rel="icon" href="{{ "media/images/favicon.svg" | relURL }}" />
 
 {{ with resources.Get "css/index.css" }}
   <link rel="stylesheet" href="{{ .RelPermalink }}" />
 {{ end }}
-
-{{- with resources.Get "js/main.js" }}
-  {{- if eq hugo.Environment "development" }}
-    {{- with . | js.Build }}
-      <script src="{{ .RelPermalink }}"></script>
-    {{- end }}
-  {{- else }}
-    {{- $opts := dict "minify" true }}
-    {{- with . | js.Build $opts | fingerprint }}
-      <script src="{{ .RelPermalink }}" integrity="{{- .Data.Integrity }}" crossorigin="anonymous"></script>
-    {{- end }}
-  {{- end }}
-{{- end }}

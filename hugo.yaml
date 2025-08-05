@@ -92,6 +92,9 @@ languages:
 disableKinds:
   - taxonomy
   - term
+  - robotsTXT
+  - sitemap
+  - RSS
 
 pagination:
   disableAliases: false
