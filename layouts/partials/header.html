@@ -9,6 +9,24 @@
       <a href="https://bits.debian.org">{{ T "blog" }}</a>
       <a href="https://micronews.debian.org">{{ T "micronews" }}</a>
       <a href="https://planet.debian.org">{{ T "planet" }}</a>
+      <select onchange="location.href = this.value">
+        {{ $translations := slice }}
+
+        {{ range .AllTranslations }}
+          {{ $translations = $translations | append (dict
+            "lang" .Lang
+            "url" .RelPermalink
+            "name" .Language.LanguageName
+            "isCurrent" (eq $.Lang .Lang)
+          ) }}
+        {{ end }}
+
+        {{ range sort $translations "name" }}
+          <option value="{{ .url }}" {{ if .isCurrent }}selected{{ end }}>
+            {{ .name }}
+          </option>
+        {{ end }}
+      </select>
     </div>
   </div>
 </header>

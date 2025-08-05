@@ -56,7 +56,6 @@ languages:
     languageName: "English"
     languageCode: "en"
     languageDirection: "ltr"
-    weight: 1
     params:
       description: "A Hugo theme built as a test for Debian webwml variant."
 
@@ -65,7 +64,6 @@ languages:
     languageName: "Arabic"
     languageCode: "ar"
     languageDirection: "rtl"
-    weight: 2
     params:
       description: "موضوع Hugo بني كاختبار للإصدار الفرعي webwml من Debian."
 
@@ -74,7 +72,6 @@ languages:
     languageName: "Spanish"
     languageCode: "es"
     languageDirection: "ltr"
-    weight: 2
     params:
       description: "Un tema de Hugo construido como una prueba para la variante webwml de Debian."
 
@@ -83,7 +80,6 @@ languages:
     languageName: "French"
     languageCode: "fr"
     languageDirection: "ltr"
-    weight: 2
     params:
       description: "Un thème Hugo construit comme un test pour la variante webwml de Debian."
 
@@ -92,7 +88,6 @@ languages:
     languageName: "Malayalam"
     languageCode: "ml"
     languageDirection: "ltr"
-    weight: 2
 
 disableKinds:
   - taxonomy
