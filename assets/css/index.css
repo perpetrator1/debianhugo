@@ -1,6 +1,9 @@
+*, :after, :before{
+  box-sizing: border-box;
+}
+
 html, body {
   margin: 0;
-  padding: 0;
   font-size: 16px;
   font-family: Ubuntu;
 }
@@ -32,9 +35,10 @@ html, body {
 .container {
   width: 100%;
   margin: 0 auto;
+  overflow: hidden;
 }
 
-/* Colors */
+/* BEGIN colors */
 /**
  * Since trixie is dark colored by default, primary color scheme = dark
  */
@@ -75,6 +79,12 @@ html.secondary-color-scheme {
   background-color: #fff;
   color: #000;
 }
+
+a[href] {
+  color: inherit;
+}
+
+/* END colors */
 
 /* BEGIN header */
 
