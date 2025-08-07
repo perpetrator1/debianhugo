@@ -1,7 +1,7 @@
 all: clean build
 
 build:
-	hugo build
+	hugo
 
 clean:
 	rm -rf public/*
