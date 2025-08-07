@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
 
+import glob
+import os
 import sys
 import shutil
-import os
 from pathlib import Path
 
 PAGES_TO_COPY = ["support"]
@@ -39,6 +40,11 @@ def copy_page(page_name):
 
   # webwml would have built an existing page maybe like support.html
   (WWW_DIR / f"{page_name}.html").unlink(missing_ok=True)
+  
+  # There will also be support.fr.html etc.
+  other_lang_pages = glob.glob(str(WWW_DIR / f"{page_name}.*.html"))
+  for file_path in other_lang_pages:
+    Path(file_path).unlink(missing_ok=True)
 
 if len(sys.argv) != 3:
   print("Usage: python3 this-script.py <hugo_build_dir> <www_dir>")
