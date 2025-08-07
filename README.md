@@ -22,6 +22,7 @@ Make webwml build to www. Then do:
 
 ```bash
 cd debianhugo
+git pull
 make build
 python3 scripts/merge-hugo-output-to-webwml-output.py public ../www
 ```

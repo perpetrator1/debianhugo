@@ -15,15 +15,15 @@ HUGO_BUILD_DIR = ""
 WWW_DIR = ""
 
 def copy_page(page_name):
-  main_page_source = HUGO_BUILD_DIR / page_name / "index.html"
+  page_source = HUGO_BUILD_DIR / page_name / "index.html"
 
-  if main_page_source.exists():
-    main_page_target = WWW_DIR / page_name / "index.html"
-    main_page_target.parent.mkdir(parents=True, exist_ok=True)
-    shutil.copy2(main_page_source, main_page_target)
-    print(f"Copied: {main_page_source} -> {main_page_target}")
+  if page_source.exists():
+    page_target = WWW_DIR / page_name / "index.html"
+    page_target.parent.mkdir(parents=True, exist_ok=True)
+    shutil.copy2(page_source, page_target)
+    print(f"Copied: {page_source} -> {page_target}")
   else:
-    print(f"Warning: Main page not found: {main_page_source}")
+    print(f"Warning: Main page not found: {page_source}")
 
   # Copy language-specific pages
   for lang in HUGO_LANG_CODES:
@@ -36,6 +36,9 @@ def copy_page(page_name):
     lang_page_target.parent.mkdir(parents=True, exist_ok=True)
     shutil.copy2(lang_page_source, lang_page_target)
     print(f"Copied: {lang_page_source} -> {lang_page_target}")
+
+  # webwml would have built an existing page maybe like support.html
+  (WWW_DIR / f"{page_name}.html").unlink(missing_ok=True)
 
 if len(sys.argv) != 3:
   print("Usage: python3 this-script.py <hugo_build_dir> <www_dir>")
