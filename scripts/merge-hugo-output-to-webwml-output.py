@@ -36,7 +36,6 @@ def copy_page(page_name):
     lang_page_target = WWW_DIR / lang / page_name / "index.html"
     lang_page_target.parent.mkdir(parents=True, exist_ok=True)
     shutil.copy2(lang_page_source, lang_page_target)
-    print(f"Copied: {lang_page_source} -> {lang_page_target}")
 
   # webwml would have built an existing page maybe like support.html
   (WWW_DIR / f"{page_name}.html").unlink(missing_ok=True)
@@ -45,6 +44,8 @@ def copy_page(page_name):
   other_lang_pages = glob.glob(str(WWW_DIR / f"{page_name}.*.html"))
   for file_path in other_lang_pages:
     Path(file_path).unlink(missing_ok=True)
+
+  print(f"Done: {page_name}")
 
 if len(sys.argv) != 3:
   print("Usage: python3 this-script.py <hugo_build_dir> <www_dir>")

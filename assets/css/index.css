@@ -105,6 +105,10 @@ a[href] {
 
 /* END header */
 
+#content{
+  padding: 20px 0 50px;
+}
+
 #footer {
   padding: 40px 0 80px;
 }
