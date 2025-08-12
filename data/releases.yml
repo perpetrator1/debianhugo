@@ -1,0 +1,9 @@
+codenames:
+  stable: "trixie"
+  testing: "forky"
+  unstable: "sid"
+  oldstable: "bookworm"
+
+stable:
+  codename: "trixie"
+  version: "13.0.0"

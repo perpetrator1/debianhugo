@@ -1,0 +1,13 @@
+{{ define "main" }}
+  <div id="content" class="bg-shade-2">
+    <div class="container">
+      <h2>Try Debian before installing (Debian live images)</h2>
+      <ul>
+        <li>{{ partial "download/live-iso-url" (dict "type" "stable" "de" "gnome") }}</li>
+        <li>{{ partial "download/live-iso-url" (dict "type" "stable" "de" "kde") }}</li>
+        <li>{{ partial "download/live-iso-url" (dict "type" "stable" "de" "xfce") }}</li>
+        <li>{{ partial "download/live-iso-url" (dict "type" "stable") }}</li>
+      </ul>
+    </div>
+  </div>
+{{ end }}

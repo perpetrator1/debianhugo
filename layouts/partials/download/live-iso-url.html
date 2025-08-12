@@ -1,0 +1,27 @@
+{{/* 
+Inputs:
+  - type: "stable", "testing"
+  - de: "gnome", "kde", "xfce" or ""
+
+Usage:
+  {{ partial "functions/download-url.html" (dict "type" "stable" "de" "gnome" "mirror" "https://cdimage.debian.org") }}
+*/}}
+
+{{ $arch := "amd64" }}
+{{ $version := site.Data.releases.stable.version }}
+{{ $type := .type | default "stable" }}
+{{ $de := .de }}
+
+{{ if eq $de nil }}
+  {{ printf "https://cdimage.debian.org/debian-cd/current-live/%s/iso-hybrid/" $arch }}
+{{ else }}
+  {{ if eq $type "stable" }}
+    {{/* Example: https://cdimage.debian.org/debian-cd/current-live/amd64/iso-hybrid/debian-live-13.0.0-amd64-gnome.iso */}}
+    {{ printf "https://cdimage.debian.org/debian-cd/current-live/%s/iso-hybrid/debian-live-%s-%s-%s.iso" $arch $version $arch $de }}
+  {{ end }}
+
+  {{ if eq $type "testing" }}
+    {{/* Example: https://cdimage.debian.org/debian-cd/weekly-live-builds/amd64/iso-hybrid/debian-live-testing-amd64-gnome.iso */}}
+    {{ printf "%s/debian-cd/weekly-live-builds/%s/iso-hybrid/debian-live-testing-%s-%s.iso" $arch $arch $de }}
+  {{ end }}
+{{ end }}
