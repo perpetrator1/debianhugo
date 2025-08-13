@@ -7,3 +7,20 @@ codenames:
 stable:
   codename: "trixie"
   version: "13.0.0"
+
+  archs:
+    - amd64
+    - arm64
+    - armhf
+    - ppc64el
+    - riscv64
+    - s390x
+
+# url should be pointing to contents of `debian-cd`
+mirrors:
+  - url: https://cdimage.debian.org/debian-cd
+    country: sweden
+  - url: http://debian.xfree.com.ar/debian-cd
+    country: argentina
+  - url: http://debian-cd.repulsive.eu
+    country: germany

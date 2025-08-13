@@ -1,12 +1,46 @@
 {{ define "main" }}
   <div id="content" class="bg-shade-2">
     <div class="container">
+      <select id="mirror-select">
+        {{ range $index, $mirror := .Site.Data.releases.mirrors }}
+          {{ if eq $index 0 }}
+            <option value="{{ .url }}" selected>{{ .country | title }} - {{ .url }}</option>
+          {{ else }}
+            <option value="{{ .url }}">{{ .country | title }} - {{ .url }}</option>
+          {{ end }}
+        {{ end }}
+      </select>
+      <script>
+        function changeMirrorHost(inputUrl, mirrorUrl) {
+          const afterThirdSlash = inputUrl.match(/^https?:\/\/[^\/]+(\/.*)$/)[1]
+
+          // Most URLs are like https://cdimage.debian.org/debian-cd/current/amd64
+          // But there are also http://debian-cd.repulsive.eu/current/amd64
+          // mirrorUrl would be pointing to contents of debian-cd/
+          // whether or not that's in root or subdirectory of the domain
+          const path = afterThirdSlash.replace("debian-cd/", "")
+
+          return mirrorUrl + path
+        }
+
+        document.getElementById("mirror-select").addEventListener("change", event => {
+          document.querySelectorAll("li").forEach(li => {
+            li.innerText = changeMirrorHost(li.innerText, event.target.value)
+          })
+        })
+      </script>
       <h2>Try Debian before installing (Debian live images)</h2>
       <ul>
-        <li>{{ partial "download/live-iso-url" (dict "type" "stable" "de" "gnome") }}</li>
-        <li>{{ partial "download/live-iso-url" (dict "type" "stable" "de" "kde") }}</li>
-        <li>{{ partial "download/live-iso-url" (dict "type" "stable" "de" "xfce") }}</li>
-        <li>{{ partial "download/live-iso-url" (dict "type" "stable") }}</li>
+        <li>{{ partial "download/live-iso-url" (dict "de" "gnome") }}</li>
+        <li>{{ partial "download/live-iso-url" (dict "de" "kde") }}</li>
+        <li>{{ partial "download/live-iso-url" (dict "de" "xfce") }}</li>
+        <li>{{ partial "download/live-iso-url" }}</li>
+      </ul>
+      <h2>Download an image to install via the internet (netinst)</h2>
+      <ul>
+        {{ range .Site.Data.releases.stable.archs }}
+          <li>{{ partial "download/netinst-iso-url" (dict "arch" .) }}</li>
+        {{ end }}
       </ul>
     </div>
   </div>
