@@ -6,7 +6,7 @@ import sys
 import shutil
 from pathlib import Path
 
-PAGES_TO_COPY = ["support", "download"]
+PAGES_TO_COPY = ["", "support", "download"]
 
 HUGO_LANG_CODES = [
   "en", "ar", "bg", "ca", "cs", "da", "de", "es", "fa", "fi", "fr", "gl", "hr", "hu", "id", "it", "ja", "ko", "ml", "nb", "nl", "pl", "pt", "ro", "ru", "sk", "sv", "tr", "uk", "vi", "zh"
