@@ -40,7 +40,8 @@ html, body {
 
 /* BEGIN colors */
 /**
- * Since trixie is dark colored by default, primary color scheme = dark
+ * Primary color scheme = dark
+ * Secondary color scheme = light
  */
 html {
   color-scheme: dark;
@@ -51,7 +52,7 @@ html.secondary-color-scheme {
 }
 
 .bg-primary {
-  background-color: #26536e;
+  background-color: #1d2631;
   color: #fff;
 }
 
@@ -61,7 +62,7 @@ html.secondary-color-scheme {
 }
 
 .bg-shade-1 {
-  background-color: #8e9daf;
+  background-color: #819cab;
   color: #000;
 }
 
@@ -101,6 +102,10 @@ a[href] {
 #header a {
   color: #fff;
   text-decoration: none;
+}
+
+#header a:hover {
+  color: #f15d69;
 }
 
 /* END header */

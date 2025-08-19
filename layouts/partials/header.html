@@ -2,10 +2,18 @@
   <div class="container flex space-between items-center">
     <div>
       <a href="{{ absLangURL "" }}">
-        <img src="/media/stable/logo.svg" alt="Debian logo" id="logo" />
+        <img src="/media/images/logo.png" alt="Debian logo" id="logo" />
       </a>
     </div>
-    <div class="flex gap-1 items-center">
+    <div class="flex gap-2 items-center">
+      <a href="https://bits.debian.org">{{ T "header.about" }}</a>
+      <a href="https://micronews.debian.org">{{ T "header.getDebian" }}</a>
+      <a href="https://planet.debian.org">{{ T "header.features" }}</a>
+      <a href="https://planet.debian.org">{{ T "header.contribute" }}</a>
+      <a href="https://planet.debian.org">{{ T "header.news" }}</a>
+      <a href="https://planet.debian.org">{{ T "header.support" }}</a>
+    </div>
+    <!-- <div class="flex gap-1 items-center">
       <a href="https://bits.debian.org">{{ T "header.blog" }}</a>
       <a href="https://micronews.debian.org">{{ T "header.micronews" }}</a>
       <a href="https://planet.debian.org">{{ T "header.planet" }}</a>
@@ -47,6 +55,6 @@
           }
         })();
       </script>
-    </div>
+    </div> -->
   </div>
 </header>

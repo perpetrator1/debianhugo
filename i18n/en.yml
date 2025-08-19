@@ -10,6 +10,13 @@ header:
   planet: "Planet"
   micronews: "Micronews"
 
+  about: "About"
+  getDebian: "Get Debian"
+  features: "Features"
+  contribute: "Contribute"
+  news: "News"
+  support: "Support"
+
 # Download page
 
 downloadInstallImageCardHeading:
