@@ -1,0 +1,49 @@
+{{ define "main" }}
+  <div id="home-bg">
+    <div class="container">
+      <center>
+        <div>
+          <img src="{{ "media/images/home/main.png" | absURL }}" width="60%" />
+          <div style="margin-top: 50px;line-height: 0.5rem;">
+            <h2>{{ T "home.introLine1" }}</h2>
+            <h2>{{ T "home.introLine2" }}</h2>
+          </div>
+          <div style="line-height: 0.5rem;margin-top: 2rem;">
+            <p>{{ T "home.introLine3" }}</p>
+            <p>{{ T "home.introLine4" }}</p>
+          </div>
+        </div>
+        <div style="margin: 10rem 0;">
+          <div id="diamond"></div>
+          <h3 style="margin: 10px 0 30px;padding: 10px 0;">
+            {{ 
+              T "home.latestRelease" (
+                dict "Version" site.Data.releases.stable.version "Name" site.Data.releases.stable.name
+              )
+            }}
+          </h3>
+          <a class="button" style="padding: 10px 80px" href="{{ "/download" | absLangURL }}">Get Debian</a>
+        </div>
+        <div class="flex space-between" style="width: 600px">
+          <div>
+            <h3>DEBIAN IS A<br/>FREE OPERATING SYSTEM</h3>
+            <a class="button">About the Operating System</a>
+          </div>
+          <div>
+            <h3>DEBIAN IS A<br/>COMMUNITY OF PEOPLE</h3>
+            <a class="button">About the Community</a>
+          </div>
+        </div>
+      </center>
+    </div>
+  </div>
+  <div class="bg-shade-2 p-10">
+    
+  </div>
+{{ end }}
+
+{{ define "head-end" }}
+  {{ with resources.Get "css/home.css" }}
+    <link rel="stylesheet" href="{{ .RelPermalink }}" async />
+  {{ end }}
+{{ end }}

@@ -1,0 +1,11 @@
+#home-bg {
+  background: linear-gradient(to bottom, #1d2631 0%, transparent 70%), url('/media/images/home/main-bg.svg') center/cover no-repeat;
+  padding-bottom: 80px;
+} 
+
+#diamond {
+   width: 15px;
+   height: 15px;
+   background: var(--red);
+   transform: rotate(45deg);
+}

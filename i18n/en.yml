@@ -17,6 +17,17 @@ header:
   news: "News"
   support: "Support"
 
+# Home page
+
+home:
+  introLine1: "DEBIAN IS THE UNIVERSAL OPERATING SYSTEM -AND THE"
+  introLine2: "SHARED WORK OF A COMMUNITY WITHOUT BORDERS"
+
+  introLine3: "Completely free to use, Debian is built and maintained by volunteers"
+  introLine4: "worldwide—open for anyone to contribute, improve, and share."
+
+  latestRelease: "Latest release: {{ .Name }} {{ .Version }}"
+
 # Download page
 
 downloadInstallImageCardHeading:

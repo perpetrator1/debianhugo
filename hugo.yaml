@@ -95,7 +95,6 @@ disableKinds:
   - robotsTXT
   - sitemap
   - RSS
-  - home
 
 pagination:
   disableAliases: false
