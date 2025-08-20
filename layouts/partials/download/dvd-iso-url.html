@@ -1,0 +1,22 @@
+{{/* 
+Inputs:
+  - arch: See data/releases.yml
+  - type: "http", "torrent" (default "http")
+
+Usage:
+  {{ partial "download/dvd-iso-url.html" (dict "arch" "amd64") }}
+*/}}
+
+{{ $arch := .arch }}
+{{ $type := .type | default "http" }}
+{{ $version := site.Data.releases.stable.version }}
+
+{{ $typeDirName := cond (eq $type "http") "iso-dvd" "bt-dvd" }}
+{{ $extension := cond (eq $type "http") "iso" "iso.torrent" }}
+
+{{ if eq $arch nil }}
+  {{ printf "https://cdimage.debian.org/debian-cd/current-live/%s/%s/" $arch $typeDirName }}
+{{ else }}
+  {{/* Example: https://cdimage.debian.org/debian-cd/current/amd64/iso-dvd/debian-13.0.0-amd64-netinst.iso */}}
+  {{ printf "https://cdimage.debian.org/debian-cd/current/%s/%s/debian-%s-%s-DVD-1.%s" $arch $typeDirName $version $arch $extension }}
+{{ end }}

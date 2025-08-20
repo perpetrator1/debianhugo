@@ -31,16 +31,39 @@
       </script>
       <h2>Try Debian before installing (Debian live images)</h2>
       <ul>
+        <h3>HTTP</h3>
         <li>{{ partial "download/live-iso-url" (dict "de" "gnome") }}</li>
         <li>{{ partial "download/live-iso-url" (dict "de" "kde") }}</li>
         <li>{{ partial "download/live-iso-url" (dict "de" "xfce") }}</li>
         <li>{{ partial "download/live-iso-url" }}</li>
+        <h3>Torrent</h3>
+        <li>{{ partial "download/live-iso-url" (dict "de" "gnome" "type" "torrent") }}</li>
+        <li>{{ partial "download/live-iso-url" (dict "de" "kde" "type" "torrent") }}</li>
+        <li>{{ partial "download/live-iso-url" (dict "de" "xfce" "type" "torrent") }}</li>
+        <li>{{ partial "download/live-iso-url" (dict "type" "torrent") }}</li>
       </ul>
       <h2>Download an image to install via the internet (netinst)</h2>
       <ul>
         {{ range .Site.Data.releases.stable.archs }}
           <li>{{ partial "download/netinst-iso-url" (dict "arch" .) }}</li>
         {{ end }}
+      </ul>
+      <h2>Download full images (for DVD/USB)</h2>
+      <ul>
+        <h3>HTTP</h3>
+        {{ range .Site.Data.releases.stable.archs }}
+          <li>{{ partial "download/dvd-iso-url" (dict "arch" .) }}</li>
+        {{ end }}
+        <h3>Torrent</h3>
+        {{ range .Site.Data.releases.stable.archs }}
+          <li>{{ partial "download/dvd-iso-url" (dict "type" "torrent" "arch" .) }}</li>
+        {{ end }}
+      </ul>
+      <h3>Other options</h3>
+      <ul>
+        <li>Cloud: https://cloud.debian.org/images/</li>
+        <li>CD: https://wiki.debian.org/CD</li>
+        <li>Pre-installed: https://wiki.debian.org/pre-installed</li>
       </ul>
     </div>
   </div>
