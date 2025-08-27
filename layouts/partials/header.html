@@ -1,17 +1,33 @@
 <header id="header" class="bg-primary">
-  <div class="container flex space-between items-center">
-    <div>
-      <a href="{{ absLangURL "" }}">
+  <div class="container md:flex md:space-between" id="header-container">
+    <div id="header-left" class="flex space-between items-center px-4">
+      <a href="{{ absLangURL "" }}" class="block">
         <img src="/media/images/logo.png" alt="Debian logo" id="logo" />
       </a>
+      <div id="header-right-toggle-button" class="md:hidden">☰</div>
     </div>
-    <div class="flex gap-2 items-center">
-      <a href="https://bits.debian.org">{{ T "header.about" }}</a>
-      <a href="{{ "/download" | absLangURL }}">{{ T "header.getDebian" }}</a>
-      <a href="https://planet.debian.org">{{ T "header.features" }}</a>
-      <a href="https://planet.debian.org">{{ T "header.contribute" }}</a>
-      <a href="https://planet.debian.org">{{ T "header.news" }}</a>
-      <a href="https://planet.debian.org">{{ T "header.support" }}</a>
+    <div id="header-right" class="flex flex-row-reverse space-between hidden md:block">
+      <div id="header-links-1" class="flex-col gap-1 md:flex md:items-center">
+        <a href="https://bits.debian.org">{{ T "header.blog" }}</a>
+        <a href="https://lists.debian.org">{{ T "header.mailingLists" }}</a>
+        <a href="/events">{{ T "header.events" }}</a>
+        <a href="/resources">{{ T "header.resources" }}</a>
+        <a href="/donations">{{ T "header.donate" }}</a>
+        <div class="space-x-2 hidden md:flex">
+          <a class="header-circle"></a>
+          <a class="header-circle"></a>
+          <a class="header-circle"></a>
+          <a class="header-circle"></a>
+        </div>
+      </div>
+      <div id="header-links-2" class="flex-col md:flex gap-1 md:items-center">
+        <a href="https://bits.debian.org">{{ T "header.about" }}</a>
+        <a href="{{ "/download" | absLangURL }}">{{ T "header.getDebian" }}</a>
+        <a href="https://planet.debian.org">{{ T "header.features" }}</a>
+        <a href="https://planet.debian.org">{{ T "header.contribute" }}</a>
+        <a href="https://planet.debian.org">{{ T "header.news" }}</a>
+        <a href="https://planet.debian.org">{{ T "header.support" }}</a>
+      </div>
     </div>
     <!-- <div class="flex gap-1 items-center">
       <a href="https://bits.debian.org">{{ T "header.blog" }}</a>
@@ -57,4 +73,9 @@
       </script>
     </div> -->
   </div>
+  <script>
+    document.getElementById("header-right-toggle-button").addEventListener("click", () => {
+      document.getElementById("header-right").classList.toggle("hidden");
+    });
+  </script>
 </header>

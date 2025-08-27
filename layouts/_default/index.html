@@ -3,12 +3,12 @@
     <div class="container">
       <center>
         <div>
-          <img src="{{ "media/images/home/main.png" | absURL }}" style="max-width: 700px;" />
-          <div style="margin-top: 50px;line-height: 0.5rem;">
-            <h2>{{ T "home.introLine1" }}</h2>
-            <h2>{{ T "home.introLine2" }}</h2>
+          <img src="{{ "media/images/home/main.png" | absURL }}" id="section-1-image" />
+          <div style="margin-top: 50px;">
+            <h2 style="margin: 0;">{{ T "home.introLine1" }}</h2>
+            <h2 style="margin: 0.5rem 0;">{{ T "home.introLine2" }}</h2>
           </div>
-          <div style="line-height: 0.5rem;margin-top: 2rem;">
+          <div style="margin-top: 2rem;">
             <p>{{ T "home.introLine3" }}</p>
             <p>{{ T "home.introLine4" }}</p>
           </div>
@@ -24,7 +24,7 @@
           </h3>
           <a class="button" style="padding: 10px 80px" href="{{ "/download" | absLangURL }}">Get Debian</a>
         </div>
-        <div class="flex space-between" style="width: 600px">
+        <div class="flex-col md:flex md:space-between" id="section-1-division">
           <div>
             <h3>DEBIAN IS A<br/>FREE OPERATING SYSTEM</h3>
             <a class="button">About the Operating System</a>

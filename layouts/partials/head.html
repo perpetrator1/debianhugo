@@ -24,6 +24,10 @@
 
 <link rel="icon" href="{{ "media/images/favicon.svg" | relURL }}" />
 
+{{ with resources.Get "css/utils.css" }}
+  <link rel="stylesheet" href="{{ .RelPermalink }}" />
+{{ end }}
+
 {{ with resources.Get "css/index.css" }}
   <link rel="stylesheet" href="{{ .RelPermalink }}" />
 {{ end }}

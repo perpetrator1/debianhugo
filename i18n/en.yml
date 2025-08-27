@@ -7,8 +7,10 @@ common:
 
 header:
   blog: "Blog"
-  planet: "Planet"
-  micronews: "Micronews"
+  mailingLists: "Mailing lists"
+  events: "Events"
+  resources: "Resources"
+  donate: "Donate"
 
   about: "About"
   getDebian: "Get Debian"
@@ -20,7 +22,7 @@ header:
 # Home page
 
 home:
-  introLine1: "DEBIAN IS THE UNIVERSAL OPERATING SYSTEM -AND THE"
+  introLine1: "DEBIAN IS THE UNIVERSAL OPERATING SYSTEM - AND THE"
   introLine2: "SHARED WORK OF A COMMUNITY WITHOUT BORDERS"
 
   introLine3: "Completely free to use, Debian is built and maintained by volunteers"

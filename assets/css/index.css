@@ -1,5 +1,6 @@
 :root {
   --red: #f15d69;
+  --header-background-color: #1d2631;
 }
 
 *, :after, :before{
@@ -12,34 +13,11 @@ html, body {
   font-family: Ubuntu;
 }
 
-.flex {
-  display: flex;
-}
-
-.flex-col {
-  flex-direction: column;
-}
-
-.space-between {
-  justify-content: space-between;
-}
-
-.items-center {
-  align-items: center;
-}
-
-.gap-1 {
-  gap: 1rem;
-}
-
-.gap-2 {
-  gap: 2rem;
-}
-
 .container {
   width: 100%;
   margin: 0 auto;
   overflow: hidden;
+  padding: 0 0.5rem;
 }
 
 /* BEGIN colors */
@@ -119,13 +97,13 @@ a.button:active {
 /* BEGIN header */
 
 #header {
-  padding: 15px 0;
+  position: relative;
+  padding: 1rem 0;
   box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
 }
 
 #header #logo {
-  max-width: 150px;
-  margin-right: 1rem;
+  max-width: 130px;
 }
 
 #header a {
@@ -135,6 +113,36 @@ a.button:active {
 
 #header a:hover {
   color: var(--red);
+}
+
+#header-links-1 {
+  font-size: 0.8rem;
+  justify-content: right;
+}
+
+#header-links-1 a {
+  color: #8c8c8c;
+}
+
+.header-circle {
+  width: 1rem;
+  height: 1rem;
+  border-radius: 1rem;
+  background-color: white;
+}
+
+#header-right {
+  position: absolute;
+  top: 80%;
+  left: 0;
+  right: 0;
+  background-color: var(--header-background-color);
+  padding: 1.5rem 2rem;
+}
+
+#header-right-toggle-button {
+  font-size: 3rem;
+  cursor: pointer;
 }
 
 /* END header */
@@ -155,8 +163,39 @@ a.button:active {
   gap: 0.5rem;
 }
 
-@media (min-width: 1200px) {
+@media (min-width: 768px) {
   .container {
-    max-width: 1200px;
+    max-width: 768px;
+    padding: 0;
+  }
+
+  #header {
+    padding: 2rem 0;
+  }
+
+  #header #logo {
+    max-width: 170px;
+  }
+
+  #header-container {
+    align-items: flex-end;
+  }
+
+  #header-right {
+    position: relative;
+    top: 0;
+    padding: 0;
+  }
+
+  #header-links-1 {
+    border-bottom: 1px solid #8c8c8c;
+    margin-bottom: 1.5rem;
+    padding-bottom: 1rem;
+  }
+}
+
+@media (min-width: 900px) {
+  .container {
+    max-width: 900px;
   }
 }
