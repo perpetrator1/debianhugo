@@ -53,14 +53,27 @@ html.secondary-color-scheme {
   color: #000;
 }
 
-.bg-shade-2 {
-  background-color: #687c95;
-  color: #fff;
+.bg-2 {
+  background-color: #47c0f4;
+  color: #000;
 }
 
-.secondary-color-scheme .bg-shade-2 {
+.bg-2 a[href] {
+  color: #000;
+}
+
+.secondary-color-scheme .bg-2 {
   background-color: #fff;
   color: #000;
+}
+
+.secondary-color-scheme .bg-2 a[href] {
+  color: #000;
+}
+
+.bg-3 {
+  background-color: #687c95;
+  color: #fff;
 }
 
 a[href] {
@@ -84,12 +97,21 @@ a.button {
   text-decoration: none;
 }
 
-a.button:hover {
+a.button:hover, a.button:active {
   background: #29b6f6;
 }
 
-a.button:active {
-  background: #29b6f6;
+a.button.long {
+  padding: 10px 80px;
+}
+
+a.button.bg-2 {
+  background: #1d2631;
+  color: #fff;
+}
+
+a.button.bg-2:hover, a.button.bg-2:active {
+  background: #263238;
 }
 
 /* END buttons */
