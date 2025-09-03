@@ -22,7 +22,7 @@
               )
             }}
           </h3>
-          <a class="button long" href="{{ "/download" | absLangURL }}">Get Debian</a>
+          <a class="button bg-2 long" href="{{ "/download" | absLangURL }}">Get Debian</a>
         </div>
         <div class="flex-col md:flex md:space-between" id="section-1-division">
           <div>
@@ -37,7 +37,7 @@
       </center>
     </div>
   </div>
-  <div class="bg-2" style="padding: 4rem 0;">
+  <div class="bg-1" style="padding: 4rem 0;">
     <center>
       <h2>{{ T "home.reasonCardsHeader" }}</h2>
       <div class="reason-cards">
@@ -52,28 +52,40 @@
         <p>{{ T "home.reasonQuote1" }}</p>
         <p>{{ T "home.reasonQuote1Author" (dict "URL" "https://www.reddit.com/r/debian/comments/1500000/why_choose_debian/") | markdownify }}</p>
         <div style="margin: 4rem 0 0;">
-          <a href="/support" class="button long bg-2">{{ T "common.support" }}</a>
+          <a href="/support" class="button long bg-1">{{ T "common.support" }}</a>
         </div>
       </div>
     </center>
   </div>
-  <div class="bg-3" style="padding: 4rem 0;">
+  <div class="bg-2" style="padding: 4rem 0;">
     <center>
       <h2>{{ T "home.whoUsesHeader" }}</h2>
-      <div class="who-uses-cards">
-        {{ range $index := seq 6 }}
-          <div class="who-uses-card">
-            <h3>{{ T (printf "home.whoUsesCard%dHeading" $index) }}</h3>
-            <p>{{ T (printf "home.whoUsesCard%dDescription" $index) }}</p>
-          </div>
-        {{ end }}
+      <div class="relative">
+        <div id="who-uses-cards">
+          {{ range $index := seq 5 }}
+            <div class="who-uses-card">
+              <h3>{{ T (printf "home.whoUsesCard%dHeading" $index) }}</h3>
+              <p>{{ T (printf "home.whoUsesCard%dDescription" $index) }}</p>
+            </div>
+          {{ end }}
+        </div>
+        <div id="who-uses-cards-bg"></div>
       </div>
       <div class="container" style="margin: 4rem 0 0;">
-        <p>{{ T "home.reasonQuote1" }}</p>
-        <p>{{ T "home.reasonQuote1Author" (dict "URL" "https://www.reddit.com/r/debian/comments/1500000/why_choose_debian/") | markdownify }}</p>
-        <div style="margin: 4rem 0 0;">
-          <a href="/support" class="button long bg-2">{{ T "common.support" }}</a>
-        </div>
+        <h3 >{{ T "home.whoUsesQuoteHeading" }}</h3>
+        <p>{{ T "home.whoUsesQuoteDescription" }}</p>
+      </div>
+      <div class="container" style="margin: 4rem 0 0;">
+        <h2>{{ T "home.getInvovled" }}</h2>
+      </div>
+    </center>
+    <div id="get-involved-image-pre"></div>
+  </div>
+  <div class="bg-3 relative" style="padding: 0 0 3rem;">
+    <center>
+      <img src="{{ "media/images/home/get-involved.jpg" | absURL }}" id="get-involved-image" />
+      <div style="margin: 4rem 0;">
+        <a href="/devel/join" class="button long bg-2">{{ T "common.contribute" }}</a>
       </div>
     </center>
   </div>

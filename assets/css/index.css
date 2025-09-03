@@ -43,37 +43,32 @@ html.secondary-color-scheme {
   color: #000;
 }
 
-.bg-shade-1 {
-  background-color: #819cab;
-  color: #000;
-}
-
-.secondary-color-scheme .bg-shade-1 {
-  background-color: #f3f4f6;
-  color: #000;
-}
-
-.bg-2 {
+.bg-1 {
   background-color: #47c0f4;
   color: #000;
 }
 
-.bg-2 a[href] {
+.bg-1 a[href] {
   color: #000;
 }
 
-.secondary-color-scheme .bg-2 {
+.secondary-color-scheme .bg-1 {
   background-color: #fff;
   color: #000;
 }
 
-.secondary-color-scheme .bg-2 a[href] {
+.secondary-color-scheme .bg-1 a[href] {
+  color: #000;
+}
+
+.bg-2 {
+  background-color: #8FA9B8;
   color: #000;
 }
 
 .bg-3 {
-  background-color: #687c95;
-  color: #fff;
+  background-color: #0E4A64;
+  color: #000;
 }
 
 a[href] {
@@ -105,13 +100,22 @@ a.button.long {
   padding: 10px 80px;
 }
 
-a.button.bg-2 {
+a.button.bg-1 {
   background: #1d2631;
   color: #fff;
 }
 
-a.button.bg-2:hover, a.button.bg-2:active {
+a.button.bg-1:hover, a.button.bg-1:active {
   background: #263238;
+}
+
+a.button.bg-2 {
+  background: #F15D69;
+  color: #fff;
+}
+
+a.button.bg-2:hover, a.button.bg-2:active {
+  background: #D83745;
 }
 
 /* END buttons */

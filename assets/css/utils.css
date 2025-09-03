@@ -50,6 +50,10 @@
   position: absolute;
 }
 
+.relative {
+  position: relative;
+}
+
 @media (min-width: 768px) {
   .md\:block {
     display: block;

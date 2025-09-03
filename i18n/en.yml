@@ -4,6 +4,7 @@ common:
   development: "Development"
   support: "Support"
   followUs: "Follow us"
+  contribute: "Contribute"
 
 header:
   blog: "Blog"
@@ -63,20 +64,22 @@ home:
   whoUsesCard2Heading: "COMPUTER SCIENTISTS & ENGINEERS"
   whoUsesCard2Description: "Debian is a Linux-based operating system for a wide range of devices including laptops, desktops and servers. We provide a reasonable default configuration for every package as well as regular security updates during the packages' lifetimes. "
   
-  whoUsesCard3Heading: "Debian has Extensive Hardware Support"
+  whoUsesCard3Heading: "EDUCATIONAL INSTITUTIONS"
   whoUsesCard3Description: "Most hardware is supported by the Linux kernel which means that Debian will support it as well. Proprietary drivers for hardware are available if necessary. "
 
-  whoUsesCard4Heading: "Debian offers a Flexible Installer"
+  whoUsesCard4Heading: "BUSINESS OWNERS AND ENTERPRISES"
   whoUsesCard4Description: "Our Live CD is for everyone who wants to give Debian a try before installing it. It also includes the Calamares installer which makes it easy to install Debian from the live system. More experienced users can use the Debian installer with more options for fine-tuning, including the possibility to use an automated network installation tool."
 
-  whoUsesCard5Heading: "Debian Provides Smooth Upgrades"
+  whoUsesCard5Heading: "NON PROFIT ORGANIZATIONS"
   whoUsesCard5Description: "It's easy to keep our operating system up-to-date, whether you want to upgrade to a completely new release or just update a single package. "
 
-  reasonCard6Heading: "Debian is the Base for Other Distros"
-  reasonCard6Description: "Many popular Linux distributions, like Ubuntu, Knoppix, PureOS or Tails, are based on Debian. We provide all the tools needed for anyone to extend the Debian archive with their own packages."
+  whoUsesCard6Heading: "GOVERNMENT ORGANIZATIONS"
+  whoUsesCard6Description: "Many popular Linux distributions, like Ubuntu, Knoppix, PureOS or Tails, are based on Debian. We provide all the tools needed for anyone to extend the Debian archive with their own packages."
 
-  reasonCard7Heading: "The Debian Project is a Community"
-  reasonCard7Description: "Everyone can join the Debian community—no developer or sysadmin experience required. Debian has a democratic governance structure where all members have equal rights, preventing control by any single company. Our developers span over 60 countries, and Debian is available in many languages."
+  whoUsesQuoteHeading: "Did you know that the International Space Station (ISS) uses Debian GNU/Linux?"
+  whoUsesQuoteDescription: "ISS uses Debian GNU/Linux for its onboard laptops. The stability, reliability and control of the operating system made it suitable for ISS operations."
+
+  getInvovled: "GET INVOLVED!"
 
 # Download page
 
