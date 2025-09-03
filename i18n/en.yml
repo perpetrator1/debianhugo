@@ -5,6 +5,7 @@ common:
   support: "Support"
   followUs: "Follow us"
   contribute: "Contribute"
+  features: "Features"
 
 header:
   blog: "Blog"
@@ -49,7 +50,7 @@ home:
 
   latestRelease: "Latest release: {{ .Name }} {{ .Version }}"
 
-  reasonCardsHeader: "7 reasons to use Debian"
+  reasonCardsHeader: "7 REASONS TO USE DEBIAN"
 
   reasonCard1Heading: "Debian is Free Software"
   reasonCard1Description: "Debian is made up of free and open source software and will always be 100% free. Free for anyone to use, modify, and distribute. This is our main promise to our users. It's also free of cost. "
@@ -75,7 +76,7 @@ home:
   reasonQuote1: "\"For me it's the perfect level of ease of use and stability. I've used various different distributions over the years but Debian is the only one that just works.\""
   reasonQuote1Author: "— [NorhamsFinest on Reddit]({{ .URL }})"
 
-  whoUsesHeader: "Who uses Debian?"
+  whoUsesHeader: "WHO USES DEBIAN?"
   whoUsesCard1Heading: "STUDENTS & YOUNG PROFESSIONALS"
   whoUsesCardDescription: "Debian is made up of free and open source software and will always be 100% free. Free for anyone to use, modify, and distribute. This is our main promise to our users. It's also free of cost. "
 
@@ -94,10 +95,17 @@ home:
   whoUsesCard6Heading: "GOVERNMENT ORGANIZATIONS"
   whoUsesCard6Description: "Many popular Linux distributions, like Ubuntu, Knoppix, PureOS or Tails, are based on Debian. We provide all the tools needed for anyone to extend the Debian archive with their own packages."
 
+  whoUsesDescription: "Debian is used by organizations of all sizes and by thousands of individuals. Visit our ‘Who’s Using Debian?’ page to see educational, commercial, non-profit, and government organizations sharing how and why they use Debian."
+  seeFullListHere: "See Full List Here"
+
   whoUsesQuoteHeading: "Did you know that the International Space Station (ISS) uses Debian GNU/Linux?"
   whoUsesQuoteDescription: "ISS uses Debian GNU/Linux for its onboard laptops. The stability, reliability and control of the operating system made it suitable for ISS operations."
 
   getInvovled: "GET INVOLVED!"
+
+  contributeCard1Heading: "Contribute to the Operating System Development"
+  contributeCard2Heading: "Contribute to the Debian Project Without Code" 
+  contributeCard3Heading: "How to Join the Debian Community"
 
 # Download page
 

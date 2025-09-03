@@ -33,16 +33,6 @@ html.secondary-color-scheme {
   color-scheme: light;
 }
 
-.bg-primary {
-  background-color: #1d2631;
-  color: #fff;
-}
-
-.secondary-color-scheme .bg-primary {
-  background-color: #a8c2d1;
-  color: #000;
-}
-
 .bg-1 {
   background-color: #47c0f4;
   color: #000;
@@ -53,7 +43,7 @@ html.secondary-color-scheme {
 }
 
 .secondary-color-scheme .bg-1 {
-  background-color: #fff;
+  background-color: #BAE9FD;
   color: #000;
 }
 
@@ -66,8 +56,18 @@ html.secondary-color-scheme {
   color: #000;
 }
 
+.secondary-color-scheme .bg-2 {
+  background-color: #fff;
+  color: #000;
+}
+
 .bg-3 {
   background-color: #0E4A64;
+  color: #000;
+}
+
+.secondary-color-scheme .bg-3 {
+  background-color: #8FA9B8;
   color: #000;
 }
 
@@ -98,7 +98,7 @@ a.button.long {
 
 a.button.bg-1 {
   background: #1d2631;
-  color: #fff;
+  color: #fff !important;
 }
 
 a.button.bg-1:hover, a.button.bg-1:active {
@@ -121,7 +121,7 @@ a.button.bg-2:hover, a.button.bg-2:active {
 #header {
   position: relative;
   padding: 1rem 0;
-  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  background-color: var(--header-background-color);
 }
 
 #header #logo {
@@ -158,13 +158,14 @@ a.button.bg-2:hover, a.button.bg-2:active {
   top: 80%;
   left: 0;
   right: 0;
-  background-color: var(--header-background-color);
   padding: 1.5rem 2rem;
+  background-color: var(--header-background-color);
 }
 
 #header-right-toggle-button {
   font-size: 3rem;
   cursor: pointer;
+  color: #fff;
 }
 
 /* END header */
@@ -175,12 +176,13 @@ a.button.bg-2:hover, a.button.bg-2:active {
 
 #footer {
   padding: 10px 20px 80px;
-  background-color: #1d2631;
+  background-color: var(--header-background-color);
 }
 
 #footer h4 {
   font-size: 1.2rem;
   margin-bottom: 0.7rem;
+  color: #fff;
 }
 
 #footer .footer-links {
