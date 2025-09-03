@@ -1,41 +1,79 @@
-<footer class="bg-primary" id="footer">
-  <div class="container flex space-between">
+<footer id="footer">
+  <div class="container md:flex space-between">
+    <div style="text-align: center;">
+      <h4><img src="/media/images/favicon.svg" alt="Debian swirl" height="70" /></h4>
+      <select onchange="location.href = this.value">
+        {{ $translations := slice }}
+
+        {{ range .AllTranslations }}
+          {{ $translations = $translations | append (dict
+            "lang" .Lang
+            "url" .RelPermalink
+            "name" .Language.LanguageName
+            "isCurrent" (eq $.Lang .Lang)
+          ) }}
+        {{ end }}
+
+        {{ range sort $translations "name" }}
+          <option value="{{ .url }}" {{ if .isCurrent }}selected{{ end }}>
+            {{ .name }}
+          </option>
+        {{ end }}
+      </select>
+      <a class="button" id="toggle-color-scheme" style="margin: 0.5rem;">🌕</a>
+      <script>
+        (function() {
+          const toggler = document.getElementById("toggle-color-scheme");
+          toggler.addEventListener("click", () => {
+            const html = document.documentElement;
+            html.classList.toggle('secondary-color-scheme');
+            if (html.className.includes("secondary-color-scheme")) {
+              toggler.innerText = "🌑";
+            } else {
+              toggler.innerText = "🌕";
+            }
+          })
+
+          const doesSystemPrefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+          if (!doesSystemPrefersDark) {
+            document.documentElement.classList.add("secondary-color-scheme");
+          }
+        })();
+      </script>
+    </div>
     <div>
       <h4>{{ T "common.community" }}</h4>
       <div class="flex flex-col footer-links">
-        <a>News</a>
-        <a>Events</a>
-        <a>Wiki</a>
-        <a>About</a>
+        <a href="/news">{{ T "footer.news" }}</a>
+        <a href="/events">{{ T "footer.events" }}</a>
+        <a href="https://wiki.debian.org">{{ T "footer.wiki" }}</a>
+        <a href="/about">{{ T "footer.about" }}</a>
       </div>
     </div>
     <div>
       <h4>{{ T "common.development" }}</h4>
       <div class="flex flex-col footer-links">
-        <a>Developer's corner</a>
-        <a>Debian packages</a>
-        <a>Pure blends</a>
-        <a>Bug reports</a>
-        <a>GitLab</a>
+        <a href="/devel">{{ T "footer.developersCorner" }}</a>
+        <a href="https://packages.debian.org">{{ T "footer.debianPackages" }}</a>
+        <a href="https://bugs.debian.org">{{ T "footer.bugReports" }}</a>
+        <a href="https://salsa.debian.org">{{ T "footer.gitLab" }}</a>
       </div>
     </div>
     <div>
       <h4>{{ T "common.support" }}</h4>
       <div class="flex flex-col footer-links">
-        <a>Support</a>
-        <a>Security information</a>
-        <a>Documentation</a>
-        <a>Mailing lists</a>
+        <a href="/support">{{ T "footer.support" }}</a>
+        <a href="/security">{{ T "footer.securityInformation" }}</a>
+        <a href="/doc">{{ T "footer.documentation" }}</a>
+        <a href="https://lists.debian.org">{{ T "footer.mailingLists" }}</a>
       </div>
     </div>
     <div>
       <h4>{{ i18n "common.followUs" }}</h4>
       <div class="flex flex-col footer-links">
-        <a>Blog</a>
-        <a>Mastodon</a>
-        <a>Micronews</a>
-        <a>Planet</a>
-        <a>LinkedIn</a>
+        <a href="https://bits.debian.org">{{ T "footer.blog" }}</a>
+        <a href="https://micronews.debian.org">{{ T "footer.micronews" }}</a>
+        <a href="https://planet.debian.org">{{ T "footer.planet" }}</a>
       </div>
     </div>
   </div>

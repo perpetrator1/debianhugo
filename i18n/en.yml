@@ -20,6 +20,24 @@ header:
   news: "News"
   support: "Support"
 
+footer:
+  news: "News"
+  events: "Events"
+  wiki: "Wiki"
+  about: "About"
+  developersCorner: "Developer's corner"
+  debianPackages: "Debian packages"
+  pureBlends: "Pure blends"
+  bugReports: "Bug reports"
+  gitLab: "GitLab"
+  support: "Support"
+  securityInformation: "Security information"
+  documentation: "Documentation"
+  mailingLists: "Mailing lists"
+  blog: "Blog"
+  micronews: "Micronews"
+  planet: "Planet"
+
 # Home page
 
 home:

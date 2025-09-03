@@ -71,10 +71,6 @@ html.secondary-color-scheme {
   color: #000;
 }
 
-a[href] {
-  color: #fff;
-}
-
 /* END colors */
 
 /* BEGIN buttons */
@@ -178,15 +174,22 @@ a.button.bg-2:hover, a.button.bg-2:active {
 }
 
 #footer {
-  padding: 40px 0 80px;
+  padding: 10px 20px 80px;
+  background-color: #1d2631;
 }
 
 #footer h4 {
   font-size: 1.2rem;
+  margin-bottom: 0.7rem;
 }
 
 #footer .footer-links {
   gap: 0.5rem;
+}
+
+#footer a[href] {
+  color: #fff;
+  text-decoration: none;
 }
 
 @media (min-width: 768px) {
@@ -217,6 +220,10 @@ a.button.bg-2:hover, a.button.bg-2:active {
     border-bottom: 1px solid #8c8c8c;
     margin-bottom: 1.5rem;
     padding-bottom: 1rem;
+  }
+
+  #footer h4 {
+    margin-bottom: 1rem;
   }
 }
 
