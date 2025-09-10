@@ -2,15 +2,15 @@
   <div id="home-bg">
     <div class="container">
       <center>
-        <div>
+        <div style="margin-top: 2rem;">
           <img src="{{ "media/images/home/main.png" | absURL }}" id="section-1-image" />
           <div style="margin-top: 50px;">
             <h2 style="margin: 0;">{{ T "home.introLine1" }}</h2>
             <h2 style="margin: 0.5rem 0;">{{ T "home.introLine2" }}</h2>
           </div>
           <div style="margin-top: 2rem;">
-            <p>{{ T "home.introLine3" }}</p>
-            <p>{{ T "home.introLine4" }}</p>
+            <p style="margin-bottom: 0rem;">{{ T "home.introLine3" }}</p>
+            <p style="margin-top: 0.2rem;">{{ T "home.introLine4" }}</p>
           </div>
         </div>
         <div style="margin: 10rem 0;">
@@ -26,12 +26,12 @@
         </div>
         <div class="flex-col md:flex md:space-between" id="section-1-division">
           <div>
-            <h3>DEBIAN IS A<br/>FREE OPERATING SYSTEM</h3>
-            <a class="button">About the Operating System</a>
+            <h3>{{ T "home.aboutOsHeader" | safeHTML }}</h3>
+            <a class="button" style="width: 270px;">{{ T "home.aboutOsButton" }}</a>
           </div>
           <div>
-            <h3>DEBIAN IS A<br/>COMMUNITY OF PEOPLE</h3>
-            <a class="button">About the Community</a>
+            <h3>{{ T "home.aboutCommunityHeader" | safeHTML }}</h3>
+            <a class="button" style="width: 270px;">{{ T "home.aboutCommunityButton" }}</a>
           </div>
         </div>
       </center>
@@ -40,7 +40,7 @@
   <div class="bg-1" style="padding: 4rem 0;">
     <center>
       <h2>{{ T "home.reasonCardsHeader" }}</h2>
-      <div class="reason-cards">
+      <div id="reason-cards">
         {{ range $index := seq 7 }}
           <div class="reason-card">
             <h3>{{ T (printf "home.reasonCard%dHeading" $index) }}</h3>
@@ -72,7 +72,7 @@
             </div>
           {{ end }}
         </div>
-        <div id="who-uses-cards-bg"></div>
+        <div id="who-uses-cards-bg" class="container"></div>
       </div>
       <div class="container" style="margin: 4rem 0 0;">
         <p>{{ T "home.whoUsesDescription" }}</p>
@@ -110,5 +110,8 @@
 {{ define "head-end" }}
   {{ with resources.Get "css/home.css" }}
     <link rel="stylesheet" href="{{ .RelPermalink }}" async />
+  {{ end }}
+  {{ with resources.Get "js/home.js" }}
+    <script src="{{ .RelPermalink }}" defer></script>
   {{ end }}
 {{ end }}

@@ -146,11 +146,9 @@ a.button.bg-2:hover, a.button.bg-2:active {
   color: #8c8c8c;
 }
 
-.header-circle {
+#header-accessibility-icon {
   width: 1rem;
   height: 1rem;
-  border-radius: 1rem;
-  background-color: white;
 }
 
 #header-right {

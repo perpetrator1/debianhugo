@@ -50,6 +50,12 @@ home:
 
   latestRelease: "Latest release: {{ .Name }} {{ .Version }}"
 
+  aboutOsHeader: "DEBIAN IS A FREE <br/> OPERATING SYSTEM"
+  aboutOsButton: "About the Operating System"
+
+  aboutCommunityHeader: "DEBIAN IS A <br/> COMMUNITY OF PEOPLE"
+  aboutCommunityButton: "About the Community"
+
   reasonCardsHeader: "7 REASONS TO USE DEBIAN"
 
   reasonCard1Heading: "Debian is Free Software"
