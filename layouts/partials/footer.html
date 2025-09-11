@@ -20,25 +20,22 @@
           </option>
         {{ end }}
       </select>
-      <a class="button" id="toggle-color-scheme" style="margin: 0.5rem;">🌕</a>
+      <select id="color-scheme-select">
+        <option value="light">🌕 Light</option>
+        <option value="dark">🌑 Dark</option>
+      </select>
       <script>
-        (function() {
-          const toggler = document.getElementById("toggle-color-scheme");
-          toggler.addEventListener("click", () => {
-            const html = document.documentElement;
-            html.classList.toggle('secondary-color-scheme');
-            if (html.className.includes("secondary-color-scheme")) {
-              toggler.innerText = "🌑";
-            } else {
-              toggler.innerText = "🌕";
-            }
-          })
+        const selector = document.getElementById("color-scheme-select");
+        const html = document.documentElement;
+        
+        selector.addEventListener("change", () => {
+          html.classList.toggle('secondary-color-scheme', selector.value === 'light');
+        });
 
-          const doesSystemPrefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
-          if (!doesSystemPrefersDark) {
-            document.documentElement.classList.add("secondary-color-scheme");
-          }
-        })();
+        // Initialize based on system preference
+        const doesSystemPrefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+        selector.value = doesSystemPrefersDark ? 'dark' : 'light';
+        html.classList.toggle('secondary-color-scheme', !doesSystemPrefersDark);
       </script>
     </div>
     <div>
