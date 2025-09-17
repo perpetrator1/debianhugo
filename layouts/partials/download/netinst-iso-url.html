@@ -1,17 +1,22 @@
-{{/* 
+{{- /* 
 Inputs:
   - arch: See data/releases.yml
 
 Usage:
   {{ partial "download/netinst-iso-url.html" (dict "arch" "amd64") }}
-*/}}
+*/ -}}
 
-{{ $arch := .arch }}
-{{ $version := site.Data.releases.stable.version }}
+{{- $arch := .arch -}}
+{{- $type := .type | default "http" -}}
+{{- $dirIndex := .dirIndex -}}
 
-{{ if eq $arch nil }}
-  {{ printf "https://cdimage.debian.org/debian-cd/current-live/%s/iso-hybrid/" $arch }}
-{{ else }}
-  {{/* Example: https://cdimage.debian.org/debian-cd/current/amd64/iso-cd/debian-13.0.0-amd64-netinst.iso */}}
-  {{ printf "https://cdimage.debian.org/debian-cd/current/%s/iso-cd/debian-%s-%s-netinst.iso" $arch $version $arch }}
-{{ end }}
+{{- $version := site.Data.releases.stable.version -}}
+{{- $typeDirName := cond (eq $type "http") "iso-cd" "bt-cd" -}}
+{{- $extension := cond (eq $type "http") "iso" "iso.torrent" -}}
+
+{{- if not (eq $dirIndex nil) -}}
+  {{- printf "https://cdimage.debian.org/debian-cd/current/%s/%s/" $arch $typeDirName -}}
+{{- else -}}
+  {{- /* Example: https://cdimage.debian.org/debian-cd/current/amd64/iso-cd/debian-13.0.0-amd64-netinst.iso */ -}}
+  {{- printf "https://cdimage.debian.org/debian-cd/current/%s/%s/debian-%s-%s-netinst.%s" $arch $typeDirName $version $arch $extension -}}
+{{- end -}}

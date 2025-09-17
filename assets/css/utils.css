@@ -49,6 +49,10 @@
   margin-top: 2rem;
 }
 
+.mt-3 {
+  margin-top: 3rem;
+}
+
 .space-x-2 > :not(:last-child) {
   margin-right: 0.5rem;
 }

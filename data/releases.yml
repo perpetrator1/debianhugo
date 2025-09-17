@@ -7,7 +7,7 @@ codenames:
 stable:
   codename: "trixie"
   name: "Trixie"
-  version: "13.0.0"
+  version: "13.1.0"
 
   archs:
     - amd64

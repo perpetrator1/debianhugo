@@ -131,3 +131,7 @@ download:
 
   download: "Download"
   downloadTorrent: "Download torrent"
+
+  netinstHeader: "SMALL NETINSTALL IMAGE"
+  netinstDescription: "A small image that can be written to a USB drive or CD. You will need internet during installation."
+  netinstDescription2: "Available for many architectures"
