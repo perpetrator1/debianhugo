@@ -161,12 +161,6 @@ a.button.bg-2:hover, a.button.bg-2:active {
   background-color: var(--header-background-color);
 }
 
-#header-right-toggle-button {
-  font-size: 3rem;
-  cursor: pointer;
-  color: #fff;
-}
-
 /* END header */
 
 #content{
