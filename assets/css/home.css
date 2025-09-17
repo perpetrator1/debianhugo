@@ -4,13 +4,6 @@
   color: #fff;
 } 
 
-#diamond {
-   width: 15px;
-   height: 15px;
-   background: var(--red);
-   transform: rotate(45deg);
-}
-
 #section-1-image {
   max-width: 100%;
 }

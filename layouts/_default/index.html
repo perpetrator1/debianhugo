@@ -1,3 +1,12 @@
+{{ define "head-end" }}
+  {{ with resources.Get "css/home.css" }}
+    <link rel="stylesheet" href="{{ .RelPermalink }}" async />
+  {{ end }}
+  {{ with resources.Get "js/home.js" }}
+    <script src="{{ .RelPermalink }}" defer></script>
+  {{ end }}
+{{ end }}
+
 {{ define "main" }}
   <div id="home-bg">
     <div class="container">
@@ -14,7 +23,7 @@
           </div>
         </div>
         <div style="margin: 10rem 0;">
-          <div id="diamond"></div>
+          <div class="diamond"></div>
           <h3 style="margin: 10px 0 30px;padding: 10px 0;">
             {{ 
               T "home.latestRelease" (
@@ -105,13 +114,4 @@
       </div>
     </center>
   </div>
-{{ end }}
-
-{{ define "head-end" }}
-  {{ with resources.Get "css/home.css" }}
-    <link rel="stylesheet" href="{{ .RelPermalink }}" async />
-  {{ end }}
-  {{ with resources.Get "js/home.js" }}
-    <script src="{{ .RelPermalink }}" defer></script>
-  {{ end }}
 {{ end }}

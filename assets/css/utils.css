@@ -37,6 +37,18 @@
   gap: 2rem;
 }
 
+.gap-3 {
+  gap: 3rem;
+}
+
+.mt-1 {
+  margin-top: 1rem;
+}
+
+.mt-2 {
+  margin-top: 2rem;
+}
+
 .space-x-2 > :not(:last-child) {
   margin-right: 0.5rem;
 }
@@ -83,6 +95,14 @@
 
   .md\:gap-2 {
     gap: 2rem;
+  }
+
+  .md\:gap-3 {
+    gap: 3rem;
+  }
+
+  .md\:mt-2 {
+    margin-top: 2rem;
   }
 
   .md\:hidden {

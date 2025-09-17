@@ -1,70 +1,111 @@
+{{ define "head-end" }}
+  {{ with resources.Get "css/download.css" }}
+    <link rel="stylesheet" href="{{ .RelPermalink }}" async />
+  {{ end }}
+{{ end }}
+
 {{ define "main" }}
   <div id="content" class="bg-1">
     <div class="container">
-      <select id="mirror-select">
-        {{ range $index, $mirror := .Site.Data.releases.mirrors }}
-          {{ if eq $index 0 }}
-            <option value="{{ .url }}" selected>{{ .country | title }} - {{ .url }}</option>
-          {{ else }}
-            <option value="{{ .url }}">{{ .country | title }} - {{ .url }}</option>
-          {{ end }}
+      <center style="margin: 6rem 0;">
+        <div class="diamond" style="margin-bottom: 3rem;"></div>
+        <h2>{{ T "download.liveHeader" }}</h2>
+        <p style="max-width: 700px;">{{ T "download.liveDescription" }}</p>
+        <p style="margin-top: 3rem;">{{ T "download.liveDescription2" }}</p>
+      </center>
+      <div class="flex-col" style="gap: 5rem;">
+        {{ $des := slice
+          (dict "key" "gnome" "img" "media/images/download/live-gnome.png" "header" "download.liveGnomeHeader" "desc" "download.liveGnomeDescription" "alt" "GNOME")
+          (dict "key" "kde" "img" "media/images/download/live-gnome.png" "header" "download.liveKdeHeader" "desc" "download.liveKdeDescription" "alt" "KDE")
+          (dict "key" "xfce" "img" "media/images/download/live-gnome.png" "header" "download.liveXfceHeader" "desc" "download.liveXfceDescription" "alt" "XFCE")
+        }}
+        {{ range $de := $des }}
+          {{ $screenshotUrl := $de.img | absURL }}
+          <div class="flex-col md:flex gap-2 md:gap-3">
+            <div class="live-screenshot-container" style="box-shadow: 0 0 10px 0 #000;">
+              <a href="{{ $screenshotUrl }}" target="_blank">
+                <img src="{{ $screenshotUrl }}" alt="{{ $de.alt }}" style="width: 100%; height: 100%; object-fit: cover;" />
+              </a>
+            </div>
+            <div class="flex-col space-between">
+              <div>
+                <h2 style="margin: 0;">{{ T $de.header }}</h2>
+                <p>{{ T $de.desc }}</p>
+              </div>
+              <div class="flex gap-1 live-item-actions pb-4 md:mt-2">
+                <a class="button bg-1" href="{{- partial "download/live-iso-url" (dict "de" $de.key) -}}">{{ T "download.download" }}</a>
+                <a class="button bg-1" href="{{- partial "download/live-iso-url" (dict "de" $de.key "type" "torrent") -}}">{{ T "download.downloadTorrent" }}</a>
+              </div>
+            </div>
+          </div>
         {{ end }}
-      </select>
-      <script>
-        function changeMirrorHost(inputUrl, mirrorUrl) {
-          const afterThirdSlash = inputUrl.match(/^https?:\/\/[^\/]+(\/.*)$/)[1]
-
-          // Most URLs are like https://cdimage.debian.org/debian-cd/current/amd64
-          // But there are also http://debian-cd.repulsive.eu/current/amd64
-          // mirrorUrl would be pointing to contents of debian-cd/
-          // whether or not that's in root or subdirectory of the domain
-          const path = afterThirdSlash.replace("debian-cd/", "")
-
-          return mirrorUrl + path
-        }
-
-        document.getElementById("mirror-select").addEventListener("change", event => {
-          document.querySelectorAll("li").forEach(li => {
-            li.innerText = changeMirrorHost(li.innerText, event.target.value)
-          })
-        })
-      </script>
-      <h2>Try Debian before installing (Debian live images)</h2>
-      <ul>
-        <h3>HTTP</h3>
-        <li>{{ partial "download/live-iso-url" (dict "de" "gnome") }}</li>
-        <li>{{ partial "download/live-iso-url" (dict "de" "kde") }}</li>
-        <li>{{ partial "download/live-iso-url" (dict "de" "xfce") }}</li>
-        <li>{{ partial "download/live-iso-url" }}</li>
-        <h3>Torrent</h3>
-        <li>{{ partial "download/live-iso-url" (dict "de" "gnome" "type" "torrent") }}</li>
-        <li>{{ partial "download/live-iso-url" (dict "de" "kde" "type" "torrent") }}</li>
-        <li>{{ partial "download/live-iso-url" (dict "de" "xfce" "type" "torrent") }}</li>
-        <li>{{ partial "download/live-iso-url" (dict "type" "torrent") }}</li>
-      </ul>
-      <h2>Download an image to install via the internet (netinst)</h2>
-      <ul>
-        {{ range .Site.Data.releases.stable.archs }}
-          <li>{{ partial "download/netinst-iso-url" (dict "arch" .) }}</li>
-        {{ end }}
-      </ul>
-      <h2>Download full images (for DVD/USB)</h2>
-      <ul>
-        <h3>HTTP</h3>
-        {{ range .Site.Data.releases.stable.archs }}
-          <li>{{ partial "download/dvd-iso-url" (dict "arch" .) }}</li>
-        {{ end }}
-        <h3>Torrent</h3>
-        {{ range .Site.Data.releases.stable.archs }}
-          <li>{{ partial "download/dvd-iso-url" (dict "type" "torrent" "arch" .) }}</li>
-        {{ end }}
-      </ul>
-      <h3>Other options</h3>
-      <ul>
-        <li>Cloud: https://cloud.debian.org/images/</li>
-        <li>CD: https://wiki.debian.org/CD</li>
-        <li>Pre-installed: https://wiki.debian.org/pre-installed</li>
-      </ul>
+      </div>
     </div>
+  </div>
+  <div>
+    <select id="mirror-select">
+      {{ range $index, $mirror := .Site.Data.releases.mirrors }}
+        {{ if eq $index 0 }}
+          <option value="{{ .url }}" selected>{{ .country | title }} - {{ .url }}</option>
+        {{ else }}
+          <option value="{{ .url }}">{{ .country | title }} - {{ .url }}</option>
+        {{ end }}
+      {{ end }}
+    </select>
+    <script>
+      function changeMirrorHost(inputUrl, mirrorUrl) {
+        const afterThirdSlash = inputUrl.match(/^https?:\/\/[^\/]+(\/.*)$/)[1]
+
+        // Most URLs are like https://cdimage.debian.org/debian-cd/current/amd64
+        // But there are also http://debian-cd.repulsive.eu/current/amd64
+        // mirrorUrl would be pointing to contents of debian-cd/
+        // whether or not that's in root or subdirectory of the domain
+        const path = afterThirdSlash.replace("debian-cd/", "")
+
+        return mirrorUrl + path
+      }
+
+      document.getElementById("mirror-select").addEventListener("change", event => {
+        document.querySelectorAll("li").forEach(li => {
+          li.innerText = changeMirrorHost(li.innerText, event.target.value)
+        })
+      })
+    </script>
+    <h2>Try Debian before installing (Debian live images)</h2>
+    <ul>
+      <h3>HTTP</h3>
+      <li>{{ partial "download/live-iso-url" (dict "de" "gnome") }}</li>
+      <li>{{ partial "download/live-iso-url" (dict "de" "kde") }}</li>
+      <li>{{ partial "download/live-iso-url" (dict "de" "xfce") }}</li>
+      <li>{{ partial "download/live-iso-url" }}</li>
+      <h3>Torrent</h3>
+      <li>{{ partial "download/live-iso-url" (dict "de" "gnome" "type" "torrent") }}</li>
+      <li>{{ partial "download/live-iso-url" (dict "de" "kde" "type" "torrent") }}</li>
+      <li>{{ partial "download/live-iso-url" (dict "de" "xfce" "type" "torrent") }}</li>
+      <li>{{ partial "download/live-iso-url" (dict "type" "torrent") }}</li>
+    </ul>
+    <h2>Download an image to install via the internet (netinst)</h2>
+    <ul>
+      {{ range .Site.Data.releases.stable.archs }}
+        <li>{{ partial "download/netinst-iso-url" (dict "arch" .) }}</li>
+      {{ end }}
+    </ul>
+    <h2>Download full images (for DVD/USB)</h2>
+    <ul>
+      <h3>HTTP</h3>
+      {{ range .Site.Data.releases.stable.archs }}
+        <li>{{ partial "download/dvd-iso-url" (dict "arch" .) }}</li>
+      {{ end }}
+      <h3>Torrent</h3>
+      {{ range .Site.Data.releases.stable.archs }}
+        <li>{{ partial "download/dvd-iso-url" (dict "type" "torrent" "arch" .) }}</li>
+      {{ end }}
+    </ul>
+    <h3>Other options</h3>
+    <ul>
+      <li>Cloud: https://cloud.debian.org/images/</li>
+      <li>CD: https://wiki.debian.org/CD</li>
+      <li>Pre-installed: https://wiki.debian.org/pre-installed</li>
+    </ul>
   </div>
 {{ end }}

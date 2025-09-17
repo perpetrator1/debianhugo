@@ -115,63 +115,19 @@ home:
 
 # Download page
 
-downloadInstallImageCardHeading:
-  other: "Installation images"
+download:
+  liveHeader: "TRY DEBIAN BEFORE INSTALLING"
+  liveDescription: "A live install image contains a Debian system that can boot without modifying any files on the hard drive and also allows installation of Debian from the contents of the image. The live images contain the end-user-friendly Calamares Installer."
+  liveDescription2: "Only available for 64-bit PC"
 
-downloadInstallImageCardDescription:
-  other: "Bootable images for installing the Debian operating system. They offer a user-friendly installation experience, accommodating a wide range of hardware configurations."
+  liveGnomeHeader: "GNOME"
+  liveGnomeDescription: "Comes with the GNOME desktop environment. It is one of the most popular desktop environments used by many people around the world."
 
-downloadInstallImageCardPositives1:
-  other: "Supports various hardware and architectures, including Intel/AMD 64-bit, ARMv7+, mips64el, ppc64el and riscv64."
+  liveKdeHeader: "KDE"
+  liveKdeDescription: "Comes with the KDE desktop environment. It is a powerful and feature-rich desktop environment."
 
-downloadInstallImageCardPositives2:
-  other: "Customize the installation to your needs with package selection and partitioning."
+  liveXfceHeader: "XFCE"
+  liveXfceDescription: "Comes with the XFCE desktop environment. It is lightweight and faster than other desktop environments."
 
-downloadLiveImageCardHeading:
-  other: "Debian live"
-
-downloadLiveImageCardDescription:
-  other: "Try out Debian by booting a live system from a USB flash drive or also by CD and DVD without installing any files to your device."
-
-downloadLiveImageCardPositives1:
-  other: "Comes with several choice of desktop environments (GNOME, KDE, Cinnamon, Xfce)."
-
-downloadLiveImageCardPositives2:
-  other: "Includes the end user friendly Calamares installer."
-
-downloadLiveImageCardPositives3:
-  other: "Great for testing and troubleshooting."
-
-downloadLiveImageCardNegatives1:
-  other: "Only available for Intel/AMD 64-bit!"
-
-downloadCloudImageCardHeading:
-  other: "Cloud images"
-
-downloadCloudImageCardDescription:
-  other: "Dedicated images for cloud environments, providing a seamless experience on various cloud platforms."
-
-downloadCloudImageCardPositives1:
-  other: "Pre-configured for cloud platforms."
-
-downloadCloudImageCardPositives2:
-  other: "Quick deployment and scaling."
-
-downloadCloudImageCardPositives3:
-  other: "Secure and efficient."
-
-downloadInstallationImagesHeading:
-  other: "Installation images"
-
-downloadInstallationImagesDescription:
-  other: Bootable images providing a user-friendly installation experience that accommodates a wide range of hardware configurations. They support various hardware architectures, including x86 and ARM. See <a href="{{ .altInstallImagesLink }}" target="_blank">https://debian.org/download/alt/#installer-images</a> for more download options
-
-downloadInstallationImagesStableHeader:
-  other: "Debian 12, Stable Release"
-
-downloadInstallationManual:
-  other: "Installation manual"
-
-downloadReleaseNotes:
-  other: "Release notes"
-
+  download: "Download"
+  downloadTorrent: "Download torrent"
