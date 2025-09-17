@@ -4,7 +4,7 @@
       <a href="{{ absLangURL "" }}" class="block">
         <img src="/media/images/logo.png" alt="Debian logo" id="logo" />
       </a>
-      <div id="header-right-toggle-button" class="md:hidden">☰</div>
+      <div id="header-right-toggle-button" class="md:hidden"><img src="/media/images/icons/hamburger-menu-white.svg" alt="☰" style="width: 1.5rem;" /></div>
     </div>
     <div id="header-right" class="flex flex-row-reverse space-between hidden md:block">
       <div id="header-links-1" class="flex-col gap-1 md:flex md:items-center">
@@ -14,7 +14,7 @@
         <a href="/resources">{{ T "header.resources" }}</a>
         <a href="/donations">{{ T "header.donate" }}</a>
         <div class="space-x-2 hidden md:flex">
-          <a href="/accessibility"><img src="/media/images/accessibility.svg" alt="Accessibility" id="header-accessibility-icon" /></a>
+          <a href="/accessibility"><img src="/media/images/icons/accessibility-white.svg" alt="Accessibility" id="header-accessibility-icon" /></a>
         </div>
       </div>
       <div id="header-links-2" class="flex-col md:flex gap-2 md:items-center">
@@ -22,8 +22,8 @@
         <a href="{{ "/download" | absLangURL }}">{{ T "header.getDebian" }}</a>
         <a href="https://planet.debian.org">{{ T "header.features" }}</a>
         <a href="https://planet.debian.org">{{ T "header.contribute" }}</a>
-        <a href="https://planet.debian.org">{{ T "header.news" }}</a>
-        <a href="https://planet.debian.org">{{ T "header.support" }}</a>
+        <a href="/News">{{ T "header.news" }}</a>
+        <a href="/support">{{ T "header.support" }}</a>
       </div>
     </div>
     <!-- <div class="flex gap-1 items-center">
