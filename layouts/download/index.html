@@ -62,7 +62,7 @@
     </div>
   </div>
   <div>
-    <select id="mirror-select">
+    <!-- <select id="mirror-select">
       {{ range $index, $mirror := .Site.Data.releases.mirrors }}
         {{ if eq $index 0 }}
           <option value="{{ .url }}" selected>{{ .country | title }} - {{ .url }}</option>
@@ -70,7 +70,7 @@
           <option value="{{ .url }}">{{ .country | title }} - {{ .url }}</option>
         {{ end }}
       {{ end }}
-    </select>
+    </select> -->
     <script>
       function changeMirrorHost(inputUrl, mirrorUrl) {
         const afterThirdSlash = inputUrl.match(/^https?:\/\/[^\/]+(\/.*)$/)[1]
@@ -90,26 +90,7 @@
         })
       })
     </script>
-    <h2>Try Debian before installing (Debian live images)</h2>
-    <ul>
-      <h3>HTTP</h3>
-      <li>{{ partial "download/live-iso-url" (dict "de" "gnome") }}</li>
-      <li>{{ partial "download/live-iso-url" (dict "de" "kde") }}</li>
-      <li>{{ partial "download/live-iso-url" (dict "de" "xfce") }}</li>
-      <li>{{ partial "download/live-iso-url" }}</li>
-      <h3>Torrent</h3>
-      <li>{{ partial "download/live-iso-url" (dict "de" "gnome" "type" "torrent") }}</li>
-      <li>{{ partial "download/live-iso-url" (dict "de" "kde" "type" "torrent") }}</li>
-      <li>{{ partial "download/live-iso-url" (dict "de" "xfce" "type" "torrent") }}</li>
-      <li>{{ partial "download/live-iso-url" (dict "type" "torrent") }}</li>
-    </ul>
-    <h2>Download an image to install via the internet (netinst)</h2>
-    <ul>
-      {{ range .Site.Data.releases.stable.archs }}
-        <li>{{ partial "download/netinst-iso-url" (dict "arch" .) }}</li>
-      {{ end }}
-    </ul>
-    <h2>Download full images (for DVD/USB)</h2>
+    <!-- <h2>Download full images (for DVD/USB)</h2>
     <ul>
       <h3>HTTP</h3>
       {{ range .Site.Data.releases.stable.archs }}
@@ -125,6 +106,6 @@
       <li>Cloud: https://cloud.debian.org/images/</li>
       <li>CD: https://wiki.debian.org/CD</li>
       <li>Pre-installed: https://wiki.debian.org/pre-installed</li>
-    </ul>
+    </ul> -->
   </div>
 {{ end }}
