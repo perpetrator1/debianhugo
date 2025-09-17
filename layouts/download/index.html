@@ -15,9 +15,9 @@
       </center>
       <div class="flex-col" style="gap: 5rem;">
         {{ $des := slice
-          (dict "key" "gnome" "img" "media/images/download/live-gnome.png" "header" "download.liveGnomeHeader" "desc" "download.liveGnomeDescription" "alt" "GNOME")
-          (dict "key" "kde" "img" "media/images/download/live-gnome.png" "header" "download.liveKdeHeader" "desc" "download.liveKdeDescription" "alt" "KDE")
-          (dict "key" "xfce" "img" "media/images/download/live-gnome.png" "header" "download.liveXfceHeader" "desc" "download.liveXfceDescription" "alt" "XFCE")
+          (dict "key" "gnome" "img" "media/images/download/live-gnome.jpg" "header" "download.liveGnomeHeader" "desc" "download.liveGnomeDescription" "alt" "GNOME")
+          (dict "key" "kde" "img" "media/images/download/live-gnome.jpg" "header" "download.liveKdeHeader" "desc" "download.liveKdeDescription" "alt" "KDE")
+          (dict "key" "xfce" "img" "media/images/download/live-gnome.jpg" "header" "download.liveXfceHeader" "desc" "download.liveXfceDescription" "alt" "XFCE")
         }}
         {{ range $de := $des }}
           {{ $screenshotUrl := $de.img | absURL }}
