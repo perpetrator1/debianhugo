@@ -79,6 +79,10 @@
     display: block;
   }
 
+  .md\:hidden {
+    display: none;
+  }
+
   .md\:flex {
     display: flex;
     flex-direction: row;
@@ -115,5 +119,15 @@
 
   .md\:space-between {
     justify-content: space-between;
+  }
+}
+
+@media (min-width: 1280px) {
+  .xl\:hidden {
+    display: none;
+  }
+
+  .xl\:block {
+    display: block;
   }
 }

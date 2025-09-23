@@ -81,8 +81,10 @@ a.button {
   color: #263238;
   border: none;
   border-radius: 20px;
-  padding: 8px 20px;
-  font-weight: 500;
+  padding: 0 20px;
+  height: 40px;
+  line-height: 2.5;
+  font-weight: 600;
   cursor: pointer;
   transition: background-color 0.2s ease;
   text-decoration: none;
@@ -93,8 +95,8 @@ a.button:hover, a.button:active {
   background: #29b6f6;
 }
 
-a.button.long {
-  padding: 10px 80px;
+a.button-long {
+  padding: 0 80px;
 }
 
 a.button.bg-1 {
@@ -108,11 +110,11 @@ a.button.bg-1:hover, a.button.bg-1:active {
 
 a.button.bg-2 {
   background: #F15D69;
-  color: #fff;
+  color: #000;
 }
 
 a.button.bg-2:hover, a.button.bg-2:active {
-  background: #D83745;
+  background: #e94b5c;
 }
 
 /* END buttons */

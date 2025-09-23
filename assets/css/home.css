@@ -2,47 +2,61 @@
   background: linear-gradient(to bottom, var(--header-background-color) 0%, transparent 70%), url('/media/images/home/main-bg.svg') center/cover no-repeat;
   padding-bottom: 80px;
   color: #fff;
-} 
+}
+
+#get-debian-button {
+  width: 270px;
+}
+
+#about-os-button, #about-community-button {
+  width: 270px;
+}
 
 #section-1-image {
   max-width: 100%;
 }
 
-#reason-cards {
-  display: flex;
+#reason-cards-mobile {
   gap: 20px;
   justify-content: flex-start;
   flex-wrap: nowrap;
-  padding: 2rem 1rem;
-  margin: 4rem 0;
+  padding: 4rem 1rem 2rem;
   overflow-x: scroll;
   overflow-y: hidden;
 }
 
 .reason-card {
   position: relative;
-  padding: 2rem 1.5rem 1.5rem;
+  padding: 1rem 0.8rem 1.5rem;
   background-color: #fff;
   color: #000;
   text-align: center;
   border-radius: 1rem;
-  border: 1px solid #e0e0e0;
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
-  width: 240px;
+  border: 1px solid #000;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+  width: 260px;
+  height: 290px;
   flex-shrink: 0;
   flex-grow: 0;
 }
 
+.reason-card-icon {
+  width: 96px;
+  height: 96px;
+  margin-top: -80px;
+  border-radius: 50%;
+}
+
 .reason-card h3 {
-  font-size: 1.25rem;
+  font-size: 20px;
   font-weight: bold;
   margin: 0 0 1rem 0;
   color: #333;
 }
 
 .reason-card p {
-  font-size: 0.9rem;
-  line-height: 1.5;
+  font-size: 14px;
+  line-height: 1.4;
   margin: 0;
   color: #666;
 }
@@ -130,6 +144,10 @@
 
   #section-1-division {
     max-width: 600px;
+  }
+
+  #get-debian-button {
+    width: 600px;
   }
 
   #who-uses-cards {
