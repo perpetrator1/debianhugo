@@ -65,7 +65,7 @@
   gap: 20px;
   justify-content: flex-start;
   flex-wrap: nowrap;
-  padding: 0 1rem 3rem;
+  padding: 40px 1rem 3rem;
   margin: 4rem 0 16px;
   overflow-x: scroll;
   overflow-y: hidden;
@@ -73,41 +73,69 @@
 }
 
 .who-uses-card {
-  padding: 1rem 1rem 1rem;
+  padding: 1rem 5px 1rem;
   background-color: #F5F3F2;
   color: #000;
   text-align: center;
   border-radius: 1rem;
   border: 1px solid #e0e0e0;
   box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
-  width: 200px;
+  width: 186px;
+  height: 522px;
   flex-shrink: 0;
   flex-grow: 0;
   z-index: 1;
 }
 
-.who-uses-card h3 {
-  font-size: 1.25rem;
+.who-uses-card-checkmark {
+  width: 68px;
+  height: 68px;
+  margin-top: -68px;
+}
+
+.who-uses-card-heading {
+  font-size: 17px;
   font-weight: bold;
-  margin: 0 0 1rem 0;
+  height: 40px;
   color: #333;
 }
 
-.who-uses-card p {
-  font-size: 0.9rem;
-  line-height: 1.5;
+.who-uses-card-icon {
+  height: 134px;
+  width: 134px;
+  margin-bottom: 20px;
+}
+
+.who-uses-card-line-1 {
+  font-size: 12px;
   margin: 0;
-  color: #666;
+  color: #535762;
+}
+
+.who-uses-card-line-2 {
+  font-size: 17px;
+  font-weight: bold;
+  margin: 10px 0;
+  color: #333;
+}
+
+.who-uses-card-line-3 {
+  font-size: 12px;
+  padding: 0 4px;
+  line-height: 1.2;
+  margin: 0;
+  color: #535762;
 }
 
 #who-uses-cards-bg {
   background-color: #1D2631;
   box-shadow: 0 1px 8px rgba(0, 0, 0, 0.08);
+  position: absolute;
   bottom: 0;
   top: 40%;
-  left: 1%;
-  right: 1%;
-  position: absolute;
+  left: 50%;
+  width: 1364px;
+  margin-left: -682px;
   border-radius: 1rem;
   cursor: move;
 }

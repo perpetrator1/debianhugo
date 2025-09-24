@@ -84,18 +84,27 @@ home:
 
   whoUsesHeader: "WHO USES DEBIAN?"
   whoUsesCard1Heading: "STUDENTS & YOUNG PROFESSIONALS"
-  whoUsesCardDescription: "Debian is made up of free and open source software and will always be 100% free. Free for anyone to use, modify, and distribute. This is our main promise to our users. It's also free of cost. "
+  whoUsesCard1Line1: "A TOTAL OF"
+  whoUsesCard1Line2: "7<br/>ARCHITECTURES"
+  whoUsesCard1Line3: "<b>ARE FULLY SUPPORTED AND 2 MORE WITH LIMITED SUPPORT</b>. THE DEBIAN CLOUD TEAM PROVIDES IMAGES FOR VIRTUAL MACHINES IN CLOUD MARKETPLACES OR ON PREMISES."
 
-  whoUsesCard2Heading: "COMPUTER SCIENTISTS & ENGINEERS"
-  whoUsesCard2Description: "Debian is a Linux-based operating system for a wide range of devices including laptops, desktops and servers. We provide a reasonable default configuration for every package as well as regular security updates during the packages' lifetimes. "
+  whoUsesCard2Heading: "SCIENTISTS & ENGINEERS"
+  whoUsesCard2Line1: "DEBIAN HAS OVER"
+  whoUsesCard2Line2: "1,300 ACTIVE<br/>CONTRIBUTORS,"
+  whoUsesCard2Line3: "<b>WITHIN 22 TEAMS</b>, AROUND THE WORLD. ITS COMMUNITY HAS A LARGE NUMBER OF SPECIALISTS THAT MANAGE NICHE PROJECTS."
   
   whoUsesCard3Heading: "EDUCATIONAL INSTITUTIONS"
-  whoUsesCard3Description: "Most hardware is supported by the Linux kernel which means that Debian will support it as well. Proprietary drivers for hardware are available if necessary. "
+  whoUsesCard3Line1: "DEBIAN INCLUDES NEAR"
+  whoUsesCard3Line2: "70,000<br/>PACKAGES"
+  whoUsesCard3Line3: "<b>AND SOLUTIONS</b> FOR GROUPS OF PEOPLE WITH SPECIFIC NEEDS LIKE EDUCATION, ACCESSIBILITY OR JUNIOR USERS."
 
   whoUsesCard4Heading: "BUSINESS OWNERS AND ENTERPRISES"
-  whoUsesCard4Description: "Our Live CD is for everyone who wants to give Debian a try before installing it. It also includes the Calamares installer which makes it easy to install Debian from the live system. More experienced users can use the Debian installer with more options for fine-tuning, including the possibility to use an automated network installation tool."
+  whoUsesCard4Line1: "DEBIAN IS USED BY ABOUT 400,000 COMPANIES WORLDWIDE AND OVER"
+  whoUsesCard4Line2: "120 ACTIVELY"
+  whoUsesCard4Line3: "<b>DEVELOPED OPERATING SYSTEMS</b> ARE BASED ON DEBIAN, INCLUDING THE WIDELY POPULAR UBUNTU, LINUX MINT, AND KALI LINUX DISTRIBUTIONS."
 
   whoUsesCard5Heading: "NON PROFIT ORGANIZATIONS"
+  whoUsesCard5Line1: "DEBIAN PROMOTES DIVERSITY. THE DEBIAN PROJECT HAS DEVELOPERS IN OVER"
   whoUsesCard5Description: "It's easy to keep our operating system up-to-date, whether you want to upgrade to a completely new release or just update a single package. "
 
   whoUsesCard6Heading: "GOVERNMENT ORGANIZATIONS"

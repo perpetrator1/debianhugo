@@ -98,14 +98,18 @@
       <h2>{{ T "home.whoUsesHeader" }}</h2>
       <div class="relative">
         <div id="who-uses-cards">
-          {{ range $index := seq 5 }}
+          {{ range $index := seq 6 }}
             <div class="who-uses-card">
-              <h3>{{ T (printf "home.whoUsesCard%dHeading" $index) }}</h3>
-              <p>{{ T (printf "home.whoUsesCard%dDescription" $index) }}</p>
+              <img src="{{ "media/images/icons/checkmark.svg" | absURL }}" class="who-uses-card-checkmark" />
+              <h3 class="who-uses-card-heading">{{ T (printf "home.whoUsesCard%dHeading" $index) }}</h3>
+              <img src="{{ printf "media/images/icons/who-uses-%d.svg" $index | absURL }}" class="who-uses-card-icon" />
+              <p class="who-uses-card-line-1">{{ T (printf "home.whoUsesCard%dLine1" $index) }}</p>
+              <h3 class="who-uses-card-line-2">{{ T (printf "home.whoUsesCard%dLine2" $index) | safeHTML }}</h3>
+              <p class="who-uses-card-line-3">{{ T (printf "home.whoUsesCard%dLine3" $index) | safeHTML }}</p>
             </div>
           {{ end }}
         </div>
-        <div id="who-uses-cards-bg" class="container"></div>
+        <div id="who-uses-cards-bg"></div>
       </div>
       <div class="container" style="margin: 4rem 0 0;">
         <p>{{ T "home.whoUsesDescription" }}</p>
