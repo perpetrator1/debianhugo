@@ -79,7 +79,7 @@ home:
   reasonCard7Heading: "The Debian Project is a Community"
   reasonCard7Description: "Everyone can join the Debian community—no developer or sysadmin experience required. Debian has a democratic governance structure where all members have equal rights, preventing control by any single company. Our developers span over 60 countries, and Debian is available in many languages."
 
-  reasonQuote1: "\"For me it's the perfect level of ease of use and stability. I've used various different distributions over the years but Debian is the only one that just works.\""
+  reasonQuote1: "\"For me it's the perfect level of ease of use and stability. I've used various<br/>different distributions over the years but Debian is the only one that just works.\""
   reasonQuote1Author: "— [NorhamsFinest on Reddit]({{ .URL }})"
 
   whoUsesHeader: "WHO USES DEBIAN?"
