@@ -54,7 +54,7 @@
       <div id="reason-cards-mobile" class="flex xl:hidden">
         {{ range $index := seq 7 }}
           <div class="reason-card">
-            <img src="{{ printf "media/images/icons/reasons-%d.svg" $index | absURL }}" class="reason-card-icon" />
+            <img src="{{ printf "media/images/icons/home/reasons-%d.svg" $index | absURL }}" class="reason-card-icon" />
             <h3 style="margin-top: 10px;">{{ T (printf "home.reasonCard%dHeading" $index) }}</h3>
             <p>{{ T (printf "home.reasonCard%dDescription" $index) }}</p>
           </div>
@@ -64,7 +64,7 @@
         <div class="flex justify-center gap-1">
           {{ range $index := seq 3 }}
             <div class="reason-card">
-              <img src="{{ printf "media/images/icons/reasons-%d.svg" $index | absURL }}" class="reason-card-icon" />
+              <img src="{{ printf "media/images/icons/home/reasons-%d.svg" $index | absURL }}" class="reason-card-icon" />
               <h3>{{ T (printf "home.reasonCard%dHeading" $index) }}</h3>
               <p>{{ T (printf "home.reasonCard%dDescription" $index) }}</p>
             </div>
@@ -73,7 +73,7 @@
         <div class="flex justify-center gap-1" style="margin-top: 120px;">
           {{ range $index := seq 4 7 }}
             <div class="reason-card">
-              <img src="{{ printf "media/images/icons/reasons-%d.svg" $index | absURL }}" class="reason-card-icon" />
+              <img src="{{ printf "media/images/icons/home/reasons-%d.svg" $index | absURL }}" class="reason-card-icon" />
               <h3>{{ T (printf "home.reasonCard%dHeading" $index) }}</h3>
               <p>{{ T (printf "home.reasonCard%dDescription" $index) }}</p>
             </div>
@@ -81,7 +81,7 @@
         </div>
       </div>
       <div class="container" style="margin: 4rem 0 0;">
-        <img src="{{ "media/images/icons/interesting-fact.svg" | absURL }}" height="70" width="70" />
+        <img src="{{ "media/images/icons/home/interesting-fact.svg" | absURL }}" height="70" width="70" />
         <p>{{ T "home.reasonQuote1" | safeHTML }}</p>
         <p>{{ T "home.reasonQuote1Author" (dict "URL" "https://www.reddit.com/r/debian/comments/1500000/why_choose_debian/") | markdownify }}</p>
         <div style="margin: 4rem 0 2rem;">
@@ -100,9 +100,9 @@
         <div id="who-uses-cards">
           {{ range $index := seq 6 }}
             <div class="who-uses-card">
-              <img src="{{ "media/images/icons/checkmark.svg" | absURL }}" class="who-uses-card-checkmark" />
+              <img src="{{ "media/images/icons/home/checkmark.svg" | absURL }}" class="who-uses-card-checkmark" />
               <h3 class="who-uses-card-heading">{{ T (printf "home.whoUsesCard%dHeading" $index) }}</h3>
-              <img src="{{ printf "media/images/icons/who-uses-%d.svg" $index | absURL }}" class="who-uses-card-icon" />
+              <img src="{{ printf "media/images/icons/home/who-uses-%d.svg" $index | absURL }}" class="who-uses-card-icon" />
               <p class="who-uses-card-line-1">{{ T (printf "home.whoUsesCard%dLine1" $index) }}</p>
               <h3 class="who-uses-card-line-2">{{ T (printf "home.whoUsesCard%dLine2" $index) | safeHTML }}</h3>
               <p class="who-uses-card-line-3">{{ T (printf "home.whoUsesCard%dLine3" $index) | safeHTML }}</p>
@@ -118,6 +118,7 @@
         </div>
       </div>
       <div class="container" style="margin: 4rem 0 0;">
+        <img src="{{ "media/images/icons/home/space-station.svg" | absURL }}" height="70" width="70" />
         <h3 >{{ T "home.whoUsesQuoteHeading" }}</h3>
         <p>{{ T "home.whoUsesQuoteDescription" }}</p>
       </div>
@@ -130,10 +131,11 @@
   <div class="bg-3" style="padding: 0 0 5rem;">
     <center>
       <img src="{{ "media/images/home/get-involved.jpg" | absURL }}" id="get-involved-image" />
-      <div class="flex-col md:flex gap-1 justify-center items-center" style="margin: 4rem 0 0;">
+      <div class="flex-col md:flex gap-3 justify-center items-center" style="margin: 6rem 0 0;">
         {{ range $index := seq 3 }}
           <div class="contribute-card">
-            <h3>{{ T (printf "home.contributeCard%dHeading" $index) }}</h3>
+            <img src="{{ printf "media/images/icons/home/contribute-%d.svg" $index | absURL }}" class="contribute-card-icon" />
+            <h3>{{ T (printf "home.contributeCard%dHeading" $index) | safeHTML }}</h3>
           </div>
         {{ end }}
       </div>

@@ -133,9 +133,8 @@
   position: absolute;
   bottom: 0;
   top: 40%;
-  left: 50%;
-  width: 1364px;
-  margin-left: -682px;
+  left: 1%;
+  right: 1%;
   border-radius: 1rem;
   cursor: move;
 }
@@ -155,13 +154,23 @@
 }
 
 .contribute-card {
-  padding: 1rem 1rem 1rem;
+  padding: 0rem 1rem 1rem;
   background-color: #F2ECE6;
   color: #000;
   text-align: center;
   border-radius: 1rem;
   max-width: 200px;
   line-height: 1.4;
+}
+
+.contribute-card h3 {
+  margin-top: 10px;
+}
+
+.contribute-card-icon {
+  width: 68px;
+  height: 68px;
+  margin-top: -34px;
 }
 
 @media (min-width: 768px) {
@@ -194,5 +203,14 @@
   
   #get-involved-image-before {
     height: 200px;
+  }
+}
+
+@media (min-width: 1364px) {
+  #who-uses-cards-bg {
+    left: 50%;
+    right: 0;
+    width: 1364px;
+    margin-left: -682px;
   }
 }
