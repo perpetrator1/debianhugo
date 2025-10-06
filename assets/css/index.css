@@ -7,10 +7,15 @@
   box-sizing: border-box;
 }
 
+@font-face {
+  font-family: 'Roboto';
+  src: url('/fonts/roboto.ttf') format('truetype');
+}
+
 html, body {
   margin: 0;
   font-size: 1rem;
-  font-family: Ubuntu;
+  font-family: Roboto;
 }
 
 .container {
@@ -79,7 +84,17 @@ html.secondary-color-scheme {
 }
 
 .secondary-color-scheme .bg-3 {
-  background-color: #8FA9B8;
+  background-color: #F2ECE6;
+  color: #000;
+}
+
+.bg-4 {
+  background-color: #1D2631;
+  color: #fff;
+}
+
+.secondary-color-scheme .bg-4 {
+  background-color: #819CAB;
   color: #000;
 }
 
@@ -101,6 +116,7 @@ a.button {
   transition: background-color 0.2s ease;
   text-decoration: none;
   text-align: center;
+  box-shadow: 0 1px 3px 0 #000;
 }
 
 a.button:hover, a.button:active {
@@ -127,6 +143,15 @@ a.button.bg-2 {
 
 a.button.bg-2:hover, a.button.bg-2:active {
   background: #e94b5c;
+}
+
+a.button.button-blue {
+  background: #0E4A64;
+  color: #fff !important;
+}
+
+a.button.button-blue:hover, a.button.button-blue:active {
+  background: #145a7a;
 }
 
 /* END buttons */

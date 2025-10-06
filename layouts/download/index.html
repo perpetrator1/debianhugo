@@ -30,11 +30,11 @@
             <div class="flex-col space-between">
               <div>
                 <h3 style="margin: 0;">{{ T $de.header }}</h3>
-                <p>{{ T $de.desc }}</p>
+                <p style="font-weight: 200;">{{ T $de.desc }}</p>
               </div>
               <div class="flex gap-1 live-item-actions pb-4 md:mt-2">
                 <a class="button bg-1" href="{{- partial "download/live-iso-url" (dict "de" $de.key) -}}">{{ T "download.download" }}</a>
-                <a class="button bg-1" href="{{- partial "download/live-iso-url" (dict "de" $de.key "type" "torrent") -}}">{{ T "download.downloadTorrent" }}</a>
+                <a class="button button-blue" href="{{- partial "download/live-iso-url" (dict "de" $de.key "type" "torrent") -}}">{{ T "download.downloadTorrent" }}</a>
               </div>
             </div>
           </div>
@@ -55,7 +55,7 @@
               <tr>
                 <td style="padding: 5px 20px 10px 0;"><span>{{ . }}</span></td>
                 <td style="padding: 5px 20px 10px 0;"><a class="button bg-1" href="{{- partial "download/netinst-iso-url" (dict "arch" .) -}}">{{ T "download.download" }}</a></td>
-                <td style="padding: 5px 20px 10px 0;"><a class="button bg-1" href="{{- partial "download/netinst-iso-url" (dict "arch" . "type" "torrent") -}}">{{ T "download.downloadTorrent" }}</a></td>
+                <td style="padding: 5px 20px 10px 0;"><a class="button button-blue" href="{{- partial "download/netinst-iso-url" (dict "arch" . "type" "torrent") -}}">{{ T "download.downloadTorrent" }}</a></td>
               </tr>
             {{ end }}
           </tbody>
@@ -76,7 +76,7 @@
               <tr>
                 <td style="padding: 5px 20px 10px 0;"><span>{{ . }}</span></td>
                 <td style="padding: 5px 20px 10px 0;"><a class="button bg-1" href="{{- partial "download/dvd-iso-url" (dict "arch" .) -}}">{{ T "download.download" }}</a></td>
-                <td style="padding: 5px 20px 10px 0;"><a class="button bg-1" href="{{- partial "download/dvd-iso-url" (dict "arch" . "type" "torrent") -}}">{{ T "download.downloadTorrent" }}</a></td>
+                <td style="padding: 5px 20px 10px 0;"><a class="button" href="{{- partial "download/dvd-iso-url" (dict "arch" . "type" "torrent") -}}">{{ T "download.downloadTorrent" }}</a></td>
               </tr>
             {{ end }}
           </tbody>
@@ -84,7 +84,7 @@
       </center>
     </div>
   </div>
-  <div style="background-color: var(--header-background-color); color: #fff;">
+  <div class="bg-4">
     <div class="container">
       <center style="margin: 6rem 0;">
         <div class="diamond" style="margin-bottom: 3rem;"></div>
