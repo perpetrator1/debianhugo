@@ -20,6 +20,18 @@ html, body {
   padding: 0 0.5rem;
 }
 
+h1 {
+  font-size: 2.5rem;
+}
+
+h2 {
+  font-size: 2rem;
+}
+
+h3 {
+  font-size: 1.5rem;
+}
+
 /* BEGIN colors */
 /**
  * Primary color scheme = dark
@@ -63,7 +75,7 @@ html.secondary-color-scheme {
 
 .bg-3 {
   background-color: #0E4A64;
-  color: #000;
+  color: #fff;
 }
 
 .secondary-color-scheme .bg-3 {
@@ -147,6 +159,10 @@ a.button.bg-2:hover, a.button.bg-2:active {
 
 #header-links-1 a {
   color: #8c8c8c;
+}
+
+#header-links-2 a {
+  font-weight: bold;
 }
 
 #header-accessibility-icon {

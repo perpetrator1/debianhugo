@@ -55,7 +55,7 @@
         {{ range $index := seq 7 }}
           <div class="reason-card">
             <img src="{{ printf "media/images/icons/home/reasons-%d.svg" $index | absURL }}" class="reason-card-icon" />
-            <h3 style="margin-top: 10px;">{{ T (printf "home.reasonCard%dHeading" $index) }}</h3>
+            <h3 style="margin-top: 10px;">{{ T (printf "home.reasonCard%dHeading" $index) | safeHTML }}</h3>
             <p>{{ T (printf "home.reasonCard%dDescription" $index) }}</p>
           </div>
         {{ end }}
@@ -65,7 +65,7 @@
           {{ range $index := seq 3 }}
             <div class="reason-card">
               <img src="{{ printf "media/images/icons/home/reasons-%d.svg" $index | absURL }}" class="reason-card-icon" />
-              <h3>{{ T (printf "home.reasonCard%dHeading" $index) }}</h3>
+              <h3>{{ T (printf "home.reasonCard%dHeading" $index) | safeHTML }}</h3>
               <p>{{ T (printf "home.reasonCard%dDescription" $index) }}</p>
             </div>
           {{ end }}
@@ -74,7 +74,7 @@
           {{ range $index := seq 4 7 }}
             <div class="reason-card">
               <img src="{{ printf "media/images/icons/home/reasons-%d.svg" $index | absURL }}" class="reason-card-icon" />
-              <h3>{{ T (printf "home.reasonCard%dHeading" $index) }}</h3>
+              <h3>{{ T (printf "home.reasonCard%dHeading" $index) | safeHTML }}</h3>
               <p>{{ T (printf "home.reasonCard%dDescription" $index) }}</p>
             </div>
           {{ end }}
@@ -114,15 +114,10 @@
       <div class="container" style="margin: 4rem 0 0;">
         <p>{{ T "home.whoUsesDescription" }}</p>
         <div style="margin: 2rem 0 0;">
-          <a href="/users" class="button button-long bg-1">{{ T "home.seeFullListHere" }}</a>
+          <a href="/users" class="button button-long bg-1">{{ T "home.seeWhoUsesDebian" }}</a>
         </div>
       </div>
-      <div class="container" style="margin: 4rem 0 0;">
-        <img src="{{ "media/images/icons/home/space-station.svg" | absURL }}" height="70" width="70" />
-        <h3 >{{ T "home.whoUsesQuoteHeading" }}</h3>
-        <p>{{ T "home.whoUsesQuoteDescription" }}</p>
-      </div>
-      <div class="container" style="margin: 4rem 0 0;">
+      <div class="container" style="margin: 8rem 0 0;">
         <h2>{{ T "home.getInvovled" }}</h2>
       </div>
     </center>

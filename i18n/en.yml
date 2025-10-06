@@ -58,7 +58,7 @@ home:
 
   reasonCardsHeader: "7 REASONS TO USE DEBIAN"
 
-  reasonCard1Heading: "Debian is Free Software"
+  reasonCard1Heading: "Debian is Free<br/>Software"
   reasonCard1Description: "Debian is made up of free and open source software and will always be 100% free. Free for anyone to use, modify, and distribute. This is our main promise to our users. It's also free of cost. "
 
   reasonCard2Heading: "Debian is Stable and Secure"
@@ -111,10 +111,7 @@ home:
   whoUsesCard6Description: "Many popular Linux distributions, like Ubuntu, Knoppix, PureOS or Tails, are based on Debian. We provide all the tools needed for anyone to extend the Debian archive with their own packages."
 
   whoUsesDescription: "Debian is used by organizations of all sizes and by thousands of individuals. Visit our ‘Who’s Using Debian?’ page to see educational, commercial, non-profit, and government organizations sharing how and why they use Debian."
-  seeFullListHere: "See Full List Here"
-
-  whoUsesQuoteHeading: "Did you know that the International Space Station (ISS) uses Debian GNU/Linux?"
-  whoUsesQuoteDescription: "ISS uses Debian GNU/Linux for its onboard laptops. The stability, reliability and control of the operating system made it suitable for ISS operations."
+  seeWhoUsesDebian: "See Who Uses Debian"
 
   getInvovled: "GET INVOLVED!"
 
@@ -144,3 +141,7 @@ download:
   netinstHeader: "SMALL NETINSTALL IMAGE"
   netinstDescription: "A small image that can be written to a USB drive or CD. You will need internet during installation."
   netinstDescription2: "Available for many architectures"
+
+  largeImageHeader: "LARGE IMAGE"
+  largeImageDescription: "A larger complete installation image contains packages for all desktop environments, making it easier to install in machines without an Internet connection."
+  largeImageDescription2: "Available for many architectures"

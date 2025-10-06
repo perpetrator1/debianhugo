@@ -1,6 +1,7 @@
 {{- /* 
 Inputs:
   - arch: See data/releases.yml
+  - type: "http", "torrent" (default "http")
 
 Usage:
   {{ partial "download/netinst-iso-url.html" (dict "arch" "amd64") }}
