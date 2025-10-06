@@ -80,7 +80,7 @@ home:
   reasonCard7Description: "Everyone can join the Debian community—no developer or sysadmin experience required. Debian has a democratic governance structure where all members have equal rights, preventing control by any single company. Our developers span over 60 countries, and Debian is available in many languages."
 
   reasonQuote1: "\"For me it's the perfect level of ease of use and stability. I've used various<br/>different distributions over the years but Debian is the only one that just works.\""
-  reasonQuote1Author: "— [NorhamsFinest on Reddit]({{ .URL }})"
+  reasonQuote1Author: "— [NorhamsFinest on Reddit]({{ .Url }})"
 
   whoUsesHeader: "WHO USES DEBIAN?"
   whoUsesCard1Heading: "STUDENTS & YOUNG PROFESSIONALS"
@@ -145,3 +145,8 @@ download:
   largeImageHeader: "LARGE IMAGE"
   largeImageDescription: "A larger complete installation image contains packages for all desktop environments, making it easier to install in machines without an Internet connection."
   largeImageDescription2: "Available for many architectures"
+
+  otherWaysHeader: "OTHER OPTIONS TO GET DEBIAN"
+  getCloudImages: "[Get Cloud Images]({{ .Url }})"
+  buyDvds: "[Buy DVDs]({{ .Url }})"
+  preInstalledPcs: "[Pre-installed PCs]({{ .Url }})"

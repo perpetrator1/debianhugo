@@ -84,6 +84,17 @@
       </center>
     </div>
   </div>
+  <div style="background-color: var(--header-background-color); color: #fff;">
+    <div class="container">
+      <center style="margin: 6rem 0;">
+        <div class="diamond" style="margin-bottom: 3rem;"></div>
+        <h2>{{ T "download.otherWaysHeader" }}</h2>
+        <p>{{ T "download.getCloudImages" (dict "Url" "https://cloud.debian.org/images/") | markdownify }}</p>
+        <p>{{ T "download.buyDvds" (dict "Url" "/CD/vendors/") | markdownify }}</p>
+        <p>{{ T "download.preInstalledPcs" (dict "Url" "/distrib/pre-installed/") | markdownify }}</p>
+      </center>
+    </div>
+  </div>
   <div>
     <!-- <select id="mirror-select">
       {{ range $index, $mirror := .Site.Data.releases.mirrors }}
