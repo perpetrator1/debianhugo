@@ -31,7 +31,7 @@
               )
             }}
           </h3>
-          <a class="button bg-2" href="{{ "/download" | absLangURL }}" id="get-debian-button">Get Debian</a>
+          <a class="button button-red" href="{{ "/download" | absLangURL }}" id="get-debian-button">Get Debian</a>
         </div>
         <div class="flex-col md:flex md:space-between" id="section-1-division">
           <div>
@@ -85,10 +85,10 @@
         <p>{{ T "home.reasonQuote1" | safeHTML }}</p>
         <p>{{ T "home.reasonQuote1Author" (dict "Url" "https://www.reddit.com/r/debian/comments/1500000/why_choose_debian/") | markdownify }}</p>
         <div style="margin: 4rem 0 2rem;">
-          <a href="/features" class="button button-long bg-1">{{ T "common.features" }}</a>
+          <a href="/features" class="button button-long button-black">{{ T "common.features" }}</a>
         </div>
         <div style="margin: 0 0 0;">
-          <a href="/support" class="button button-long bg-1">{{ T "common.support" }}</a>
+          <a href="/support" class="button button-long button-black">{{ T "common.support" }}</a>
         </div>
       </div>
     </center>
@@ -114,7 +114,7 @@
       <div class="container" style="margin: 4rem 0 0;">
         <p>{{ T "home.whoUsesDescription" }}</p>
         <div style="margin: 2rem 0 0;">
-          <a href="/users" class="button button-long bg-1">{{ T "home.seeWhoUsesDebian" }}</a>
+          <a href="/users" class="button button-long button-black">{{ T "home.seeWhoUsesDebian" }}</a>
         </div>
       </div>
       <div class="container" style="margin: 8rem 0 0;">
@@ -135,7 +135,7 @@
         {{ end }}
       </div>
       <div style="margin-top: 4rem;">
-        <a href="/devel/join" class="button button-long bg-2">{{ T "common.contribute" }}</a>
+        <a href="/devel/join" class="button button-long button-red">{{ T "common.contribute" }}</a>
       </div>
     </center>
   </div>

@@ -131,30 +131,30 @@ a.button-long {
   padding: 0 80px;
 }
 
-a.button.bg-1 {
+a.button-black {
   background: #1d2631;
   color: #fff !important;
 }
 
-a.button.bg-1:hover, a.button.bg-1:active {
+a.button-black:hover, a.button-black:active {
   background: #263238;
 }
 
-a.button.bg-2 {
+a.button-red {
   background: #F15D69;
   color: #000;
 }
 
-a.button.bg-2:hover, a.button.bg-2:active {
+a.button-red:hover, a.button-red:active {
   background: #e94b5c;
 }
 
-a.button.button-blue {
+a.button.button-teal {
   background: #0E4A64;
   color: #fff !important;
 }
 
-a.button.button-blue:hover, a.button.button-blue:active {
+a.button.button-teal:hover, a.button.button-teal:active {
   background: #145a7a;
 }
 
