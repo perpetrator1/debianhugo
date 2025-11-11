@@ -61,7 +61,7 @@ for page_name in PAGES_TO_COPY:
   except Exception as e:
     print(f"Error copying page '{page_name}': {e}")
 
-static_dirs = ["css", "media"]
+static_dirs = ["css", "media", "fonts"]
 for asset_dir in static_dirs:
   source_path = HUGO_BUILD_DIR / asset_dir
   target_asset_path = WWW_DIR / asset_dir

@@ -4,6 +4,7 @@ from datetime import datetime
 import argparse
 import html2text
 import os
+from slugify import slugify
 
 # This script converts a webwml news into hugo and puts it in the right place for all languages
 
@@ -78,11 +79,14 @@ def main():
 
       alias = f"/News/{year}/{webwml_news_file_name}" if webml_lang_code == "en" else f"/News/{year}/{webwml_news_file_name}.{lang_iso_code}.html"
 
+      slug = slugify(title)
+
       hugo_news_content = f"""---
 date: {date}
 draft: false
 toc: true
 title: "{title}"
+slug: "{slug}"
 aliases:
   - {alias}
 ---
@@ -90,7 +94,7 @@ aliases:
       """
 
       hugo_news_file_dir = os.path.join(hugo_dir, "content", lang_iso_code, "news", year)
-      hugo_news_file_path = os.path.join(hugo_news_file_dir, f"{webwml_news_file_name}.md")
+      hugo_news_file_path = os.path.join(hugo_news_file_dir, f"{webwml_news_file_name}-{slug}.md")
       os.makedirs(hugo_news_file_dir, exist_ok=True)
 
       with open(hugo_news_file_path, "w") as f:
