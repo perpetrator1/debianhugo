@@ -6,6 +6,7 @@ require "reverse_markdown"
 require "fileutils"
 require "date"
 require "stringex"
+require "pry"
 
 # key = webwml lang
 # value = ISO code for hugo
@@ -86,15 +87,16 @@ LANGS.each do |webwml_lang, lang_iso|
   title_element.remove
   doc.at_css("#content p:nth-child(1)")&.remove
 
-  binding.pry
-
   content_html = doc.at_css("#content").to_html
 
   content_markdown = ReverseMarkdown.convert(
     content_html,
-    unknown_tags: :pass_through,
-    github_flavored: true
+    unknown_tags: :pass_through
   )
+
+  # https://github.com/xijo/reverse_markdown/issues/34#issuecomment-3735326977
+  # Insert a space before '[' if it is directly after a word character and followed by a Markdown link pattern
+  content_markdown = content_markdown.gsub(/(\w)\[(.+?)\]\((.+?)\)/, '\1 [\2](\3)')
 
   alias_path =
     if webwml_lang == "english"
