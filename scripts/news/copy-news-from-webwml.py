@@ -81,8 +81,18 @@ def main():
       text_maker.bypass_tables = True
       text_maker.body_width = 0 # No line wrapping
 
-      content = soup.find(id="content").prettify()
+      quote_placeholders = []
+      for i, q_tag in enumerate(soup.find_all('q')):
+        placeholder = "__Q_TAG_PLACEHOLDER_{}__".format(i)
+        quote_placeholders.append((placeholder, str(q_tag)))
+        q_tag.insert_before(placeholder)
+        q_tag.decompose()
+
+      content = str(soup.find(id="content"))
       content_markdown = text_maker.handle(content)
+
+      for placeholder, original_tag in quote_placeholders:
+        content_markdown = content_markdown.replace(placeholder, original_tag)
 
       alias = f"/News/{year}/{webwml_news_file_name}" if webml_lang_code == "en" else f"/News/{year}/{webwml_news_file_name}.{lang_iso_code}.html"
 
