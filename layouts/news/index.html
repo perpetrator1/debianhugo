@@ -1,0 +1,27 @@
+{{ define "head-end" }}
+  {{ with resources.Get "css/download.css" }}
+    <link rel="stylesheet" href="{{ .RelPermalink }}" async />
+  {{ end }}
+{{ end }}
+
+{{ define "main" }}
+  <div id="content" class="bg-1">
+    <div class="container">
+      <h1>{{ T "news.title" }}</h1>
+      
+      {{ $newsPages := where site.RegularPages "Type" "news" }}
+      {{ $sortedNews := sort $newsPages "Date" "desc" }}
+      
+      {{ range $sortedNews }}
+        <div class="flex space-x-2">
+          <span>[{{ .Date.Format "2 January, 2006" }}]</span>
+          <a href="{{ .Permalink }}">{{ .Title }}</a>
+        </div>
+      {{ end }}
+
+      <hr>
+
+      {{ .Content }}
+    </div>
+  </div>
+{{ end }}

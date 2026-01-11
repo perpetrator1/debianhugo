@@ -153,3 +153,6 @@ download:
   getCloudImages: "[Get Cloud Images]({{ .Url }})"
   buyDvds: "[Buy DVDs]({{ .Url }})"
   preInstalledPcs: "[Pre-installed PCs]({{ .Url }})"
+
+news:
+  title: "Latest news"
