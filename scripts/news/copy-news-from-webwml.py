@@ -4,6 +4,7 @@ from datetime import datetime
 import argparse
 import html2text
 import os
+import re
 from slugify import slugify
 
 # This script converts a webwml news into hugo and puts it in the right place for all languages
@@ -69,13 +70,19 @@ def main():
       html = file.read()
 
       soup = BeautifulSoup(html, "html.parser")
-      date = datetime.strptime(webwml_news_file_name, "%Y%m%d").strftime("%Y-%m-%dT%H:%M:%SZ")
+      # 2025 06 02 . Sometimes there will be 02 or 03 at the end when there are 2/3 news per day
+      date = datetime.strptime(webwml_news_file_name[0:8], "%Y%m%d").strftime("%Y-%m-%dT%H:%M:%SZ")
       title = soup.select_one("#content h1").text
+
+      # Remove title in content
+      soup.select_one("#content h1").decompose()
 
       text_maker = html2text.HTML2Text()
       text_maker.bypass_tables = True
-      content = text_maker.handle(soup.find(id="content").prettify())
-      # content = soup.find(id="content").prettify()
+      text_maker.body_width = 0 # No line wrapping
+
+      content = soup.find(id="content").prettify()
+      content_markdown = text_maker.handle(content)
 
       alias = f"/News/{year}/{webwml_news_file_name}" if webml_lang_code == "en" else f"/News/{year}/{webwml_news_file_name}.{lang_iso_code}.html"
 
@@ -90,7 +97,7 @@ slug: "{slug}"
 aliases:
   - {alias}
 ---
-{content}
+{content_markdown}
       """
 
       hugo_news_file_dir = os.path.join(hugo_dir, "content", lang_iso_code, "news", year)

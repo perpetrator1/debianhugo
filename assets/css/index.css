@@ -215,6 +215,16 @@ a.button.button-teal:hover, a.button.button-teal:active {
   line-height: 1.5rem;
 }
 
+#content th, #content td {
+  text-align: left;
+  border-bottom: 1px solid #000;
+  padding: 8px 8px 8px;
+}
+
+#content td p, #content th p {
+  margin: 0;
+}
+
 #footer {
   padding: 10px 20px 80px;
   background-color: var(--header-background-color);
