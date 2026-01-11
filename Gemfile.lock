@@ -1,0 +1,19 @@
+GEM
+  specs:
+    nokogiri (1.19.0-x86_64-linux-gnu)
+      racc (~> 1.4)
+    racc (1.8.1)
+    reverse_markdown (3.0.1)
+      nokogiri
+    stringex (2.8.6)
+
+PLATFORMS
+  x86_64-linux-gnu
+
+DEPENDENCIES
+  nokogiri
+  reverse_markdown
+  stringex
+
+BUNDLED WITH
+   2.6.9
