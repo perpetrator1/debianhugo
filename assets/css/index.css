@@ -214,6 +214,11 @@ a.button.button-teal:hover, a.button.button-teal:active {
   padding: 20px 0 50px;
 }
 
+#content img {
+  max-width: 100%;
+  height: auto;
+}
+
 #content p {
   line-height: 1.6rem;
 }
