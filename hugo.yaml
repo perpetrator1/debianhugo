@@ -89,6 +89,168 @@ languages:
     languageCode: "ml"
     languageDirection: "ltr"
 
+  bg:
+    contentDir: "content/bg"
+    languageName: "Bulgarian"
+    languageCode: "bg"
+    languageDirection: "ltr"
+
+  ca:
+    contentDir: "content/ca"
+    languageName: "Catalan"
+    languageCode: "ca"
+    languageDirection: "ltr"
+
+  zh:
+    contentDir: "content/zh"
+    languageName: "Chinese"
+    languageCode: "zh"
+    languageDirection: "ltr"
+
+  hr:
+    contentDir: "content/hr"
+    languageName: "Croatian"
+    languageCode: "hr"
+    languageDirection: "ltr"
+
+  cs:
+    contentDir: "content/cs"
+    languageName: "Czech"
+    languageCode: "cs"
+    languageDirection: "ltr"
+
+  da:
+    contentDir: "content/da"
+    languageName: "Danish"
+    languageCode: "da"
+    languageDirection: "ltr"
+
+  nl:
+    contentDir: "content/nl"
+    languageName: "Dutch"
+    languageCode: "nl"
+    languageDirection: "ltr"
+
+  fi:
+    contentDir: "content/fi"
+    languageName: "Finnish"
+    languageCode: "fi"
+    languageDirection: "ltr"
+
+  gl:
+    contentDir: "content/gl"
+    languageName: "Galician"
+    languageCode: "gl"
+    languageDirection: "ltr"
+
+  de:
+    contentDir: "content/de"
+    languageName: "German"
+    languageCode: "de"
+    languageDirection: "ltr"
+
+  el:
+    contentDir: "content/el"
+    languageName: "Greek"
+    languageCode: "el"
+    languageDirection: "ltr"
+
+  hu:
+    contentDir: "content/hu"
+    languageName: "Hungarian"
+    languageCode: "hu"
+    languageDirection: "ltr"
+
+  id:
+    contentDir: "content/id"
+    languageName: "Indonesian"
+    languageCode: "id"
+    languageDirection: "ltr"
+
+  it:
+    contentDir: "content/it"
+    languageName: "Italian"
+    languageCode: "it"
+    languageDirection: "ltr"
+
+  ja:
+    contentDir: "content/ja"
+    languageName: "Japanese"
+    languageCode: "ja"
+    languageDirection: "ltr"
+
+  ko:
+    contentDir: "content/ko"
+    languageName: "Korean"
+    languageCode: "ko"
+    languageDirection: "ltr"
+
+  no:
+    contentDir: "content/no"
+    languageName: "Norwegian"
+    languageCode: "no"
+    languageDirection: "ltr"
+
+  fa:
+    contentDir: "content/fa"
+    languageName: "Persian"
+    languageCode: "fa"
+    languageDirection: "rtl"
+
+  pl:
+    contentDir: "content/pl"
+    languageName: "Polish"
+    languageCode: "pl"
+    languageDirection: "ltr"
+
+  pt:
+    contentDir: "content/pt"
+    languageName: "Portuguese"
+    languageCode: "pt"
+    languageDirection: "ltr"
+
+  ro:
+    contentDir: "content/ro"
+    languageName: "Romanian"
+    languageCode: "ro"
+    languageDirection: "ltr"
+
+  ru:
+    contentDir: "content/ru"
+    languageName: "Russian"
+    languageCode: "ru"
+    languageDirection: "ltr"
+
+  sk:
+    contentDir: "content/sk"
+    languageName: "Slovak"
+    languageCode: "sk"
+    languageDirection: "ltr"
+
+  sv:
+    contentDir: "content/sv"
+    languageName: "Swedish"
+    languageCode: "sv"
+    languageDirection: "ltr"
+
+  tr:
+    contentDir: "content/tr"
+    languageName: "Turkish"
+    languageCode: "tr"
+    languageDirection: "ltr"
+
+  uk:
+    contentDir: "content/uk"
+    languageName: "Ukrainian"
+    languageCode: "uk"
+    languageDirection: "ltr"
+
+  vi:
+    contentDir: "content/vi"
+    languageName: "Vietnamese"
+    languageCode: "vi"
+    languageDirection: "ltr"
+
 disableKinds:
   - taxonomy
   - term
